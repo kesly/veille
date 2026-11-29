@@ -1,215 +1,203 @@
-# 🔥 Market Scan — 2026-11-28
+# 🔥 Market Scan — 2026-11-29
 
-> Collecte : treg 5/5 sources, 22 tests App Store (source apple), 9 recherches extended, GitHub Trending ok, 0 pages lues, 3 candidats creusés.
+> Collecte : treg 5/5 sources, 21 tests App Store (source apple), 5 recherches extended, GitHub Trending ok, 0 page lue (collecteur `read` non utilisé), 3 candidats creusés.
 
 ## 📊 Résumé Exécutif
-- Apps au radar : 15 · creusées : 3 (Plan to Eat, JetBack, iPrint)
-- Mon pari : Pari #1 Repas pour enfants difficiles (BUILD, 6.65/10)
-- Twist Lab : 22 twists testés, 14 BUILD, 4 À CREUSER, 4 ÉCARTÉS
+- Apps au radar : 15 · creusées : 3
+- Mon pari : Pari #1 Plan repas à macros + liste de courses (BUILD, 6,75/10)
+- Twist Lab : 18 twists testés, 6 BUILD, 6 À CREUSER, 6 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
 | Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Planification de repas (food) | Plan to Eat 100→13 (9 j), Truffo →32, NeatEat #8, Whipp #3, TapCook #4 | meal planner app 2 400/mois, CPC 5,38 $, stable ; family meal planner 1 300, CPC 9,98 $ | Plan to Eat 4.8★ ; Samsung Food sans MAJ depuis 200 j ; Real Plans 248 j | **oui** : 4 apps de moins de 7 mois dans le top 10, CPC élevé |
-| Baisse de prix de vols (travel) | JetBack 38→16 (9 j), SearchGWP 63→48 | flight price tracker 18 100/mois, CPC 1,65 $ ; trip planner app 5 400, CPC 3,80 $, en baisse | JetBack 820 avis, 28 % de 1★ (99 $/an) | **à creuser** : données de prix et règles des compagnies |
-| Impression et scan (business) | iPrint 60→28, Scan Now 63→44, eSign →78 | printer app 2 900, CPC 2,63 $ ; document scanner app 3 600, CPC 7,55 $ | iPrint : paywall 9,99 $/sem. ; Smart Printer App & Scanner sans MAJ 270 j | **oui** : plainte claire, leaders mal aimés |
-| Santé et fitness (health) | Bevel 69→18, Hevy 36→16, RISE 52→21, STNDRD 49→31 | sleep tracker app 9 900, CPC 3,35 $, en baisse ; macro tracker app 1 000, CPC 3,68 $ | Leaders 4.7-4.9★ | **non** : leaders solides |
-| Langues (education) | HelloChinese →52, Teuida →53, Airlearn →61 | language learning app 27 100, CPC 4,31 $, en baisse | Speak, Pimsleur 4.7-4.8★ | **non** : marché saturé (niche vocale) |
-| Localisation familiale (social, lifestyle) | Findmykids →84, Family Finder 66→47, Location Finder →86 | co-parenting app 27 100, CPC 5,31 $, en baisse | TalkingParents 4.4★ | **à creuser** : vie privée, enfants |
-| Abonnements et nettoyage (utilities) | MonoBoost Cancel Subscriptions 91→76, CleanNova →84, Content Manager 46→13 | subscription cancel app 1 600, CPC 11,19 $ ; phone cleaner app 4 400, CPC 4,18 $ | Content Manager 4.4★ | **à creuser** : CPC fort, apps jeunes |
+| Penny / fins de série (shopping) | Penny 27→#10, Scavenger #5, Drop #36, Offload AI 35→#20 (9 j) | « clearance finder app » 30/mois, CPC 1,97 $ | Penny 3,3★, 63 avis, 11/14 avis à 1★ pour le paywall | **Oui** : 8/10 places prenables, aucun vrai leader |
+| Alertes de stock (shopping) | HotStock #6, TrackaLacker #17 ; Squish Alert 74→#62 | « restock alerts app » 70/mois, CPC 0,69 $, courbe 50→110 | HotStock : MAJ il y a 200 j, 15 575 avis | **À creuser** : demande qui monte, CPC bas |
+| Premiers aliments bébé (education) | Solid Starts 37→#25 ; Yummy Bites #97 | « baby led weaning » 49 500/mois (recherche large) | Solid Starts 99,99 $/an, 54 % d'avis 1-2★ | **Oui** : 8/10 prenables, petites apps qui encaissent |
+| Macros et plan repas (health, food) | Bevel 70→#18, MacroFactor #11, mise #5 food | « macro tracker app » 1 000/mois, CPC 3,68 $ ; « meal planner app » 2 400, CPC 5,38 $ | MacroFactor : base d'aliments imprécise, paywall | **À creuser** : suivi saturé (0/10), mais planificateur à 5/10 prenables |
+| Santé féminine / sommeil (health) | Clue 37→#12, RISE 58→#26 | « cycle tracker » 8 100, CPC 4,53 $ ; « sleep tracker » 12 100 | Leaders installés (Clue 408 893 avis) | **Non** : leaders solides |
+| Langues (education, vocal) | Airlearn et Teuida entrent, ELSA entre (7 j) | « language learning app » 27 100, CPC 4,31 $, courbe en baisse (40 500→8 100) | Marché vocal très concurrentiel | **Non** : vocal, demande qui baisse |
+| Cartes à collectionner et sports (sports) | Real Sports 33→#15, Card Ladder #8 | non testé | Marques déposées | **Non** : marques et licences |
+| VPN et utilitaires (productivity) | VPN et TunnelBear entrent | non testé | Marché de gros acteurs | **Non** : leaders installés |
 
-Vitesse des notes (7 j) : Cloaked +494/j (productivity #77), Deepstash +395/j (education #48), Camtro +222/j (utilities #10), Clean Up CleanX +119/j.
+Vitesse des notes : Cloaked (+441 notes/j) et Camtro (+210/j) sont hors paris ; aucune app des niches ci-dessus ne figure dans le bloc « Vitesse des notes ». Note : l'environnement affiche 17 apps qui montent en health et 24 en sports.
 
 ## 🧪 Twist Lab
-**Plan to Eat (food)**
-
+**Penny (shopping)**
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau public | Menus pour enfants difficiles | `picky eater meal planner` | ✅ 8 apps ≥ 1 000 notes | ✅ 5/10 | ✅ Plan to Eat #13, NeatEat #8, Potto #14 | BUILD | — |
-| Niche plus étroite | Menus sans gluten | `gluten free meal plan` | ✅ 5 apps | ✅ 7/10 | ✅ Potto #14, Samsung Food #59 (généralistes) | BUILD | — |
-| Nouveau format | « Qu'est-ce qu'on mange ce soir » | `dinner ideas planner` | ✅ 6 apps | ✅ 6/10 | ✅ NeatEat #8, Chow #22, Mob #23 | BUILD | — |
-| Nouvelle saison | Meal prep du Nouvel An | `meal prep planner` | ✅ 7 apps | ✅ 3/10 | ✅ MealPrepPro #22, eMeals #15, ReciMe #1 | BUILD | — |
-| Plainte n°1 corrigée | Menu hebdo simple, export des courses | `weekly menu planner` | ✅ 6 apps | ✅ 4/10 | ✅ Plan to Eat #13, ReciMe #1 | BUILD | — |
-| Nouveau marché (FR) | Planificateur de repas en français | `fr:planificateur de repas` | ✅ 4 apps | ✅ 7/10 | ✅ Eatr #81 (petite app) | BUILD | — |
+| Plainte n°1 corrigée | Aperçu gratuit avant paywall | deal finder | ✅ | ✅ 5/10 | ✅ Scavenger #5 | BUILD | — |
+| Niche plus étroite | Fins de série en magasin | clearance finder | ❌ | ✅ 8/10 | ✅ 3 petites apps | À CREUSER | Peu de volume Google (30/mois) |
+| Nouveau format | Alertes de retour en stock | restock alerts | ❌ | ✅ 6/10 | ✅ TrackaLacker #17 | À CREUSER | Demande de 70/mois seulement |
+| Niche plus large | Suivi de colis | package tracker | ✅ | ❌ 1/10 | ❌ | ÉCARTÉ | Leaders installés |
+| Nouveau marché (FR) | Suivi de colis en français | fr:suivi colis | ✅ | ❌ 2/10 | ✅ | À CREUSER | Peu de places prenables |
+| Nouveau marché (FR) | Alertes de stock en français | fr:alerte stock | ✅ | ✅ 6/10 | ✅ | ÉCARTÉ | Le test renvoie la bourse, pas le commerce : verdict BUILD de l'outil écarté à la main |
 
-Variante : `fr:menu de la semaine` (FR) : demande ✅, classable ✅ 6/10, argent ❌ : **À CREUSER**, aucune app du top grossing.
-
-**JetBack (travel)**
-
+**Solid Starts (education)**
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Preuve de la baisse avant de payer | `flight price drop refund` | ✅ 6 apps | ✅ 6/10 | ✅ JetBack #16, RatePunk #21, Track My Flight #11 | BUILD | — |
-| Niche plus étroite | Croisières | `cruise price tracker` | ✅ 6 apps | ✅ 4/10 | ✅ CruiseSignal #73 | BUILD | — |
-| Nouveau public | Voyageurs hôtel | `hotel price drop tracker` | ✅ 6 apps | ✅ 4/10 | ✅ CruiseSignal #73 seulement | BUILD | — |
-| Nouveau format | Location de voiture | `rental car price tracker` | ✅ 10 apps | ❌ 0/10 | ❌ | ÉCARTÉ | Leaders trop installés (Avis, Hertz), aucune petite app qui gagne |
-| Nouvelle saison | Remboursement après Black Friday | `price drop refund` | ❌ 10 recherches/mois | ✅ 10/10 | ✅ JetBack #16 | À CREUSER | Demande quasi nulle en recherche App Store |
-| Nouveau marché (FR) | Suivi du prix des vols en français | `fr:suivi prix vol` | ❌ 0 app ≥ 1 000 notes | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune demande, aucune app qui gagne |
+| Plainte n°1 corrigée | Guide BLW à prix plat | baby led weaning | ✅ | ✅ 8/10 | ✅ BLW Meals #48 | BUILD | — |
+| Niche plus étroite | Suivi d'allergènes | allergen tracker baby | ✅ | ✅ 6/10 | ✅ Yummy Bites #97 | BUILD | — |
+| Nouveau format | Journal des premiers aliments | baby food tracker | ❌ | ✅ 6/10 | ✅ (gros acteurs) | À CREUSER | Aucune demande Google, leaders gros |
+| Nouveau public | Plan repas tout-petits | toddler meal planner | ❌ | ✅ 7/10 | ✅ Feeding Littles #50 | À CREUSER | Demande nulle |
+| Niche plus étroite | Enfants difficiles | picky eater | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune app du top grossing (déjà vu 2 fois) |
+| Nouveau marché (FR) | Diversification alimentaire | fr:diversification alimentaire | ✅ | ✅ 8/10 | ❌ | À CREUSER | Aucune app qui gagne ; variante « aliments bébé » = BUILD mais dominée par les apps grossesse |
 
-**iPrint (business)**
-
+**MacroFactor (health)**
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Compatibilité vérifiée avant le paywall | `print from iphone` | ✅ 8 apps | ✅ 5/10 | ✅ Smart Printer App & Scanner #93, Printer app #46 | BUILD | — |
-| Niche plus étroite | Fax depuis iPhone | `fax from iphone` | ✅ 5 400/mois | ✅ 3/10 | ✅ FAX from iPhone #6 et #85 | BUILD | — (déjà vu, voir pièges) |
-| Nouveau public | Reçus des indépendants | `receipt scanner expenses` | ✅ 8 apps | ✅ 4/10 | ✅ Receipt Scanner #54 finance (3 861 avis) | BUILD | — |
-| Nouveau format | Signer un PDF | `sign pdf` | ✅ 4 apps | ✅ 6/10 | ✅ Acrobat #2, Docusign #27 (gros acteurs) | BUILD | — |
-| Nouveau marché (FR) | Imprimer depuis iPhone en français | `fr:imprimer depuis iphone` | ✅ 7 apps | ✅ 4/10 | ✅ Imprimante #46, #28, #13 (apps US localisées) | BUILD | — |
+| Niche plus étroite | Suivi des macros | macro tracker | ✅ | ❌ 0/10 | ❌ | ÉCARTÉ | Leaders trop installés |
+| Niche plus étroite | Suivi des protéines | protein tracker | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | Mêmes leaders |
+| Nouveau format | Plan repas avec macros | meal planner macros | ✅ | ✅ 5/10 | ✅ mise #5 | BUILD | — |
+| Nouveau marché (FR) | Compteur de calories en français | fr:compteur calories | ✅ | ✅ 3/10 | ✅ Bitepal #88 | BUILD | — (variante fr:suivi macros : BUILD) |
+| Nouveau public | Liste de courses à macros | grocery list macros | ✅ | ✅ 5/10 | ✅ Plan to Eat #13 | BUILD | — |
+| Nouveau public | Budget serré | calorie counter budget | ✅ | ❌ 1/10 | ❌ | ÉCARTÉ | Leaders installés |
 
-Variantes : `printer setup wifi` À CREUSER (3/10 prenables, argent ❌) ; `fr:scanner document` À CREUSER (2/10 prenables) ; `scan to pdf` ÉCARTÉ (1/10 prenable, Adobe et CamScanner) ; `label maker` ÉCARTÉ par moi (les tests passent, mais dépend d'un matériel et NIIMBOT est une marque).
-
-22 twists testés : 14 BUILD, 4 À CREUSER, 4 ÉCARTÉS
+18 twists testés : 6 BUILD, 6 À CREUSER, 6 ÉCARTÉS
 
 ## 🎯 Quoi builder
-### Pari #1 : Repas pour enfants difficiles (déjà vu 1 fois)
-- **Déjà vu** : proposé dans un rapport précédent. Nouveau : 6 planificateurs de repas de moins de 7 mois sont entrés dans le top grossing food (NeatEat #8, Potto #14, Chow #22…) et Plan to Eat est passé de #100 à #13 en 9 jours. Le besoin « planificateur » est prouvé, la niche « enfants » reste vide.
-- **L'idée** : pour les parents d'enfants qui refusent tout, un menu de la semaine bâti sur 5 aliments « sûrs » de l'enfant, avec une nouveauté introduite en douceur, 4,99 $/mois ou 29,99 $/an. Twist sur Plan to Eat : nouveau public.
-- **Les 3 tests** : `picky eater meal planner` : Demande ✅ (8 apps ≥ 1 000 notes), Classable ✅ (5/10 prenables : Samsung Food MAJ 200 j, Real Plans 248 j), Argent ✅ (Plan to Eat #13, NeatEat #8, Potto #14). **BUILD**.
-- **Preuve d'argent** : [Plan to Eat](https://apps.apple.com/us/app/plan-to-eat/id1215348056) food #13 ; [NeatEat](https://apps.apple.com/us/app/neateat-meal-planner/id6783742855) food #8 ; Google : `family meal planner` 1 300/mois, CPC 9,98 $, `meal planner app` 2 400, CPC 5,38 $.
-- **Le trou** : aucun spécialiste « enfants difficiles » dans le top 10 de la recherche testée (les résultats sont des généralistes). Plan to Eat : perte de recettes et navigation en 1-2★ (2 sur 200 avis, base mince).
-- **Pièges** : pas de marque dans le nom. Pas de conseil médical ni de diagnostic (Apple 1.4.1), pas de promesse de traitement de troubles alimentaires. Enfants : ne collecter aucune donnée sur l'enfant (compte parent seul, catégorie Kids exclue). Recettes : générées ou libres de droits.
-- **Fiche App Store** : nom `Picky Eater Meal Planner` (24) · sous-titre `Dinners kids actually eat` (25) · mots-clés `kids,toddler,dinner,family,recipes,grocery,list,weekly,menu,fussy,school,lunch,shopping,safe,foods` (98).
-- **Pourquoi Kyle** : SaaS full-stack, génération de menus par IA, version française possible (`fr:planificateur de repas` BUILD 7/10).
-- **MVP** : 1) liste des aliments sûrs, 2) menu hebdo avec 1 nouveauté, 3) liste de courses exportable. 5-6 semaines.
-- **Argent** : paywall après le premier menu généré (le résultat est visible), 29,99 $/an, essai 7 j.
-- **Acquisition** : TikTok/Reddit parents. Accroche : « Mon enfant ne mange que 5 choses. Voici le menu de la semaine ».
-- **Test en 48 h** : landing + 1 vidéo TikTok. Go : 100 inscriptions liste d'attente ou 3 % de clics vers l'essai. Stop sinon.
+### Pari #1 : Plan repas à macros et liste de courses
+- **L'idée** : pour les gens qui comptent leurs macros mais détestent saisir chaque repas ; une semaine de repas qui atteint la cible, avec la liste de courses, à 6,99 $/mois ou 49,99 $/an. Twist sur MacroFactor : nouveau format (planifier plutôt que consigner). Proche de « Plan repas budget » vu au rapport précédent (déjà vu 1 fois) ; nouveau : le test montre 5/10 places prenables.
+- **Les 3 tests** : « meal planner macros » : Demande ✅ (5 apps à 1 000 avis ou plus), Classable ✅ 5/10, Argent ✅ (mise #5 food), BUILD. « grocery list macros » : ✅ / ✅ 5/10 / ✅ Plan to Eat #13, BUILD.
+- **Preuve d'argent** : [mise - meal planner](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) #5 food, 5 575 avis, sortie il y a 171 jours ; [MealPrepPro](https://apps.apple.com/us/app/mealpreppro-planner-recipes/id1249805978) #22 food, 12 226 avis. Demande : « meal planner app » 2 400/mois, CPC 5,38 $, stable.
+- **Le trou** : MacroFactor : 28 % d'avis 1-2★ (56/200), ~33 % des pires pour base d'aliments inexacte (« Literally 1/5 things I eat show up »), ~33 % pour prix (source : fiche App Store). Les leaders du suivi ne planifient pas.
+- **Pièges** : aucune marque dans le nom (pas de MyFitnessPal, MacroFactor). Apple : règles santé, pas de conseil médical, plancher de calories raisonnable (un avis critique l'option 800 kcal). Données : base USDA gratuite, mais prix des courses non couverts.
+- **Fiche App Store** : nom « Macro Meal Planner » (18) ; sous-titre « Weekly plan and grocery list » (28) ; mots-clés « protein,diet,recipes,prep,calorie,fitness,cutting,bulking,shopping,nutrition,weekly,menu » (≈88).
+- **Pourquoi Kyle** : un SaaS de planification (recettes, calculs, abonnement) est son terrain ; pas de voix, pas de matériel.
+- **MVP** : 1) cible de macros et plan de 7 jours ; 2) liste de courses groupée ; 3) échange d'un repas en un tap. 5 semaines.
+- **Argent** : paywall après l'aperçu du premier plan de la semaine, 6,99 $/mois, 49,99 $/an, essai de 3 jours.
+- **Acquisition** : TikTok et Reddit (r/MealPrepSunday), « Ton plan de la semaine en 20 secondes ».
+- **Test en 48 h** : landing + 3 posts Reddit ; go si 100 inscriptions à la liste d'attente, stop sous 30.
 
-### Pari #2 : Imprimer sans piège, compatibilité vérifiée d'abord
-- **L'idée** : pour les particuliers qui veulent imprimer ou scanner depuis iPhone, une app qui teste l'imprimante gratuitement avant tout paywall, 19,99 $/an. Twist sur iPrint : plainte n°1 corrigée (13 % des 1★ : « no way to find that out before you buy »).
-- **Les 3 tests** : `print from iphone` : Demande ✅ (8 apps), Classable ✅ (5/10 prenables), Argent ✅ (Smart Printer App & Scanner #93, Printer app #46) : **BUILD**. Variante FR `fr:imprimer depuis iphone` : ✅ / ✅ 4/10 / ✅ : BUILD.
-- **Preuve d'argent** : [Smart Printer App: iPrint](https://apps.apple.com/app/id6464109122) business #28 ; [Printer app ®](https://apps.apple.com/us/app/printer-app/id1541008027) business #46 ; Google `printer app` 2 900/mois, CPC 2,63 $.
-- **Le trou** : 56 % des 16 avis 1★ d'iPrint : ça ne marche pas ; 31 % : prix et annulation. Smart Printer App & Scanner sans MAJ depuis 270 j (fiche Apple). Le leader HP (4,3 M d'avis) tient la recherche large.
-- **Pièges** : aucune marque d'imprimante (HP, Canon, Brother, Epson) dans le nom, sous-titre, icône ou mots-clés. Pas de règle catégorie spéciale ; abonnements : prix et durée clairs (3.1.2). L'app officielle d'une marque est gratuite : le différenciateur doit être le multi-marque.
-- **Fiche App Store** : nom `Print Check: Wi-Fi Printer` (26) · sous-titre `Check your printer first` (24) · mots-clés `print,scan,pdf,wireless,photos,documents,copy,ocr,office,compatible,home,wifi` (77).
-- **Pourquoi Kyle** : produit simple (IPP, OCR Vision), vendable en FR et US.
-- **MVP** : 1) détection et test de l'imprimante gratuit, 2) impression PDF/photos, 3) scan OCR. 4-5 semaines.
-- **Argent** : paywall après un test réussi, 19,99 $/an ; pas d'abonnement hebdomadaire.
-- **Acquisition** : recherche App Store. Accroche : « Sais si ton imprimante marche avant de payer ».
-- **Test en 48 h** : fiche + pub 50 € sur `imprimer depuis iphone`. Go : coût par installation < 1 €. Stop sinon.
+### Pari #2 : Suivi d'allergènes pour premiers aliments, prix plat
+- **L'idée** : pour parents de bébés de 6 à 12 mois ; journal des premiers aliments avec rappel des allergènes à réintroduire, 29,99 $/an, aperçu gratuit complet. Twist sur Solid Starts : plainte n°1 corrigée (prix opaque, compte forcé).
+- **Les 3 tests** : « allergen tracker baby » : Demande ✅, Classable ✅ 6/10, Argent ✅ (Yummy Bites #97), BUILD. « baby led weaning » : ✅ (49 500/mois) / ✅ 8/10 / ✅ BLW Meals #48, BUILD.
+- **Preuve d'argent** : [Yummy Bites](https://apps.apple.com/us/app/yummy-bites-baby-first-foods/id6761811654) #97 lifestyle, 164 avis ; [BLW Meals](https://apps.apple.com/us/app/blw-meals-starting-solids/id1540196240) #48 food, 327 avis ; [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151) #25 education.
+- **Le trou** : Solid Starts : 54 % d'avis 1-2★ (108/200), 60 % des pires pour prix : « Now $100 a year, was $10 ». Source : fiche App Store.
+- **Pièges** : aucune marque (pas « Solid Starts », pas « Huckleberry »). Apple : contenu santé et enfants, il faut éviter tout conseil médical et citer des sources pédiatriques ; la réintroduction d'allergènes demande une relecture par un pédiatre. Données : contenu éditorial à écrire.
+- **Fiche App Store** : nom « First Foods Allergen Log » (24) ; sous-titre « Baby food tracker, no paywall » (27) ; mots-clés « baby,weaning,blw,solids,allergy,toddler,feeding,journal,infant,reintroduce,checklist » (≈82).
+- **Pourquoi Kyle** : produit simple (journal, rappels), marché anglophone et francophone (diversification : 8/10 prenables).
+- **MVP** : 1) liste de 100 aliments ; 2) journal avec rappels ; 3) partage du journal avec l'autre parent. 4 semaines.
+- **Argent** : paywall après 7 jours, 29,99 $/an.
+- **Acquisition** : Instagram et Reddit de parents ; « Le journal des premiers aliments, sans compte forcé ».
+- **Test en 48 h** : landing + post r/BabyLedWeaning ; go si 60 inscriptions, stop sous 20.
 
-### Pari #3 : Baisse de prix de vol, preuve avant paiement
-- **L'idée** : pour les voyageurs US, un suivi des baisses de tarif qui montre l'économie possible avant de payer, 29,99 $/an. Twist sur JetBack : plainte n°1 corrigée (30 % des 1-2★ affichés : prix annoncé trop tard).
-- **Les 3 tests** : `flight price drop refund` : Demande ✅ (6 apps), Classable ✅ (6/10), Argent ✅ (JetBack #16, RatePunk #21, Track My Flight #11) : **BUILD**. Variante `cruise price tracker` : BUILD (CruiseSignal #73).
-- **Preuve d'argent** : [JetBack](https://apps.apple.com/us/app/jetback-flight-price-savings/id6744909694) travel #16 ; [RatePunk](https://apps.apple.com/us/app/ratepunk-cheap-plane-tickets/id1607823726) travel #21 ; Google `flight price tracker` 18 100/mois, CPC 1,65 $.
-- **Le trou** : JetBack 38 sur 130 avis en 1-2★ (29 %) ; 40 % des 30 pires : aucune économie ; 17 % : garantie non honorée (avis Apple).
-- **Pièges** : données de tarifs (API payante, licence), règles des compagnies, lecture d'e-mails (OAuth Gmail à valider). Aucune marque de compagnie dans la fiche. Promesse de remboursement : ne pas garantir ce que les compagnies décident.
-- **Fiche App Store** : nom `Fare Drop: Flight Price Alert` (29) · sous-titre `Flight refund proof first` (25) · mots-clés `airline,credit,refund,ticket,tracker,cheap,travel,rebook,booking,savings,trips,alerts,fare,deal` (95).
-- **Pourquoi Kyle** : intégration d'APIs et d'e-mails, mais coût de données élevé : fit moyen.
-- **MVP** : 1) transfert d'e-mail, 2) suivi du tarif, 3) alerte avec guide de réclamation. 8-10 semaines.
-- **Argent** : paywall au moment où la première baisse est détectée, 29,99 $/an.
-- **Acquisition** : Reddit voyage, TikTok. Accroche : « Tu as payé trop cher ce vol. On te le prouve avant de te facturer ».
-- **Test en 48 h** : landing + 20 e-mails de confirmation simulés. Go : 50 inscriptions. Stop sinon.
+### Pari #3 : Chasse aux produits à 1 centime, aperçu avant paiement
+- **L'idée** : pour chasseurs de bonnes affaires ; trois produits réels visibles avant tout paiement, puis 9,99 $/mois. Twist sur Penny : plainte n°1 corrigée. Déjà vu 1 fois (« Liste Dollar General sans paywall caché ») ; nouveau : test « deal finder » BUILD et 3 petites apps dans le top grossing.
+- **Les 3 tests** : « deal finder » : Demande ✅, Classable ✅ 5/10, Argent ✅ (Scavenger #5), BUILD. « clearance finder » : ❌ / ✅ 8/10 / ✅, À CREUSER.
+- **Preuve d'argent** : [Scavenger](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) #5 shopping, 412 avis ; [Penny](https://apps.apple.com/us/app/penny-deal-scanner-alerts/id6762319872) #10, 63 avis.
+- **Le trou** : Penny : 86 % d'avis 1-2★ (12/14), ~50 % pour le paiement avant de voir : « You literally have to pay just to look ». Faible échantillon (14 avis).
+- **Pièges** : aucune marque (Home Depot, Dollar General, Lowe's) dans le nom, le sous-titre, l'icône ou les mots-clés. Données : liste alimentée par la communauté, démarrage à froid dur ; exactitude des prix non garantie (avis : « items don't ring up as a penny »). Apple : pas de règle particulière.
+- **Fiche App Store** : nom « Clearance Hunter Deals » (23) ; sous-titre « In-store markdown alerts » (23) ; mots-clés « penny,clearance,markdown,price,glitch,deals,savings,bargain,hunt,coupon » (≈70).
+- **Pourquoi Kyle** : scrapers, base de données et notifications sont du backend classique.
+- **MVP** : 1) liste par magasin et code postal ; 2) alertes ; 3) vote de confirmation. 5 semaines, plus la base de données.
+- **Argent** : paywall après 3 produits visibles, 9,99 $/mois.
+- **Acquisition** : Reddit et Facebook de chasseurs de bonnes affaires ; « Vois 3 trouvailles avant de payer ».
+- **Test en 48 h** : landing avec 3 exemples + post ; go si 80 inscriptions, stop sous 25.
 
-**Mon pari : #1 — Repas pour enfants difficiles** : meilleur verdict (BUILD) avec le score le plus haut (6,65/10), et la niche reste vide malgré l'afflux de planificateurs. Kyle décide.
+**Mon pari : #1 — Plan repas à macros et liste de courses** : seul pari BUILD avec la demande la plus forte (CPC 5,38 $) et le meilleur score pondéré. Tu décides.
 
 ## 🧮 Scorecard des paris
-| # | Pari | 📊 Marché 20 % | ⚙️ Complexité inv. 15 % | ⏱️ Time-to-market 15 % | 🏟️ Concurrence inv. 15 % | 💰 Revenu 20 % | 🧑‍💻 Fit Kyle 15 % | Score | 3 traits | Verdict |
+| # | Pari | Marché 20 % | Complexité 15 % | Mise en marché 15 % | Concurrence 15 % | Revenu 20 % | Fit Kyle 15 % | Score | 3 traits | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Repas pour enfants difficiles | 7 | 7 | 7 | 5 | 6 | 8 | **6,65** | 2/3 | BUILD |
-| 2 | Imprimer sans piège | 7 | 6 | 6 | 4 | 6 | 7 | **6,05** | 1/3 | BUILD |
-| 3 | Baisse de prix de vol | 6 | 3 | 4 | 5 | 6 | 5 | **4,95** | 1/3 | BUILD |
+| 1 | Plan repas à macros | 8 | 7 | 6 | 5 | 7 | 7 | **6,75** | 1/3 | BUILD |
+| 2 | Suivi d'allergènes bébé | 7 | 6 | 6 | 6 | 7 | 6 | **6,40** | 2/3 | BUILD |
+| 3 | Chasse aux produits à 1 centime | 5 | 6 | 7 | 7 | 6 | 6 | **6,10** | 1/3 | BUILD |
 
-Le score sert à classer, le verdict vient des 3 tests. Scores honnêtes : la concurrence est notée 4-5 car les leaders larges (HP, ReciMe) tiennent les recherches larges. Le pari #3 reste BUILD par les tests mais pèse lourd (données, 8-10 semaines).
+Scores honnêtes mais subjectifs : le pari #3 dépend d'une base de données communautaire, le #2 d'une relecture pédiatrique.
 
-## 💰 Unit Economics — Pari #1 : Repas pour enfants difficiles
-Comparables : Plan to Eat (food #13, 6 114 avis), NeatEat (#8, 1 610 avis), Potto (#14). Aucun revenu publié : tout ce qui suit est une `estimation`.
+## 💰 Unit Economics — Pari #1 : Plan repas à macros
+Toutes les valeurs sont des `estimation` à partir d'apps comparables (mise #5 food avec 5 575 avis ; MacroFactor ; sources : [Sensor Tower](https://app.sensortower.com/overview/1553503471?country=US), Tracxn). Aucune donnée directe sur le revenu de mise.
 
-| Métrique | Estimation |
+| Indicateur | Estimation |
 |---|---|
-| Users payants (an 1) | 1 500 (`estimation`, ~3 % de 50 000 installations) |
-| ARPU | ~25 $/an net après Apple 15 % (29,99 $/an) |
-| ARR | ~37 k$ an 1 ; 150 k$ an 2 |
-| CAC | 4-8 $ par installation, ~40-100 $ par payant (TikTok + ASO) |
-| LTV | ~45 $ (rétention annuelle 40-50 %, `estimation`) |
-| LTV/CAC | 0,5-1,1 en paid ; > 3 si organique |
-| Payback | 12-24 mois en paid ; immédiat en organique |
-| Burn | ~300 €/mois (API IA, outils), Kyle seul |
-| Runway | long si bootstrap (coût fixe faible) |
-| Rev/Employee | ~37 k$ (1 personne) |
-| Rule of 40 | n.d. (croissance non mesurable) |
+| Users (an 1) | 20 000 installations, 4 % payants = 800 abonnés |
+| ARPU | 40 $/an net après la part d'Apple (15 %) |
+| ARR (an 1) | ~32 000 $ |
+| CAC | 8 $ par abonné (vidéos et Reddit, majoritairement organique) |
+| LTV | 40 $ × 1,3 an = ~52 $ |
+| LTV/CAC | 6,5 |
+| Payback | ~3 mois |
+| Burn | ~300 $/mois (serveur, APIs, outils) |
+| Runway | illimité si Kyle travaille seul |
+| Rev/Employee | 32 000 $ (1 personne) |
+| Rule of 40 | non applicable (croissance de départ) |
 
-**Verdict santé : 🟡** : économie saine seulement si l'acquisition reste organique (ASO, TikTok parents). En paid, LTV/CAC < 3. Source des ordres de grandeur : [RevenueCat State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps) (non lu en entier), pas de données Crunchbase/Tracxn trouvées pour ces apps.
+Verdict santé : 🟡 économiquement sain mais petit ; le risque est l'acquisition, pas les coûts.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [Plan to Eat](https://apps.apple.com/us/app/plan-to-eat/id1215348056) | food #13 (100→13 en 9 j), 6 114 avis 4.8★ | 3 418 j | Recettes + menu + courses, abonnement annuel, essai 14 j | Perte de recettes au passage payant, pas d'export de liste |
-| [NeatEat](https://apps.apple.com/us/app/neateat-meal-planner/id6783742855) | food #8, 1 610 avis | 133 j | Planificateur de repas | Jeune, peu d'avis, peu de différenciation |
-| [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199) | food #3, 1 233 avis | n.d. | Planificateur et recettes | — |
-| [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) | food #4, 9 005 avis | n.d. | Plans de repas à budget | Version française absente (estimation) |
-| [Truffo](https://apps.apple.com/us/app/truffo/id6831080499) | food #32 (nouveau), 2 avis | 4 j | Food & drink | Trop jeune |
-| [Chow](https://apps.apple.com/us/app/chow-meal-planner-groceries/id6807514592) | food #22, 83 avis | 77 j | Repas + courses | Peu d'avis, croît vite |
-| [JetBack](https://apps.apple.com/us/app/jetback-flight-price-savings/id6744909694) | travel #16 (38→16), 820 avis | 576 j | Crédits aériens si le prix baisse, 99 $/an | 28 % de 1★ : « 99 $ avant de savoir » |
-| [CruiseSignal](https://apps.apple.com/us/app/cruisesignal-price-tracker/id6761544101) | travel #73, 52 avis | 185 j | Suivi du prix des croisières | Niche étroite, peu d'avis |
-| [Smart Printer App: iPrint](https://apps.apple.com/app/id6464109122) | business #28 (60→28), 15 285 avis | n.d. | Impression/scan iPhone, abonnement | Paywall à la semaine, imprimante non compatible découverte après achat |
-| [Printer app ®](https://apps.apple.com/us/app/printer-app/id1541008027) | business #46, 10 084 avis 4.1★ | 2 158 j | Impression depuis iPhone | Note 4.1 : place à prendre |
-| [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) | health #18 (69→18), 18 299 avis | n.d. | Coach santé IA | Leader bien noté, non |
-| [TeaserKit](https://x.com/AdarshSubham1/status/2124918402753941512) | ~100 $ MRR déclaré | ~1 mois | Teasers vidéo (outil créateur) | — |
-| [Garden – Sober Tracker](https://x.com/lucasvribeiro_/status/2124669588587856319) | 23 $ MRR déclaré | < 1 mois | Suivi de sobriété | Niche santé, règles Apple |
-| [HabitKit](https://x.com/SebastianRoehl/status/2126332522028241387) | 28 k$ MRR (tiers, non vérifié) | 4 ans | Suivi d'habitudes, 2 $/mois | Prouve le prix bas à fort volume |
-| [groupbuild.app](https://x.com/ramkoo9999/status/2125062941053702345) | 1 000 $ cumulés déclaré | 13 mois | Apps iOS d'un solo | — |
-
+| [Penny: Deal Scanner](https://apps.apple.com/us/app/penny-deal-scanner-alerts/id6762319872) | #10 shopping (27→10), 63 avis, 3,3★ | 190 j | Produits soldés à 1 centime, 29,99 $ | Paywall avant toute preuve : 11 avis sur 14 à 1★ |
+| [Scavenger](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) | #5 shopping, 412 avis, 4,8★ | 68 j | Même besoin, version mieux notée | Concurrent direct, à étudier |
+| [Drop: Clearance Finder](https://apps.apple.com/us/app/drop-clearance-finder/id6794188884) | #36 shopping le 17/11, 51 avis, 2,9★ | 114 j | Fins de série en magasin | Mal noté |
+| [HotStock](https://apps.apple.com/us/app/hotstock-in-stock-alerts/id1257690900) | #6 shopping, 15 575 avis | 3 355 j | Alertes de retour en stock | Pas de MAJ depuis 200 j |
+| [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151) | #25 education (37→25), 48 010 avis | 2 028 j | Premiers aliments bébé, 99,99 $/an | 54 % d'avis 1-2★, surtout prix |
+| [Yummy Bites](https://apps.apple.com/us/app/yummy-bites-baby-first-foods/id6761811654) | #97 lifestyle, 164 avis | 183 j | Premiers aliments bébé | Petite app qui encaisse |
+| [BLW Meals](https://apps.apple.com/us/app/blw-meals-starting-solids/id1540196240) | #48 food, 327 avis | 2 199 j | Repas pour sevrage en autonomie | Petite app qui encaisse |
+| [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471) | #11 health, 24 336 avis, 4,8★ | 1 900 j | Macros adaptatives, ~11 $/mois | Base d'aliments imprécise |
+| [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) | #18 health (70→18), 18 310 avis | — | Coach santé IA | Montée rapide |
+| [mise - meal planner](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) | #5 food, 5 575 avis | 171 j | Plan repas | Jeune app qui monte |
+| [Zero](https://apps.apple.com/us/app/zero-fasting-food-tracker/id1168348542) | #37 health, entrée, 445 329 avis | 3 628 j | Jeûne intermittent | Leader trop installé |
+| Airlearn (lien non relevé) | #47 education, entrée, 48 205 avis | — | Langues (voix, exclu du pari) | Vocal, non retenu |
+| [Cowboy+](https://apps.apple.com/us/app/cowboy/id1494157233) | #10 sports (29→10), 2,7★ | — | Vélo électrique (matériel) | Exclu : matériel |
+| [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971) | #8 sports, 12 582 avis, 4,9★ | — | Valeur de cartes à collectionner | Marques déposées, à éviter |
+| Teleprompter.com (lien non relevé) | #83 photo_video, entrée, 30 742 avis | — | Téléprompteur vidéo | Créateurs, à creuser plus tard |
 ## 💸 Apps qui font du cash
-**Revenus déclarés (déclaré, non vérifié)**
-- TeaserKit : ~100 $ MRR, 1 mois après lancement, 2026-11-23 · [post X](https://x.com/AdarshSubham1/status/2124918402753941512)
-- Garden – Sober Tracker : 23 $ MRR, 3 abonnés, 2026-11-23 · [post X](https://x.com/lucasvribeiro_/status/2124669588587856319)
-- groupbuild.app : 1 000 $ de revenu cumulé en 13 mois, 2026-11-24 · [post X](https://x.com/ramkoo9999/status/2125062941053702345)
-- HabitKit : 28 000 $ MRR, 25 100 abonnés payants en déc. 2025 (chiffres repris par un blog tiers, `déclaré, non vérifié`) · [BuildMVPFast](https://www.buildmvpfast.com/blog/602k-revenue-solo-indie-hacker-app-portfolio-breakdown-2026) · [post fondateur 2026-11-27](https://x.com/SebastianRoehl/status/2126332522028241387)
-- Écartés : posts à 12 k$ MRR en 6 jours ([X](https://x.com/hugofrfrr/status/2125586401198526891)), 8 940 $ MRR « sans une ligne de code » ([X](https://x.com/w1nklerr/status/2124913397787402260)) et 1 M$ ARR ([X](https://x.com/floriandarroman/status/2125206144583143782)) : app non nommée ou preuve absente.
+**Revenus déclarés** (déclaré, non vérifié) :
+- Jeune fondateur de 18 ans, app à 12k$ MRR en 6 jours, 2026-11-25 : [post X](https://x.com/hugofrfrr/status/2125586401198526891) (produit non nommé dans l'extrait, preuve faible).
+- HabitKit (Sebastian Röhl), app de suivi d'habitudes, 4 ans, a permis de quitter son emploi, 2026-11-27 : [post X](https://x.com/SebastianRoehl/status/2126332522028241387) ; recherche : 28k$ MRR, 25 100 abonnés fin 2025 (source : résultat de recherche, non vérifié).
+- App sortie il y a 2 mois : 300 € le mois 1, 1 496 € le mois 2, MRR 411 €, 2026-11-24 : [post X](https://x.com/zakisbuilding/status/2125021985876942862).
+- Garden, suivi de sobriété : 23 $ MRR, 3 abonnés, 2026-11-23 : [post X](https://x.com/lucasvribeiro_/status/2124669588587856319) (très petit, pas une preuve).
+- TeaserKit : 100 $ MRR, 2026-11-23 : [post X](https://x.com/AdarshSubham1/status/2124918402753941512).
+- Un SaaS « géré par agents » à 8 940 $ MRR, 2026-11-23 : [post X](https://x.com/w1nklerr/status/2124913397787402260) (promotionnel, à ignorer comme preuve).
 
-**App Store US, top grossing < 100k avis, hors jeux** (un rang n'est pas un revenu)
-- Food #3 [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199) (1 233 avis) : planificateur de repas et recettes.
-- Food #4 [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) (9 005 avis) : plans de repas à budget.
-- Food #8 [NeatEat](https://apps.apple.com/us/app/neateat-meal-planner/id6783742855) (1 610 avis) : planificateur de repas.
-- Travel #16 [JetBack](https://apps.apple.com/us/app/jetback-flight-price-savings/id6744909694) (820 avis, 38→16 en 9 j) : crédits quand le prix du vol baisse.
-- Business #28 [Smart Printer App: iPrint](https://apps.apple.com/app/id6464109122) (15 285 avis, 60→28) : impression et scan depuis iPhone, abonnement.
-- Productivity #17 [Grok Bot](https://apps.apple.com/us/app/grok-bot/id6794501026) : agrégateur de chat IA (grande marque, non copiable).
-- Health #11 [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471) (24 333 avis) : suivi de macros adaptatif.
-- Health #18 [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) (18 299 avis, 69→18 en 7 j) : coach santé IA.
+**App Store US, top grossing, moins de 100k avis, hors jeux et grandes marques :**
+- #3 shopping, [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226), 11 485 avis : suivi de colis par abonnement.
+- #5 shopping, [Scavenger: Penny Deal Finder](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165), 412 avis : liste de produits soldés à 1 centime.
+- #10 shopping, [Penny: Deal Scanner](https://apps.apple.com/us/app/penny-deal-scanner-alerts/id6762319872), 63 avis : mêmes produits, abonnement 29,99 $.
+- #11 health, [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471), 24 336 avis : suivi de macros adaptatif.
+- #25 education, [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151), 48 010 avis : premiers aliments du bébé.
+- #18 health, [Bevel: AI Health Coach](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249), 18 310 avis, 70→18 en 7 jours.
+- #12 lifestyle, [CHANI](https://apps.apple.com/us/app/chani-your-astrology-guide/id1532791252), 60 902 avis : astrologie.
+- #8 sports, [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971), 12 582 avis : prix de cartes à collectionner.
 
-**Jeunes apps qui gagnent déjà (< 365 j)**
-- [NeatEat](https://apps.apple.com/us/app/neateat-meal-planner/id6783742855) food #8, sortie 2026-07-17 (133 j) : planificateur de repas.
-- [Potto](https://apps.apple.com/us/app/potto-meal-planner/id6778760884) food #14 (19/11), 168 j : planificateur de repas.
-- [Chow](https://apps.apple.com/us/app/chow-meal-planner-groceries/id6807514592) food #22 (25/11), 77 j, 83 avis : repas et courses.
-- [CruiseSignal](https://apps.apple.com/us/app/cruisesignal-price-tracker/id6761544101) travel #73 (19/11), 185 j, 52 avis : suivi du prix des croisières.
-- [Truffo](https://apps.apple.com/us/app/truffo/id6831080499) food #32, 4 j, 2 avis : trop récent pour conclure.
-- **Places à prendre** (pas de MAJ > 180 j) : Samsung Food (200 j, food #59), Real Plans (248 j), Smart Printer App & Scanner (270 j, #93 business), Flightview (310 j, travel #61).
+**Jeunes apps (moins de 365 jours) :** Penny (190 j, #10 shopping, 63 avis) ; Scavenger (68 j, #5) ; [Drapiq.](https://apps.apple.com/us/app/drapiq/id6831544737) (22 j, #33 shopping) ; [Thrift Hunt](https://apps.apple.com/us/app/thrift-hunt-resale-scanner-ai/id6760717302) (248 j, #84) ; [Squish Alert NeeDoh](https://apps.apple.com/us/app/squish-alert-for-needoh-stock/id6816220167) (23 j, #62, alertes de stock) ; [Wingfall](https://apps.apple.com/us/app/wingfall-bird-hunting/id6836912259) (8 j, #59 sports, chasse aux oiseaux) ; Yummy Bites (183 j, #97 lifestyle).
+**Places à prendre (sans mise à jour > 180 j) :** HotStock, alertes de stock, #6 shopping, dernière MAJ il y a 200 j (15 575 avis) : voir le test « restock alerts ».
 
+## 🔬 App creusée #1 : Penny: Deal Scanner & Alerts
+**1. Identification** : [Penny](https://apps.apple.com/us/app/penny-deal-scanner-alerts/id6762319872), éditeur Rogue Labs LLC, sortie App Store 2026-05-22 (190 j), MAJ 2026-11-26, shopping, 3,33★ sur 63 notes, #10 shopping (27→10 en 9 j). Site : pennydeals.app. Fondateurs non trouvés.
+**2. Proposition de valeur** : les magasins (Home Depot, Dollar General, Lowe's…) soldent des produits à 0,01 $ sans l'annoncer ; l'app liste ces produits, avec allée et rayon. Cible : chasseurs de bonnes affaires. Prix : essai puis 29,99 $ (avis) ; la recherche web cite 14,99 $/mois pour la version Pro du site (non vérifié).
+**3. Les 3 décisions qui font l'argent** : onboarding qui montre le besoin sans donner la liste ; paywall posé avant toute liste (avis : « il faut payer pour regarder ») ; retour par alertes de nouveaux produits et guides par enseigne (`estimation`, tiré des notes de version).
+**4. Test des 3 traits** : ✅ émotion (la chasse au trésor, trouver un 65" à 1 977 $ au lieu de 5 299 $) ; ❌ résultat en quelques secondes (rien avant paiement) ; ❌ distribution intégrée (pas de partage, les gens passent par Discord et Facebook).
+**5. Ce qui manque** : 14 avis US (source apple) ; 12 sont à 1-2★ (86 %). Thèmes : paiement avant de voir : ~6/12 (50 %) ; prix qui ne correspondent pas ou peu de produits : ~4/12 (33 %) ; prélèvement après annulation : 2/12 (17 %). Citations : « You literally have to pay just to look for things » ; « cancelled… still charged ». MAJ il y a 2 j, pas de retard.
+**6. Acquisition** : pubs Meta non trouvées (pages homonymes écartées). Canaux : Discord, Facebook, blogs de « penny shopping », SEO (« dollar general penny list »).
+**7. Stack** (`estimation`) : app native iOS, backend avec base de produits alimentée par la communauté et des scrapers, notifications push, abonnement via StoreKit.
+**8. Réplication** : complexité 5/10. Verticaux adjacents : alertes de stock, fins de série. Niche : test « clearance finder » = 8/10 prenables, trois petites apps dans le top grossing (Scavenger #4-5, Drop #36, Penny #10). Angle pour Kyle : montrer des exemples réels avant le paywall. Temps : 4 semaines pour un MVP, mais la base de données est le vrai travail.
 
-## 🔬 App creusée #1 : Plan to Eat (food & drink)
-1. **Identification** : [Plan to Eat](https://apps.apple.com/us/app/plan-to-eat/id1215348056), éditeur Plan To Eat, LLC (indé, fondateurs non vérifiés), sortie App Store 2017-07-19, food & drink. Food #13 le 2026-11-28 (100→13 en 9 j), 6 114 avis 4.84★. MAJ il y a 20 j. Montée liée à la sortie du 7 nov. (mode « fait », suivi macros, vue mois iPad).
-2. **Valeur** : retrouver ses recettes (import web), planifier la semaine, courses auto. Cible : familles qui cuisinent. Prix : app gratuite, essai 14 j sans carte, abonnement annuel (montant non lu dans la fiche, `estimation` ~50 $/an).
-3. **Les 3 décisions** : onboarding = essai 14 j sans moyen de paiement (avis : « pas de carte bancaire »). Paywall = après l'essai, quand les recettes sont déjà importées (le coût de départ est élevé : `estimation`). Retour = rituel hebdomadaire menu → liste de courses, envoi vers Instacart/Walmart (avis 4★).
-4. **3 traits** : émotion pour une action ✅ (« je déteste cuisiner, ça devient facile ») ; résultat visible en secondes ✅ (import d'une recette en un partage) ; distribution intégrée ❌ (partage de menu non cité).
-5. **Ce qui manque** : 200 avis Apple, 2 à 1-2★ seulement (1 %) : 1 sur la perte de recettes (« Was free until it wasn't. Lost my recipes »), 1 sur la navigation (« Do not like the navigation changes »). Chez les 3★ : pas d'export vers iOS Rappels, tous les ingrédients ajoutés d'office. Base trop mince pour un thème solide. Pas de MAJ ancienne.
-6. **Acquisition** : pubs Meta non trouvées (page d'app non identifiée). Canaux : bouche-à-oreille, import web, partenariat Instacart. SEO : `meal planner app` 2 400/mois.
-7. **Stack** : non communiquée (`estimation` : app native iOS + web, import de recettes par scraping/IA).
-8. **Réplication** : complexité 5/10 (import de recettes + liste de courses + sync). Verticaux : enfants difficiles, sans gluten, meal prep. Niche : les nouveaux concurrents (NeatEat, Whipp, Potto) sont jeunes, Samsung Food et Real Plans n'ont pas bougé depuis 200+ j. Angle Kyle : France (voir Twist Lab). Temps : 5-6 semaines.
+## 🔬 App creusée #2 : Solid Starts: Baby First Foods
+**1. Identification** : [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151), SolidStarts LLC, sortie 2021-05-10, MAJ 2026-11-25, education, 4,91★ sur 48 010 notes, #25 education (37→25). Entreprise sans investisseurs extérieurs (source : [Foundry](https://www.builtbyfoundry.io/blog/jenny-best-solid-starts-baby-food-app)), revendique 6 M d'utilisateurs. Page Facebook : 500 845 likes.
+**2. Proposition de valeur** : guide sur l'introduction des solides (méthode BLW), pédiatres, vidéos, suivi d'aliments, aide à l'étouffement. Cible : parents de bébés de 6 mois. Prix : 19,99 $/mois ou 99,99 $/an (source : [Adapty](https://adapty.io/paywall-library/solid-starts-baby-first-foods/)). Revenus estimés 0,5 à 2,5 M$/mois par des sites tiers (`estimation`, écart énorme).
+**3. Les 3 décisions** : onboarding qui demande compte, email, prénom et âge de l'enfant avant le prix (avis) ; paywall posé après ces données, tout est verrouillé sauf un quiz et un guide d'étouffement ; retour par le suivi quotidien des aliments essayés et le planificateur.
+**4. Test des 3 traits** : ✅ émotion (peur d'étouffer ou d'allergie) ; ✅ résultat en secondes (taper un aliment, voir comment le servir) ; ❌ distribution (peu de partage dans le produit ; la distribution vient d'Instagram et des créateurs).
+**5. Ce qui manque** : 200 avis US (source apple), 108 sont à 1-2★ (54 %). Sur les 30 pires affichés (comptage manuel) : ~18 (60 %) prix et paywall opaque ; ~7 (23 %) connexion qui saute, données perdues, plantages ; ~3 (10 %) essai annulé mais prélevé. Citations : « Paid for a lifetime subscription… now everything is paywalled » ; « Now $100 a year, was $10 ». MAJ il y a 3 j.
+**6. Acquisition** : 19 pubs Meta actives, dont 4 lancées depuis 7 jours (page Solid Starts, 500 845 likes, à vérifier). Formats : 14 vidéo, 2 image, 2 DCO, 1 carrousel. Accroches : « Think babies can't have ANY salt… ? » ; « Hot take: baby food puffs aren't necessary » ; « The one thing I wish I'd added to my registry » (40 % de remise Black Friday). Canaux : Instagram, créateurs.
+**7. Stack** (`estimation`) : app native iOS et Android, vidéos hébergées, base de contenu éditorial, paywall Adapty.
+**8. Réplication** : complexité 6/10 (le contenu validé par des experts est le fossé). Niches : tests « baby led weaning » BUILD, « allergen tracker baby » BUILD, Yummy Bites #97 avec 164 avis. Angle : suivi d'allergènes pour parents, prix plat, sans compte forcé. Temps : 5 semaines.
 
-## 🔬 App creusée #2 : JetBack (travel)
-1. **Identification** : [JetBack](https://getjetback.com/), sortie App Store 2025-04-30 (576 j), lancement presse juillet 2025 ([GlobeNewswire](https://www.globenewswire.com/news-release/2025/07/29/3123658/0/en/jetback-launches-to-help-travelers-automatically-get-airline-credits-when-flight-prices-drop.html)), travel. Travel #16 (38→16 en 9 j), 820 avis 4.7★, MAJ du jour.
-2. **Valeur** : transférer l'e-mail de confirmation, l'app surveille le tarif et obtient un crédit si le prix baisse. Cible : voyageurs fréquents aux compagnies US. Prix : 99,99 $/an ([site](https://getjetback.com/)), la fiche montre aussi un palier à 49,99 $. Garantie « au moins le prix de l'abonnement » la première année.
-3. **Les 3 décisions** : onboarding = connexion Apple + accès e-mail, long (avis : « extensive setup experience »). Paywall = **après** la configuration, avant toute preuve d'économie (c'est le point qui fait payer et qui fâche). Retour = notifications « crédit obtenu ».
-4. **3 traits** : émotion ✅ (récupérer de l'argent) ; résultat en secondes ❌ (il faut attendre une baisse de prix) ; distribution intégrée ❌.
-5. **Ce qui manque** : 130 avis Apple, 38 à 1-2★ (29 %). Sur les 30 pires affichés : 40 % « aucune économie / ne marche pas » (« 10 flights and not even a cent saved »), 30 % prix pas annoncé avant l'abonnement (« $100 up front before I even know that it could be helpful »), 17 % garantie de remboursement non honorée. Un utilisateur propose le modèle commission : « I am ready to pay 20% of all the money you save ». Pas de vols internationaux (avis). App à jour.
-6. **Acquisition** : pubs Meta non trouvées (page « Jetback Covers Band » écartée). Canaux : presse voyage ([The Points Guy](https://thepointsguy.com/travel/get-money-back-on-flights/)), SEO `flight price tracker` 18 100/mois.
-7. **Stack** : `estimation` : lecture d'e-mails (OAuth), suivi de prix par API de tarifs, notifications push.
-8. **Réplication** : complexité 8/10 (données de prix fiables, règles des compagnies). Niche : leader qui déçoit avec 29 % de 1-2★, concurrents minuscules (Autopilot Travel Savings 32 avis, Pricemend 2 avis). Angle Kyle : suivi des baisses sans avance de 99 $, preuve avant paiement. Temps : 8-10 semaines.
-
-## 🔬 App creusée #3 : iPrint / Smart Printer App (business)
-1. **Identification** : [Smart Printer App: iPrint](https://apps.apple.com/app/id6464109122), business. Business #28 (60→28 en 9 j), 15 285 avis. Date de sortie non lue. MAJ récente (Liquid Glass, mode sombre). Éditeur non identifié. Famille d'apps très proche : Smart Printer App & Scanner (#93, 82 672 avis, MAJ il y a 270 j), Printer app ® (#46).
-2. **Valeur** : imprimer et scanner depuis iPhone sur une imprimante Wi-Fi (OCR, AirPrint). Cible : particuliers et télétravailleurs. Prix : abonnement, « 3 essais gratuits puis essai 3 jours » ([fiche](https://apps.apple.com/us/app/smart-printer-app-iprint-scan/id6751080172)), 9,99 $/semaine cité par un avis de l'app jumelle ([analyse Glotier](https://glotier.com/apps/smart-printer-print-documents), tiers).
-3. **Les 3 décisions** : onboarding = connexion à l'imprimante puis paywall dès le lancement (avis). Paywall = avant que l'imprimante fonctionne, quand l'utilisateur est pressé d'imprimer. Retour = besoin ponctuel, rétention faible (`estimation`).
-4. **3 traits** : émotion ❌ (corvée utilitaire) ; résultat en secondes ✅ (la page sort) ; distribution intégrée ❌.
-5. **Ce qui manque** : 37 avis Apple, 16 à 1★, aucun à 2★. Sur les 16 : 56 % « ne marche pas / config pénible » (« Never seems to work right »), 31 % prix et abonnement (« can't locate where to cancel »), 13 % imprimante non prise en charge (« no way to find that out before you buy »). Glotier, sur 319 avis (tiers) : 45 % des négatifs citent l'abonnement obligatoire. Smart Printer App & Scanner : pas de MAJ depuis 270 j.
-6. **Acquisition** : pubs Meta non trouvées (aucune page d'app sûre, 6 pages écartées). Canaux : recherche App Store (`print from iphone`), SEO `printer app` 2 900/mois, CPC 2,63 $.
-7. **Stack** : `estimation` : AirPrint/IPP natif, OCR Vision, StoreKit.
-8. **Réplication** : complexité 5/10 (IPP est standard, le dur est la compatibilité). Niche : leaders mal aimés, mais HP (4,3 M d'avis) tient la recherche large. Angle : vérifier la compatibilité de l'imprimante **avant** le paywall, prix annuel affiché. Temps : 4-5 semaines.
+## 🔬 App creusée #3 : MacroFactor
+**1. Identification** : [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471), Stronger By Science Technologies LLC, sortie 2021-09-15, MAJ 2026-11-19 (allemand ajouté), health & fitness, 4,84★ sur 24 336 notes, #11 health. Fondateurs : sources en désaccord (Greg Nuckols ou Cory Davis), non vérifié. Jeff Nippard est cité dans les avis.
+**2. Proposition de valeur** : suivi de calories et macros avec algorithme qui ajuste la cible chaque semaine. Cible : sportifs. Prix : environ 11 $/mois, 71 $/an (avis). Revenus : Sensor Tower affiche 2 M$ sur un mois côté Apple (`estimation`, non vérifié).
+**3. Les 3 décisions** : onboarding qui demande beaucoup de données ; paywall dès la fin de l'essai de 2 semaines, avec perte des données à l'arrêt (avis) ; retour par le poids et l'ajustement hebdomadaire.
+**4. Test des 3 traits** : ❌ émotion forte (outil de discipline) ; ❌ résultat en secondes (l'avis dit « pas intuitif ») ; ❌ distribution intégrée (vient de YouTubeurs : Jeff Nippard, etc.).
+**5. Ce qui manque** : 200 avis US (source apple), 56 sont à 1-2★ (28 %). Sur les 30 pires affichés (comptage manuel) : ~10 (33 %) base d'aliments et scan inexacts ; ~10 (33 %) prix, essai, prélèvement ; ~6 (20 %) trop compliqué. Citations : « Literally 1/5 things I eat show up » ; « cooked rice calculates as raw rice ». MAJ il y a 9 j.
+**6. Acquisition** : 0 pub Meta active (page 2 068 likes, à vérifier). Canal principal : YouTubeurs de musculation, communauté Facebook privée.
+**7. Stack** (`estimation`) : app native, base d'aliments vérifiée, intégration Apple Santé.
+**8. Réplication** : complexité 7/10 pour un suivi complet (base d'aliments), 4/10 pour un planificateur de repas à macros sans scan. Tests : « macro tracker » 0/10 prenables (ÉCARTÉ), « meal planner macros » 5/10 prenables, mise #5 food avec 5 575 avis. Angle : ne pas copier le suivi, prendre le plan et la liste de courses. Temps : 5 semaines.
 
 ## 📈 Tendances Émergentes
-- **Accroches publicitaires** : aucune pub Meta exploitable cette semaine (3 apps creusées, 0 page d'app sûre). Accroches relevées dans les avis et fiches : « les crédits arrivent comme par magie » (JetBack), « Your Ultimate Printing Solution » (iPrint), « retrouver la joie de planifier » (Plan to Eat). À tester à la place : le prix affiché d'avance, plainte n°1 des trois apps.
-- **Paywall perçu comme piège** : sur les trois apps creusées, la plainte vient du moment où le prix apparaît (99 $ avant preuve, 9,99 $/semaine avant que l'imprimante marche). Un prix affiché dès l'écran 1 est une différence vendable.
-- **Planificateurs de repas jeunes** : Whipp, TapCook, mise, NeatEat, Potto, Chow, tous nés en 2026, dans le top 25 food. Le besoin est prouvé, la différenciation faible.
-- **Agents IA et vibe coding** : GitHub Trending dominé par des skills et harness d'agents (plannotator, last30days, n8n nod). Sur X, des revenus en 6 jours sans preuve : prudence.
-- **Revenus indé réalistes** : 23 à 321 $ MRR sont les montants vérifiables sur X cette semaine. HabitKit (2 $/mois, fort volume) montre qu'un prix bas fonctionne.
-- **Sécurité** : skimming WebRTC sur des sites de shopping (HN 476 pts), signal de confiance pour les apps de paiement et mots de passe (« password book for your parents », idée à 5/10 de difficulté sur X).
+- **Accroches publicitaires** (seule app avec pubs trouvées : Solid Starts) : le rappel de mythe (« Think babies can't have ANY salt ? »), l'opinion tranchée (« Hot take »), le cadeau de naissance en promotion Black Friday (−40 %). Aucune pub trouvée pour Penny ni MacroFactor.
+- **Plainte commune aux 3 apps creusées** : le prix arrive après la collecte de données ou sans essai (Penny : 11/14 avis à 1★ ; Solid Starts : 60 % des pires avis ; MacroFactor : ~33 %). Un produit qui montre un résultat avant le paywall est un trou répété.
+- **Petites apps jeunes dans le top grossing shopping** : Penny, Scavenger, Drop, Squish Alert, Drapiq. : alertes et fins de série, des apps de moins d'un an.
+- **Revenus déclarés** : les posts X de la semaine sont de petits montants (23 à 411 $ MRR) ; seul HabitKit apporte un chiffre solide (28k$ MRR fin 2025).
+- **GitHub Trending (semaine)** : agents de code et outils autour (plannotator, chrome-devtools-mcp, last30days-skill, n8n nod). Pas de signal grand public.
+- **Hacker News** : Audible retire le téléchargement des livres achetés (1 246 pts) ; Gmail « Send as » se termine en janvier 2027 (342 pts) : deux irritants à surveiller pour des outils de sauvegarde.
