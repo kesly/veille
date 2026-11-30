@@ -1,203 +1,222 @@
-# 🔥 Market Scan — 2026-11-29
+# 🔥 Market Scan — 2026-11-30
 
-> Collecte : treg 5/5 sources, 21 tests App Store (source apple), 5 recherches extended, GitHub Trending ok, 0 page lue (collecteur `read` non utilisé), 3 candidats creusés.
+> Collecte : treg 5/5 sources, 21 tests App Store (source apple), 3 recherches extended + 1 demande (30 mots-clés), GitHub Trending ok, 1 page lue, 3 candidats creusés (avis lus : ClaimHunt 60, MeAgain 200, AntiqSnap 150).
 
 ## 📊 Résumé Exécutif
 - Apps au radar : 15 · creusées : 3
-- Mon pari : Pari #1 Plan repas à macros + liste de courses (BUILD, 6,75/10)
-- Twist Lab : 18 twists testés, 6 BUILD, 6 À CREUSER, 6 ÉCARTÉS
+- Mon pari : Pari #1 Valeur de timbres et disques, prix vendus (BUILD, 6,6/10)
+- Twist Lab : 21 twists testés, 6 BUILD, 10 À CREUSER, 5 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
-| Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
-|---|---|---|---|---|
-| Penny / fins de série (shopping) | Penny 27→#10, Scavenger #5, Drop #36, Offload AI 35→#20 (9 j) | « clearance finder app » 30/mois, CPC 1,97 $ | Penny 3,3★, 63 avis, 11/14 avis à 1★ pour le paywall | **Oui** : 8/10 places prenables, aucun vrai leader |
-| Alertes de stock (shopping) | HotStock #6, TrackaLacker #17 ; Squish Alert 74→#62 | « restock alerts app » 70/mois, CPC 0,69 $, courbe 50→110 | HotStock : MAJ il y a 200 j, 15 575 avis | **À creuser** : demande qui monte, CPC bas |
-| Premiers aliments bébé (education) | Solid Starts 37→#25 ; Yummy Bites #97 | « baby led weaning » 49 500/mois (recherche large) | Solid Starts 99,99 $/an, 54 % d'avis 1-2★ | **Oui** : 8/10 prenables, petites apps qui encaissent |
-| Macros et plan repas (health, food) | Bevel 70→#18, MacroFactor #11, mise #5 food | « macro tracker app » 1 000/mois, CPC 3,68 $ ; « meal planner app » 2 400, CPC 5,38 $ | MacroFactor : base d'aliments imprécise, paywall | **À creuser** : suivi saturé (0/10), mais planificateur à 5/10 prenables |
-| Santé féminine / sommeil (health) | Clue 37→#12, RISE 58→#26 | « cycle tracker » 8 100, CPC 4,53 $ ; « sleep tracker » 12 100 | Leaders installés (Clue 408 893 avis) | **Non** : leaders solides |
-| Langues (education, vocal) | Airlearn et Teuida entrent, ELSA entre (7 j) | « language learning app » 27 100, CPC 4,31 $, courbe en baisse (40 500→8 100) | Marché vocal très concurrentiel | **Non** : vocal, demande qui baisse |
-| Cartes à collectionner et sports (sports) | Real Sports 33→#15, Card Ladder #8 | non testé | Marques déposées | **Non** : marques et licences |
-| VPN et utilitaires (productivity) | VPN et TunnelBear entrent | non testé | Marché de gros acteurs | **Non** : leaders installés |
+Sources : bloc « Où l'argent bouge », demande Google US (`demand`), tests `keywords`. Un rang n'est pas un revenu.
 
-Vitesse des notes : Cloaked (+441 notes/j) et Camtro (+210/j) sont hors paris ; aucune app des niches ci-dessus ne figure dans le bloc « Vitesse des notes ». Note : l'environnement affiche 17 apps qui montent en health et 24 en sports.
+| Niche (catégorie) | Mouvement | Demande | Leaders et faiblesse | Part à prendre |
+|---|---|---|---|---|
+| Règlements et argent non réclamé (finance) | ClaimHunt 32→18 (3 j), Payout 50→38, Collect #10, Rightfully #40, TapClaim #100 entré | « class action settlement » 40 500/mois, CPC 5,61 $, courbe irrégulière | Settlemate 76k avis 4,8★ ; ClaimHunt 3,6k avis : 1★ = paywall avant résultat | à creuser : 2/10 prenables sur « settlement claim checker », 5/10 sur « unclaimed money finder » |
+| Résiliation et remboursement d'abonnements (finance/utilities) | Cancel Subscriptions & Refund 81→55 (finance) ; MonoBoost #73, Subpilot #21 | « subscription refund » 590, CPC 6,77 $, +70 % sur 12 mois | Petites apps 3,4 à 4,6★, plusieurs sans MAJ (746 j) | oui : 8/10 prenables, pas de version française trouvée |
+| Santé GLP-1 (health) | MeAgain 65→48, Shotsy #69, Calorie Counter Numify 67→56 ; RP Diet Coach entré #81 | « glp-1 tracker » 480, CPC 3,44 $, hausse douce ; vitesse des notes : non listée | MeAgain 42k avis 4,8★ ; 1★ = synchro, doublons Apple Santé ; fonctions gratuites rares | à creuser : 6/10 prenables, mais volume faible |
+| Identification et valeur d'objets (reference) | Curio 48→36, Stamp Value #95 (21/11), VinylSnap #86, AntiqSnap #16, Kardo entré #93 | « coin identifier » 9 900, « stamp value » 4 400 (+130 % sur 12 mois), « vinyl record value » 1 600 | AntiqSnap 31k avis : 1★ = prix caché, estimations fausses ; VinylSnap sans MAJ 382 j | oui : timbres 8/10 et disques 7/10 prenables |
+| Médical pro et soignants (medical) | 29 apps en mouvement : MSK Sono 89→21, Chartnote 81→35, PillEye 45→25, Sugar Sense entré #53, Caring Village entré #56 | « blood sugar tracker » 1 300, CPC 5,14 $, concurrence HIGH | PillEye 2,9★ sur 225 avis ; apps pro avec peu d'avis | à creuser : réglementation santé lourde, à vérifier avant tout |
+| Histoires IA et séries courtes (entertainment) | Afizzy 83→57, HotDrama 93→63, Him AI #60, Popia entré #100 | « ai story app » 260, CPC 7,49 $, 110→720 sur 12 mois | Popia 2,3k avis, SeaHaze 3,8★ | à creuser : demande qui monte plus vite que l'offre, mais coût de contenu et modération |
+| Langues (education) | Teuida entré #44, Airlearn entré #52, HelloChinese entré #57, Busuu 64→48 | « language learning app » 27 100, CPC 4,31 $, courbe en baisse (40k→8k) | Leaders 100k+ avis | non : demande en recul, leaders gros (niche vocale, hors cible) |
+
+Niches vocales : 1 (langues). Catégories couvertes : finance, utilities, health, reference, medical, entertainment, education.
 
 ## 🧪 Twist Lab
-**Penny (shopping)**
-| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
-|---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Aperçu gratuit avant paywall | deal finder | ✅ | ✅ 5/10 | ✅ Scavenger #5 | BUILD | — |
-| Niche plus étroite | Fins de série en magasin | clearance finder | ❌ | ✅ 8/10 | ✅ 3 petites apps | À CREUSER | Peu de volume Google (30/mois) |
-| Nouveau format | Alertes de retour en stock | restock alerts | ❌ | ✅ 6/10 | ✅ TrackaLacker #17 | À CREUSER | Demande de 70/mois seulement |
-| Niche plus large | Suivi de colis | package tracker | ✅ | ❌ 1/10 | ❌ | ÉCARTÉ | Leaders installés |
-| Nouveau marché (FR) | Suivi de colis en français | fr:suivi colis | ✅ | ❌ 2/10 | ✅ | À CREUSER | Peu de places prenables |
-| Nouveau marché (FR) | Alertes de stock en français | fr:alerte stock | ✅ | ✅ 6/10 | ✅ | ÉCARTÉ | Le test renvoie la bourse, pas le commerce : verdict BUILD de l'outil écarté à la main |
+Colonnes Demande, Classable, Argent et Verdict tirées de `keywords`. FR = Store français.
 
-**Solid Starts (education)**
-| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
-|---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Guide BLW à prix plat | baby led weaning | ✅ | ✅ 8/10 | ✅ BLW Meals #48 | BUILD | — |
-| Niche plus étroite | Suivi d'allergènes | allergen tracker baby | ✅ | ✅ 6/10 | ✅ Yummy Bites #97 | BUILD | — |
-| Nouveau format | Journal des premiers aliments | baby food tracker | ❌ | ✅ 6/10 | ✅ (gros acteurs) | À CREUSER | Aucune demande Google, leaders gros |
-| Nouveau public | Plan repas tout-petits | toddler meal planner | ❌ | ✅ 7/10 | ✅ Feeding Littles #50 | À CREUSER | Demande nulle |
-| Niche plus étroite | Enfants difficiles | picky eater | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune app du top grossing (déjà vu 2 fois) |
-| Nouveau marché (FR) | Diversification alimentaire | fr:diversification alimentaire | ✅ | ✅ 8/10 | ❌ | À CREUSER | Aucune app qui gagne ; variante « aliments bébé » = BUILD mais dominée par les apps grossesse |
+**ClaimHunt**
 
-**MacroFactor (health)**
-| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Niche plus étroite | Suivi des macros | macro tracker | ✅ | ❌ 0/10 | ❌ | ÉCARTÉ | Leaders trop installés |
-| Niche plus étroite | Suivi des protéines | protein tracker | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | Mêmes leaders |
-| Nouveau format | Plan repas avec macros | meal planner macros | ✅ | ✅ 5/10 | ✅ mise #5 | BUILD | — |
-| Nouveau marché (FR) | Compteur de calories en français | fr:compteur calories | ✅ | ✅ 3/10 | ✅ Bitepal #88 | BUILD | — (variante fr:suivi macros : BUILD) |
-| Nouveau public | Liste de courses à macros | grocery list macros | ✅ | ✅ 5/10 | ✅ Plan to Eat #13 | BUILD | — |
-| Nouveau public | Budget serré | calorie counter budget | ✅ | ❌ 1/10 | ❌ | ÉCARTÉ | Leaders installés |
+| Plainte n°1 corrigée | Résultat gratuit avant paiement | settlement claim checker | ✅ | ❌ 2/10 | ✅ | À CREUSER | Collect, ClaimHunt, Settlemate tiennent le haut |
+| Niche plus étroite | Fuites de données seulement | data breach settlement | ✅ 1 600 | ❌ 2/10 | ✅ | À CREUSER | Collect #1, gros acteurs sécurité |
+| Nouveau format | Argent non réclamé des États | unclaimed money finder | ❌ 590 | ✅ 5/10 | ✅ | À CREUSER | Demande faible |
+| Nouveau public | Abonnés qui veulent un remboursement | subscription refund | ❌ 590 | ✅ 8/10 | ✅ | À CREUSER | Demande faible |
+| Nouveau marché | Actions de groupe en France (FR) | action de groupe | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | Résultats = jeux ; aucune app qui gagne |
 
-18 twists testés : 6 BUILD, 6 À CREUSER, 6 ÉCARTÉS
+**MeAgain**
+
+| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+|---|---|---|---|---|---|---|---|
+| Niche plus étroite | Journal d'effets secondaires | side effects tracker | ✅ | ✅ 5/10 | ✅ MeAgain #35 | BUILD | — |
+| Niche plus étroite | Protéines pour GLP-1 | glp-1 protein tracker | ❌ 0 | ✅ 4/10 | ❌ | ÉCARTÉ | Aucune demande Google, déjà vu |
+| Niche plus étroite | Rotation des sites d'injection | injection site tracker | ❌ 10 | ✅ 7/10 | ❌ | ÉCARTÉ | 10 recherches/mois, aucune app qui gagne |
+| Nouveau public | Tous traitements amaigrissants | weight loss medication tracker | ❌ 0 | ✅ 4/10 | ❌ | ÉCARTÉ | Foodvisor, Cronometer trop gros |
+| Nouveau marché | Suivi d'injection en français (FR) | suivi injection | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune demande en France |
+| Nouveau marché | Suivi du poids sous médicament (FR) | suivi poids médicament | ✅ | ✅ 3/10 | ✅ | BUILD | — (l'argent vient d'apps bébé, pas de suivi GLP-1 : à vérifier) |
+| Plainte n°1 corrigée | Synchro Apple Santé fiable | glp-1 tracker | ❌ 480 | ✅ 6/10 | ✅ | À CREUSER | Volume faible |
+
+**AntiqSnap**
+
+| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+|---|---|---|---|---|---|---|---|
+| Niche plus étroite | Pièces de monnaie | coin identifier | ✅ 9 900 | ✅ 5/10 | ✅ gros acteurs (#5 : 313k avis) | BUILD | — (risque : leaders très gros) |
+| Niche plus étroite | Timbres | stamp value | ✅ 4 400 | ✅ 8/10 | ✅ #95 | BUILD | — |
+| Niche plus étroite | Disques vinyles | vinyl record value | ✅ 1 600 | ✅ 7/10 | ✅ VinylSnap #86 | BUILD | — |
+| Nouveau public | Pierres et minéraux | rock identifier | ✅ | ✅ 6/10 | ✅ | BUILD | — (gros acteurs, hors sujet de valeur) |
+| Nouveau public | Revendeurs de brocante | thrift scanner resale | ❌ | ✅ 9/10 | ✅ | À CREUSER | Peu de demande Google, ThriftAI #9 |
+| Nouveau format | Livres | book value scanner | ✅ | ✅ 6/10 | ❌ | À CREUSER | Aucune app qui gagne |
+| Nouveau marché | Antiquités en français (FR) | estimation antiquités | ❌ | ✅ 10/10 | ✅ Curio #36 | À CREUSER | Aucune app à 1 000 avis en FR |
+| Nouveau marché | Pièces en français (FR) | identifier pièce monnaie | ❌ | ✅ 8/10 | ✅ | À CREUSER | 2 apps à 1 000 avis seulement |
+| Niche plus étroite | Marques de poterie | pottery marks | ✅ | ✅ 8/10 | ❌ | À CREUSER | Aucune app qui gagne |
+
+21 twists testés : 6 BUILD, 10 À CREUSER, 5 ÉCARTÉS
 
 ## 🎯 Quoi builder
-### Pari #1 : Plan repas à macros et liste de courses
-- **L'idée** : pour les gens qui comptent leurs macros mais détestent saisir chaque repas ; une semaine de repas qui atteint la cible, avec la liste de courses, à 6,99 $/mois ou 49,99 $/an. Twist sur MacroFactor : nouveau format (planifier plutôt que consigner). Proche de « Plan repas budget » vu au rapport précédent (déjà vu 1 fois) ; nouveau : le test montre 5/10 places prenables.
-- **Les 3 tests** : « meal planner macros » : Demande ✅ (5 apps à 1 000 avis ou plus), Classable ✅ 5/10, Argent ✅ (mise #5 food), BUILD. « grocery list macros » : ✅ / ✅ 5/10 / ✅ Plan to Eat #13, BUILD.
-- **Preuve d'argent** : [mise - meal planner](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) #5 food, 5 575 avis, sortie il y a 171 jours ; [MealPrepPro](https://apps.apple.com/us/app/mealpreppro-planner-recipes/id1249805978) #22 food, 12 226 avis. Demande : « meal planner app » 2 400/mois, CPC 5,38 $, stable.
-- **Le trou** : MacroFactor : 28 % d'avis 1-2★ (56/200), ~33 % des pires pour base d'aliments inexacte (« Literally 1/5 things I eat show up »), ~33 % pour prix (source : fiche App Store). Les leaders du suivi ne planifient pas.
-- **Pièges** : aucune marque dans le nom (pas de MyFitnessPal, MacroFactor). Apple : règles santé, pas de conseil médical, plancher de calories raisonnable (un avis critique l'option 800 kcal). Données : base USDA gratuite, mais prix des courses non couverts.
-- **Fiche App Store** : nom « Macro Meal Planner » (18) ; sous-titre « Weekly plan and grocery list » (28) ; mots-clés « protein,diet,recipes,prep,calorie,fitness,cutting,bulking,shopping,nutrition,weekly,menu » (≈88).
-- **Pourquoi Kyle** : un SaaS de planification (recettes, calculs, abonnement) est son terrain ; pas de voix, pas de matériel.
-- **MVP** : 1) cible de macros et plan de 7 jours ; 2) liste de courses groupée ; 3) échange d'un repas en un tap. 5 semaines.
-- **Argent** : paywall après l'aperçu du premier plan de la semaine, 6,99 $/mois, 49,99 $/an, essai de 3 jours.
-- **Acquisition** : TikTok et Reddit (r/MealPrepSunday), « Ton plan de la semaine en 20 secondes ».
-- **Test en 48 h** : landing + 3 posts Reddit ; go si 100 inscriptions à la liste d'attente, stop sous 30.
+### Pari #1 : Valeur de timbres et disques, prix vendus
+- **L'idée** : pour les héritiers et collectionneurs, scanner un timbre ou un disque et voir la valeur sur ventes conclues, à 4,99 $/mois après un résultat gratuit. Twist sur AntiqSnap : niche plus étroite + plainte n°1 corrigée.
+- **Les 3 tests** : « stamp value » : Demande ✅ 4 400/mois, Classable ✅ 8/10, Argent ✅ Stamp Value Stamp Identifier #95 reference, BUILD. « vinyl record value » : ✅ 1 600, ✅ 7/10, ✅ VinylSnap #86, BUILD.
+- **Preuve d'argent** : [Stamp Value Stamp Identifier](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156) #95 reference (21/11), 3 837 avis ; [VinylSnap](https://apps.apple.com/us/app/vinylsnap-scan-value-record/id6748595105) #86, 3 668 avis ; AntiqSnap #16, 31 547 avis.
+- **Le trou** : sur 82 avis 1-2★ d'AntiqSnap, ~60 % dénoncent le « gratuit » trompeur et ~18 % des prix tirés d'annonces plutôt que de ventes (estimation, 150 avis Apple). VinylSnap sans mise à jour depuis 382 j.
+- **Pièges** : aucun nom de marque ni de catalogue déposé (Scott, Discogs, eBay) dans le nom ni les mots-clés ; les prix de ventes viennent de sources publiques dont les conditions sont à lire ; pas de règle Apple spécifique ; pas de licence si les prix sont agrégés par API autorisée.
+- **Fiche App Store** : nom `StampWorth: Stamp Value` (23) ; sous-titre `Sold prices, not asking` (23) ; mots-clés `philately,collector,identifier,rare,postage,vinyl,record,album,price,worth,appraisal,catalog,sold` (97).
+- **Pourquoi Kyle** : produit SaaS simple (photo, vision, base de prix), vendable seul, sans voix.
+- **MVP** : scan photo ; valeur et fourchette sur ventes conclues avec source ; collection avec total. 4 semaines.
+- **Argent** : le premier résultat est gratuit, paywall à la sauvegarde de la collection, 4,99 $/mois ou 29,99 $/an.
+- **Acquisition** : TikTok et Reddit des collectionneurs. Accroche : « Ton timbre vaut-il 3 $ ou 300 $ ? Résultat gratuit, sans carte. »
+- **Test en 48 h** : landing + vidéo TikTok ; go si 100 inscriptions à la liste d'attente (ou 3 % de clics sur la pub), stop sinon.
 
-### Pari #2 : Suivi d'allergènes pour premiers aliments, prix plat
-- **L'idée** : pour parents de bébés de 6 à 12 mois ; journal des premiers aliments avec rappel des allergènes à réintroduire, 29,99 $/an, aperçu gratuit complet. Twist sur Solid Starts : plainte n°1 corrigée (prix opaque, compte forcé).
-- **Les 3 tests** : « allergen tracker baby » : Demande ✅, Classable ✅ 6/10, Argent ✅ (Yummy Bites #97), BUILD. « baby led weaning » : ✅ (49 500/mois) / ✅ 8/10 / ✅ BLW Meals #48, BUILD.
-- **Preuve d'argent** : [Yummy Bites](https://apps.apple.com/us/app/yummy-bites-baby-first-foods/id6761811654) #97 lifestyle, 164 avis ; [BLW Meals](https://apps.apple.com/us/app/blw-meals-starting-solids/id1540196240) #48 food, 327 avis ; [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151) #25 education.
-- **Le trou** : Solid Starts : 54 % d'avis 1-2★ (108/200), 60 % des pires pour prix : « Now $100 a year, was $10 ». Source : fiche App Store.
-- **Pièges** : aucune marque (pas « Solid Starts », pas « Huckleberry »). Apple : contenu santé et enfants, il faut éviter tout conseil médical et citer des sources pédiatriques ; la réintroduction d'allergènes demande une relecture par un pédiatre. Données : contenu éditorial à écrire.
-- **Fiche App Store** : nom « First Foods Allergen Log » (24) ; sous-titre « Baby food tracker, no paywall » (27) ; mots-clés « baby,weaning,blw,solids,allergy,toddler,feeding,journal,infant,reintroduce,checklist » (≈82).
-- **Pourquoi Kyle** : produit simple (journal, rappels), marché anglophone et francophone (diversification : 8/10 prenables).
-- **MVP** : 1) liste de 100 aliments ; 2) journal avec rappels ; 3) partage du journal avec l'autre parent. 4 semaines.
-- **Argent** : paywall après 7 jours, 29,99 $/an.
-- **Acquisition** : Instagram et Reddit de parents ; « Le journal des premiers aliments, sans compte forcé ».
-- **Test en 48 h** : landing + post r/BabyLedWeaning ; go si 60 inscriptions, stop sous 20.
+### Pari #2 : Journal d'effets secondaires GLP-1, PDF pour le médecin
+- **L'idée** : pour les personnes sous traitement amaigrissant, journal de nausées et de symptômes avec courbe et PDF pour le médecin, 3,99 $/mois. Twist sur MeAgain : niche plus étroite (effets secondaires). Déjà vu 1 fois (plan protéines GLP-1) ; nouveau : twist testé BUILD, protéines ÉCARTÉ.
+- **Les 3 tests** : « side effects tracker » : Demande ✅ (5 apps à 1 000 avis ou plus), Classable ✅ 5/10, Argent ✅ MeAgain #35 health, BUILD. « suivi poids médicament » (FR) : ✅, ✅ 3/10, ✅ (argent d'apps bébé), BUILD, à vérifier.
+- **Preuve d'argent** : [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) #35 health, 42k avis ; [Shotsy](https://apps.apple.com/us/app/shotsy-glp-1-tracker/id6499510249) #69 health, 35k avis.
+- **Le trou** : MeAgain, 200 avis : 1-2★ trop rares (3) pour des parts ; 3★ citent saisie lourde et IA peu utile (« AI is not helpful »). Pas de version française testée ; volume « glp-1 tracker » faible (480/mois).
+- **Pièges** : aucun nom de médicament (Ozempic, Wegovy, Zepbound, Mounjaro) dans le nom, le sous-titre ni les mots-clés ; Apple impose des mentions santé et interdit les conseils médicaux ; pas de dosage conseillé.
+- **Fiche App Store** : nom `SideEffect Log: Dose Diary` (26) ; sous-titre `Nausea log + doctor PDF` (23) ; mots-clés `nausea,symptom,journal,injection,weekly,pill,report,glp1,health,medication,weight,shot,reminder` (95).
+- **Pourquoi Kyle** : app de saisie + export PDF, marché francophone sous-servi.
+- **MVP** : journal quotidien en 3 taps ; courbe symptômes vs dose ; PDF médecin. 3 semaines.
+- **Argent** : saisie gratuite, paywall sur le PDF et l'historique de plus de 30 jours, 3,99 $/mois.
+- **Acquisition** : Reddit (communautés de patients) et SEO. Accroche : « Montre à ton médecin ce que tu ressens vraiment. »
+- **Test en 48 h** : post Reddit + landing ; go si 50 inscrits ou 20 réponses « je l'utiliserais ».
 
-### Pari #3 : Chasse aux produits à 1 centime, aperçu avant paiement
-- **L'idée** : pour chasseurs de bonnes affaires ; trois produits réels visibles avant tout paiement, puis 9,99 $/mois. Twist sur Penny : plainte n°1 corrigée. Déjà vu 1 fois (« Liste Dollar General sans paywall caché ») ; nouveau : test « deal finder » BUILD et 3 petites apps dans le top grossing.
-- **Les 3 tests** : « deal finder » : Demande ✅, Classable ✅ 5/10, Argent ✅ (Scavenger #5), BUILD. « clearance finder » : ❌ / ✅ 8/10 / ✅, À CREUSER.
-- **Preuve d'argent** : [Scavenger](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) #5 shopping, 412 avis ; [Penny](https://apps.apple.com/us/app/penny-deal-scanner-alerts/id6762319872) #10, 63 avis.
-- **Le trou** : Penny : 86 % d'avis 1-2★ (12/14), ~50 % pour le paiement avant de voir : « You literally have to pay just to look ». Faible échantillon (14 avis).
-- **Pièges** : aucune marque (Home Depot, Dollar General, Lowe's) dans le nom, le sous-titre, l'icône ou les mots-clés. Données : liste alimentée par la communauté, démarrage à froid dur ; exactitude des prix non garantie (avis : « items don't ring up as a penny »). Apple : pas de règle particulière.
-- **Fiche App Store** : nom « Clearance Hunter Deals » (23) ; sous-titre « In-store markdown alerts » (23) ; mots-clés « penny,clearance,markdown,price,glitch,deals,savings,bargain,hunt,coupon » (≈70).
-- **Pourquoi Kyle** : scrapers, base de données et notifications sont du backend classique.
-- **MVP** : 1) liste par magasin et code postal ; 2) alertes ; 3) vote de confirmation. 5 semaines, plus la base de données.
-- **Argent** : paywall après 3 produits visibles, 9,99 $/mois.
-- **Acquisition** : Reddit et Facebook de chasseurs de bonnes affaires ; « Vois 3 trouvailles avant de payer ».
-- **Test en 48 h** : landing avec 3 exemples + post ; go si 80 inscriptions, stop sous 25.
+### Pari #3 : Argent non réclamé, résultat avant paiement
+- **L'idée** : pour les Américains, trouver règlements et argent non réclamé, résultat visible gratuit, 29,99 $/an pour les alertes et le suivi. Twist sur ClaimHunt : plainte n°1 corrigée. Déjà vu 1 fois (règlements sans connexion bancaire) ; nouveau : recherche « unclaimed money finder » testée (5/10 prenables).
+- **Les 3 tests** : « unclaimed money finder » : Demande ❌ 590/mois (CPC 7,59 $), Classable ✅ 5/10, Argent ✅ GetPaid #38 et Rightfully #40, À CREUSER. « settlement claim checker » : ✅, ❌ 2/10, ✅, À CREUSER.
+- **Preuve d'argent** : [Collect](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187) #10 finance ; [ClaimHunt](https://apps.apple.com/us/app/claimhunt-claim-settlement/id6755202426) #18 ; [Rightfully](https://apps.apple.com/us/app/rightfully-claim-free-money/id6757329492) #40, 163 avis.
+- **Le trou** : ClaimHunt, 60 avis : ~68 % des 1-2★ pour un paywall avant tout résultat (estimation), « scam » ; « need to pay just to even see ». Source : avis Apple.
+- **Pièges** : aucune marque de société poursuivie dans le nom ; données de règlements publiques mais à entretenir ; Apple exige des mentions finance et des prix clairs ; l'app ne doit pas promettre de gains.
+- **Fiche App Store** : nom `Claim Check: Unclaimed Money` (28) ; sous-titre `See what you're owed first` (26) ; mots-clés `settlement,refund,class action,payout,owed,cash,find,state,lawsuit,free,check,benefit` (86).
+- **Pourquoi Kyle** : SaaS à données, scraping et alertes, sans voix.
+- **MVP** : questionnaire d'achats ; liste de règlements éligibles gratuite ; alertes. 5 semaines (hors collecte).
+- **Argent** : paywall sur les alertes et le dépôt assisté, 29,99 $/an.
+- **Acquisition** : créateurs TikTok « argent oublié ». Accroche : « Voici ce qu'on te doit, sans payer d'abord. »
+- **Test en 48 h** : landing avec questionnaire ; go si 30 % des visiteurs finissent le questionnaire, stop sous 10 %.
 
-**Mon pari : #1 — Plan repas à macros et liste de courses** : seul pari BUILD avec la demande la plus forte (CPC 5,38 $) et le meilleur score pondéré. Tu décides.
+**Mon pari : #1 — Valeur de timbres et disques, prix vendus** : BUILD au meilleur score, avec 2 recherches validées, 8/10 places prenables sur les timbres et un leader de niche sans mise à jour.
 
 ## 🧮 Scorecard des paris
-| # | Pari | Marché 20 % | Complexité 15 % | Mise en marché 15 % | Concurrence 15 % | Revenu 20 % | Fit Kyle 15 % | Score | 3 traits | Verdict |
+| # | Pari | 📊 Marché 20 % | ⚙️ Complexité 15 % | ⏱️ Délai 15 % | 🏟️ Concurrence 15 % | 💰 Revenu 20 % | 🧑‍💻 Fit Kyle 15 % | Score | 3 traits | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Plan repas à macros | 8 | 7 | 6 | 5 | 7 | 7 | **6,75** | 1/3 | BUILD |
-| 2 | Suivi d'allergènes bébé | 7 | 6 | 6 | 6 | 7 | 6 | **6,40** | 2/3 | BUILD |
-| 3 | Chasse aux produits à 1 centime | 5 | 6 | 7 | 7 | 6 | 6 | **6,10** | 1/3 | BUILD |
+| 1 | Valeur de timbres et disques | 5 | 7 | 7 | 7 | 6 | 8 | 6,55 | 1 | BUILD |
+| 2 | Journal d'effets secondaires GLP-1 | 6 | 6 | 6 | 5 | 7 | 6 | 6,05 | 1 | BUILD |
+| 3 | Argent non réclamé, résultat d'abord | 6 | 5 | 5 | 5 | 7 | 6 | 5,75 | 2 | À CREUSER |
 
-Scores honnêtes mais subjectifs : le pari #3 dépend d'une base de données communautaire, le #2 d'une relecture pédiatrique.
+Scores honnêtes : marché étroit pour les timbres (niche de collectionneurs), concurrence 7 car 8/10 places prenables mais des leaders établis sur les pièces. Le pari #3 a 2 traits (émotion, résultat visible) mais une collecte de données lourde. Ordre : verdict puis score.
 
-## 💰 Unit Economics — Pari #1 : Plan repas à macros
-Toutes les valeurs sont des `estimation` à partir d'apps comparables (mise #5 food avec 5 575 avis ; MacroFactor ; sources : [Sensor Tower](https://app.sensortower.com/overview/1553503471?country=US), Tracxn). Aucune donnée directe sur le revenu de mise.
+## 💰 Unit Economics — Pari #1 : Valeur de timbres et disques
+Toutes les valeurs sont des estimations, sans source directe de revenu (comparables : Stamp Value Stamp Identifier #95 reference, VinylSnap #86 ; aucun chiffre public trouvé).
 
 | Indicateur | Estimation |
 |---|---|
-| Users (an 1) | 20 000 installations, 4 % payants = 800 abonnés |
-| ARPU | 40 $/an net après la part d'Apple (15 %) |
-| ARR (an 1) | ~32 000 $ |
-| CAC | 8 $ par abonné (vidéos et Reddit, majoritairement organique) |
-| LTV | 40 $ × 1,3 an = ~52 $ |
-| LTV/CAC | 6,5 |
-| Payback | ~3 mois |
-| Burn | ~300 $/mois (serveur, APIs, outils) |
-| Runway | illimité si Kyle travaille seul |
-| Rev/Employee | 32 000 $ (1 personne) |
-| Rule of 40 | non applicable (croissance de départ) |
+| ARR visé à 12 mois | 36 000 $ (≈ 3 000 $ MRR) |
+| ARPU | ~30 $/an par payant |
+| Users (payants) | ~1 200 payants, ~40 000 installations (conversion ~3 %) |
+| CAC | ~3 $ par installation organique/TikTok, ~100 $ par payant en pub |
+| LTV | ~45 $ (rétention 18 mois) |
+| LTV/CAC | ~0,45 en pub payante, > 3 en organique |
+| Payback | < 1 mois en organique, non rentable en pub seule |
+| Burn | ~400 $/mois (API vision, données, comptes) |
+| Runway | illimité si charges perso couvertes (solo) |
+| Rev/Employee | 36 000 $ (1 personne) |
+| Rule of 40 | non applicable à ce stade |
 
-Verdict santé : 🟡 économiquement sain mais petit ; le risque est l'acquisition, pas les coûts.
+Verdict santé : 🟡. Viable en solo si l'acquisition reste organique ; les leaders de niche (3 800 avis) montrent que le marché paye, mais l'économie dépend du coût des vérifications de prix.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [Penny: Deal Scanner](https://apps.apple.com/us/app/penny-deal-scanner-alerts/id6762319872) | #10 shopping (27→10), 63 avis, 3,3★ | 190 j | Produits soldés à 1 centime, 29,99 $ | Paywall avant toute preuve : 11 avis sur 14 à 1★ |
-| [Scavenger](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) | #5 shopping, 412 avis, 4,8★ | 68 j | Même besoin, version mieux notée | Concurrent direct, à étudier |
-| [Drop: Clearance Finder](https://apps.apple.com/us/app/drop-clearance-finder/id6794188884) | #36 shopping le 17/11, 51 avis, 2,9★ | 114 j | Fins de série en magasin | Mal noté |
-| [HotStock](https://apps.apple.com/us/app/hotstock-in-stock-alerts/id1257690900) | #6 shopping, 15 575 avis | 3 355 j | Alertes de retour en stock | Pas de MAJ depuis 200 j |
-| [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151) | #25 education (37→25), 48 010 avis | 2 028 j | Premiers aliments bébé, 99,99 $/an | 54 % d'avis 1-2★, surtout prix |
-| [Yummy Bites](https://apps.apple.com/us/app/yummy-bites-baby-first-foods/id6761811654) | #97 lifestyle, 164 avis | 183 j | Premiers aliments bébé | Petite app qui encaisse |
-| [BLW Meals](https://apps.apple.com/us/app/blw-meals-starting-solids/id1540196240) | #48 food, 327 avis | 2 199 j | Repas pour sevrage en autonomie | Petite app qui encaisse |
-| [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471) | #11 health, 24 336 avis, 4,8★ | 1 900 j | Macros adaptatives, ~11 $/mois | Base d'aliments imprécise |
-| [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) | #18 health (70→18), 18 310 avis | — | Coach santé IA | Montée rapide |
-| [mise - meal planner](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) | #5 food, 5 575 avis | 171 j | Plan repas | Jeune app qui monte |
-| [Zero](https://apps.apple.com/us/app/zero-fasting-food-tracker/id1168348542) | #37 health, entrée, 445 329 avis | 3 628 j | Jeûne intermittent | Leader trop installé |
-| Airlearn (lien non relevé) | #47 education, entrée, 48 205 avis | — | Langues (voix, exclu du pari) | Vocal, non retenu |
-| [Cowboy+](https://apps.apple.com/us/app/cowboy/id1494157233) | #10 sports (29→10), 2,7★ | — | Vélo électrique (matériel) | Exclu : matériel |
-| [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971) | #8 sports, 12 582 avis, 4,9★ | — | Valeur de cartes à collectionner | Marques déposées, à éviter |
-| Teleprompter.com (lien non relevé) | #83 photo_video, entrée, 30 742 avis | — | Téléprompteur vidéo | Créateurs, à creuser plus tard |
+| [Collect](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187) | #10 finance, 6 405 avis | 425 j | Trouver des règlements de recours collectifs, abonnement | Concurrence dense (2/10 prenables) |
+| [ClaimHunt](https://apps.apple.com/us/app/claimhunt-claim-settlement/id6755202426) | #18 finance (32→18) | 374 j | Même besoin, 8,99 $/sem ou ~50 $/an | Paywall avant résultat, cité par la majorité des 1★ lus (estimation) |
+| [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) | #20 finance, 5 337 avis | — | Payer ses dettes plus vite | CPC « debt payoff app » 11,36 $ |
+| [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) | #35 health (65→48), 42k avis | 597 j | Suivi GLP-1 + compagnon IA, gratuit + abonnement | Journal d'effets secondaires |
+| [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) | #20 health (56→20) | — | Coach santé IA | — |
+| [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) | #16 reference, 31 547 avis | 410 j | Scan d'antiquités, essai puis ~40 $ | Prix vendus plutôt qu'annonces |
+| [Stamp Value](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156) | #95 reference, 3 837 avis | 882 j | Valeur de timbres | 8/10 places prenables |
+| [VinylSnap](https://apps.apple.com/us/app/vinylsnap-scan-value-record/id6748595105) | #86 reference, 3 668 avis | 501 j | Valeur de disques vinyles, sans MAJ 382 j | Leader dormant |
+| [MSK Sono](https://apps.apple.com/us/app/msk-sono-ultrasound-guide/id6765696708) | #21 medical (89→21), 20 avis | 173 j | Guide d'échographie pour médecins | Besoin de légitimité médicale |
+| Caring Village | #56 medical | 3 825 j | Coordination d'aidants | App ancienne, 36 avis |
+| [Gene Keys](https://apps.apple.com/us/app/gene-keys-by-richard-rudd/id6783893428) | #81 lifestyle, 42 avis | 103 j | Développement perso, marque d'auteur | Dépend d'un auteur |
+| [Vessel](https://apps.apple.com/us/app/vessel-bible-study-notes/id6794259330) | #8 reference (27→8), 122 avis | — | Étude biblique et notes | Niche religieuse, 4 apps bibles au top |
+| [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) | #21 finance, 6 944 avis | 441 j | Résilier ses abonnements | 8/10 prenables, version française absente |
+| [Popia](https://apps.apple.com/us/app/popia-ai-stories-creators/id6757948021) | #100 all, #16 entertainment | — | Histoires IA | Gros acteur jeune, 2 318 avis |
+| [Voice Cursor](https://www.producthunt.com/products/voice-cursor) | 300 votes PH | lancement | Dictée et actions vocales sur Mac | Vocal, concurrence forte, pas de preuve d'argent |
+
+Catégories : finance, santé, référence, médical, lifestyle, divertissement, productivité. Vocal : 1 app. Revenus déclarés : voir section cash (CutAi, 1 762 $, 1 000 $).
+
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (déclaré, non vérifié) :
-- Jeune fondateur de 18 ans, app à 12k$ MRR en 6 jours, 2026-11-25 : [post X](https://x.com/hugofrfrr/status/2125586401198526891) (produit non nommé dans l'extrait, preuve faible).
-- HabitKit (Sebastian Röhl), app de suivi d'habitudes, 4 ans, a permis de quitter son emploi, 2026-11-27 : [post X](https://x.com/SebastianRoehl/status/2126332522028241387) ; recherche : 28k$ MRR, 25 100 abonnés fin 2025 (source : résultat de recherche, non vérifié).
-- App sortie il y a 2 mois : 300 € le mois 1, 1 496 € le mois 2, MRR 411 €, 2026-11-24 : [post X](https://x.com/zakisbuilding/status/2125021985876942862).
-- Garden, suivi de sobriété : 23 $ MRR, 3 abonnés, 2026-11-23 : [post X](https://x.com/lucasvribeiro_/status/2124669588587856319) (très petit, pas une preuve).
-- TeaserKit : 100 $ MRR, 2026-11-23 : [post X](https://x.com/AdarshSubham1/status/2124918402753941512).
-- Un SaaS « géré par agents » à 8 940 $ MRR, 2026-11-23 : [post X](https://x.com/w1nklerr/status/2124913397787402260) (promotionnel, à ignorer comme preuve).
+Source : collecte treg du 2026-11-30. Un rang n'est pas un revenu.
 
-**App Store US, top grossing, moins de 100k avis, hors jeux et grandes marques :**
-- #3 shopping, [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226), 11 485 avis : suivi de colis par abonnement.
-- #5 shopping, [Scavenger: Penny Deal Finder](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165), 412 avis : liste de produits soldés à 1 centime.
-- #10 shopping, [Penny: Deal Scanner](https://apps.apple.com/us/app/penny-deal-scanner-alerts/id6762319872), 63 avis : mêmes produits, abonnement 29,99 $.
-- #11 health, [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471), 24 336 avis : suivi de macros adaptatif.
-- #25 education, [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151), 48 010 avis : premiers aliments du bébé.
-- #18 health, [Bevel: AI Health Coach](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249), 18 310 avis, 70→18 en 7 jours.
-- #12 lifestyle, [CHANI](https://apps.apple.com/us/app/chani-your-astrology-guide/id1532791252), 60 902 avis : astrologie.
-- #8 sports, [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971), 12 582 avis : prix de cartes à collectionner.
+**Revenus déclarés (déclaré, non vérifié)**
+- CutAi : « 602 000 $ MRR » en 3 mois, fondateur de 19 ans, 2026-11-30, [post](https://x.com/KeoniThornhill1/status/2127249115537109147). Chiffre extraordinaire, aucune preuve fournie.
+- Premier app iOS : 1 762 $ en un mois, 2026-11-29, [post](https://x.com/Copypaster3000/status/2127190435936538777).
+- Apps iOS d'un solo : 1 000 $ cumulés en 13 mois, 2026-11-24, [post](https://x.com/ramkoo9999/status/2125062941053702345).
+- Garden (suivi de sobriété) : premiers 100 $, 2026-11-27, [post](https://x.com/lucasvribeiro_/status/2126440922489541119).
+- Build in public jour 104 : 172 € MRR sur objectif 1 k€, 2026-11-29, [post](https://x.com/tyd3n_/status/2127165600959250803).
+- SaaS r/SaaS : plus de 10 k$/mois après 4 ans, [post](https://www.reddit.com/r/SaaS/comments/1y8xdmf/). Contre-exemple : une app calories à 4 téléchargements et 0 $ après 6 mois, [post](https://x.com/Ilkinmamadov_/status/2127176713566306487).
 
-**Jeunes apps (moins de 365 jours) :** Penny (190 j, #10 shopping, 63 avis) ; Scavenger (68 j, #5) ; [Drapiq.](https://apps.apple.com/us/app/drapiq/id6831544737) (22 j, #33 shopping) ; [Thrift Hunt](https://apps.apple.com/us/app/thrift-hunt-resale-scanner-ai/id6760717302) (248 j, #84) ; [Squish Alert NeeDoh](https://apps.apple.com/us/app/squish-alert-for-needoh-stock/id6816220167) (23 j, #62, alertes de stock) ; [Wingfall](https://apps.apple.com/us/app/wingfall-bird-hunting/id6836912259) (8 j, #59 sports, chasse aux oiseaux) ; Yummy Bites (183 j, #97 lifestyle).
-**Places à prendre (sans mise à jour > 180 j) :** HotStock, alertes de stock, #6 shopping, dernière MAJ il y a 200 j (15 575 avis) : voir le test « restock alerts ».
+**App Store US, top grossing < 100k avis, hors jeux** (rang du jour)
+- [Collect – Settlement Finder](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187) : #10 finance, 6 405 avis, trouve des règlements de recours collectifs.
+- [ClaimHunt](https://apps.apple.com/us/app/claimhunt-claim-settlement/id6755202426) : #18 finance (32→18 en 3 j), 3 631 avis, idem, abonnement 8,99 $/sem.
+- [Ditch: Pay Off Debt Faster](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) : #20 finance, 5 337 avis, remboursement de dettes.
+- Chartnote: AI Medical Scribe (lien non fourni par treg) : #35 medical (81→35), 619 avis, notes cliniques par IA.
+- [MSK Sono](https://apps.apple.com/us/app/msk-sono-ultrasound-guide/id6765696708) : #21 medical (89→21), 20 avis, guide d'échographie pour médecins.
+- [Vessel: Bible Study & Notes](https://apps.apple.com/us/app/vessel-bible-study-notes/id6794259330) : #8 reference, 122 avis (27→8), étude biblique.
+- [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) : #16 reference, 31 547 avis, scan d'antiquités.
+- [Stamp Value Stamp Identifier](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156) : #95 reference le 21/11, 3 837 avis, valeur de timbres.
 
-## 🔬 App creusée #1 : Penny: Deal Scanner & Alerts
-**1. Identification** : [Penny](https://apps.apple.com/us/app/penny-deal-scanner-alerts/id6762319872), éditeur Rogue Labs LLC, sortie App Store 2026-05-22 (190 j), MAJ 2026-11-26, shopping, 3,33★ sur 63 notes, #10 shopping (27→10 en 9 j). Site : pennydeals.app. Fondateurs non trouvés.
-**2. Proposition de valeur** : les magasins (Home Depot, Dollar General, Lowe's…) soldent des produits à 0,01 $ sans l'annoncer ; l'app liste ces produits, avec allée et rayon. Cible : chasseurs de bonnes affaires. Prix : essai puis 29,99 $ (avis) ; la recherche web cite 14,99 $/mois pour la version Pro du site (non vérifié).
-**3. Les 3 décisions qui font l'argent** : onboarding qui montre le besoin sans donner la liste ; paywall posé avant toute liste (avis : « il faut payer pour regarder ») ; retour par alertes de nouveaux produits et guides par enseigne (`estimation`, tiré des notes de version).
-**4. Test des 3 traits** : ✅ émotion (la chasse au trésor, trouver un 65" à 1 977 $ au lieu de 5 299 $) ; ❌ résultat en quelques secondes (rien avant paiement) ; ❌ distribution intégrée (pas de partage, les gens passent par Discord et Facebook).
-**5. Ce qui manque** : 14 avis US (source apple) ; 12 sont à 1-2★ (86 %). Thèmes : paiement avant de voir : ~6/12 (50 %) ; prix qui ne correspondent pas ou peu de produits : ~4/12 (33 %) ; prélèvement après annulation : 2/12 (17 %). Citations : « You literally have to pay just to look for things » ; « cancelled… still charged ». MAJ il y a 2 j, pas de retard.
-**6. Acquisition** : pubs Meta non trouvées (pages homonymes écartées). Canaux : Discord, Facebook, blogs de « penny shopping », SEO (« dollar general penny list »).
-**7. Stack** (`estimation`) : app native iOS, backend avec base de produits alimentée par la communauté et des scrapers, notifications push, abonnement via StoreKit.
-**8. Réplication** : complexité 5/10. Verticaux adjacents : alertes de stock, fins de série. Niche : test « clearance finder » = 8/10 prenables, trois petites apps dans le top grossing (Scavenger #4-5, Drop #36, Penny #10). Angle pour Kyle : montrer des exemples réels avant le paywall. Temps : 4 semaines pour un MVP, mais la base de données est le vrai travail.
+**Jeunes apps (< 365 j) qui classent déjà**
+- [Gene Keys](https://apps.apple.com/us/app/gene-keys-by-richard-rudd/id6783893428) : #81 lifestyle, sortie il y a 103 j, 42 avis, astrologie/développement perso.
+- [MSK Sono](https://apps.apple.com/us/app/msk-sono-ultrasound-guide/id6765696708) : #21 medical, 173 j, 20 avis.
+- [GemShorts](https://apps.apple.com/us/app/gemshorts/id6791081622) : #96 entertainment, 95 j, 2,33★ sur 3 avis, séries courtes.
+- [VidEffect](https://apps.apple.com/us/app/videffect-ai-video-effects/id6751309957) : #96 utilities, 452 j, 22 avis, effets vidéo IA.
+- Places à prendre (sans mise à jour > 180 j) : The Movement Club (709 j, #67 fitness), VidEffect (447 j), Vetpocket (207 j, #40 medical), [GetPaid](https://apps.apple.com/us/app/getpaid-find-claim-money/id6770756969) (152 j, #38 finance).
 
-## 🔬 App creusée #2 : Solid Starts: Baby First Foods
-**1. Identification** : [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151), SolidStarts LLC, sortie 2021-05-10, MAJ 2026-11-25, education, 4,91★ sur 48 010 notes, #25 education (37→25). Entreprise sans investisseurs extérieurs (source : [Foundry](https://www.builtbyfoundry.io/blog/jenny-best-solid-starts-baby-food-app)), revendique 6 M d'utilisateurs. Page Facebook : 500 845 likes.
-**2. Proposition de valeur** : guide sur l'introduction des solides (méthode BLW), pédiatres, vidéos, suivi d'aliments, aide à l'étouffement. Cible : parents de bébés de 6 mois. Prix : 19,99 $/mois ou 99,99 $/an (source : [Adapty](https://adapty.io/paywall-library/solid-starts-baby-first-foods/)). Revenus estimés 0,5 à 2,5 M$/mois par des sites tiers (`estimation`, écart énorme).
-**3. Les 3 décisions** : onboarding qui demande compte, email, prénom et âge de l'enfant avant le prix (avis) ; paywall posé après ces données, tout est verrouillé sauf un quiz et un guide d'étouffement ; retour par le suivi quotidien des aliments essayés et le planificateur.
-**4. Test des 3 traits** : ✅ émotion (peur d'étouffer ou d'allergie) ; ✅ résultat en secondes (taper un aliment, voir comment le servir) ; ❌ distribution (peu de partage dans le produit ; la distribution vient d'Instagram et des créateurs).
-**5. Ce qui manque** : 200 avis US (source apple), 108 sont à 1-2★ (54 %). Sur les 30 pires affichés (comptage manuel) : ~18 (60 %) prix et paywall opaque ; ~7 (23 %) connexion qui saute, données perdues, plantages ; ~3 (10 %) essai annulé mais prélevé. Citations : « Paid for a lifetime subscription… now everything is paywalled » ; « Now $100 a year, was $10 ». MAJ il y a 3 j.
-**6. Acquisition** : 19 pubs Meta actives, dont 4 lancées depuis 7 jours (page Solid Starts, 500 845 likes, à vérifier). Formats : 14 vidéo, 2 image, 2 DCO, 1 carrousel. Accroches : « Think babies can't have ANY salt… ? » ; « Hot take: baby food puffs aren't necessary » ; « The one thing I wish I'd added to my registry » (40 % de remise Black Friday). Canaux : Instagram, créateurs.
-**7. Stack** (`estimation`) : app native iOS et Android, vidéos hébergées, base de contenu éditorial, paywall Adapty.
-**8. Réplication** : complexité 6/10 (le contenu validé par des experts est le fossé). Niches : tests « baby led weaning » BUILD, « allergen tracker baby » BUILD, Yummy Bites #97 avec 164 avis. Angle : suivi d'allergènes pour parents, prix plat, sans compte forcé. Temps : 5 semaines.
+## 🔬 App creusée #1 : ClaimHunt (finance, chercheur de règlements)
+1. **Identification** : [ClaimHunt](https://apps.apple.com/us/app/claimhunt-claim-settlement/id6755202426) (Push Apps), sortie App Store 2025-11-20, MAJ il y a 6 j, finance, gratuite à l'installation. #18 top grossing finance (32→18 en 3 j), 3 631 notes 4,78★. Fondateurs : non trouvés.
+2. **Proposition** : problème, des règlements de recours collectifs que le public ne réclame pas. Solution : questions sur ses achats, puis liste de règlements et liens vers les formulaires officiels (l'app ne dépose pas pour vous). Cible : grand public américain. Prix : 8,99 $/sem, ~50 $/an, ~200 $ à vie (avis + [MoneyPilot](https://www.moneypilot.com/blog/is-claimhunt-legit), à vérifier).
+3. **Les 3 décisions qui font l'argent** : onboarding en questions avec demande de note 5★ avant d'avoir vu quoi que ce soit (avis) ; paywall dur juste après les questions, au pic d'espoir d'être « dû de l'argent » ; retour : nouveaux règlements et alertes (estimation).
+4. **3 traits** : émotion pour une action ✅ (« on te doit de l'argent »). Résultat visible en secondes ❌ (le résultat est derrière le paywall). Distribution intégrée ❌ (acquisition par créateurs externes, pas de partage dans le produit).
+5. **Ce qui manque** (60 avis US, source apple, 41 à 1-2★) : (1) paywall avant de voir un résultat, « scam » : environ 28/41, soit ~68 % (estimation, lecture manuelle) ; (2) plantage ou app qui ne s'ouvre pas : ~5/41, ~12 % ; (3) annulation et prélèvements après essai : ~4/41, ~10 %. Citations : « You need to pay just to even see if you really do qualify » ; « most claims require proof going back many years ». Mise à jour il y a 6 j, donc pas dormante.
+6. **Acquisition** : pubs Meta non trouvées. Les avis citent une vidéo de créatrice (« top 6 aliments qui causent le cancer ») qui renvoie à l'app : canal créateurs/TikTok.
+7. **Stack** : non documentée, estimation : app mobile native ou React Native, base de règlements alimentée par scraping des administrateurs, abonnement via StoreKit.
+8. **Réplication** : complexité 5/10 (le dur est la donnée à jour, pas l'app). Verticaux adjacents : argent non réclamé, remboursements d'abonnements. Niche : [Collect](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187) (#10) et Settlemate encaissent, mais « unclaimed money finder » compte 5/10 places prenables. Angle Kyle : montrer le résultat avant tout paiement, 3 à 4 mois sans maj éditoriale à surveiller. Temps de dev : 4 à 6 semaines, hors collecte de données.
 
-## 🔬 App creusée #3 : MacroFactor
-**1. Identification** : [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471), Stronger By Science Technologies LLC, sortie 2021-09-15, MAJ 2026-11-19 (allemand ajouté), health & fitness, 4,84★ sur 24 336 notes, #11 health. Fondateurs : sources en désaccord (Greg Nuckols ou Cory Davis), non vérifié. Jeff Nippard est cité dans les avis.
-**2. Proposition de valeur** : suivi de calories et macros avec algorithme qui ajuste la cible chaque semaine. Cible : sportifs. Prix : environ 11 $/mois, 71 $/an (avis). Revenus : Sensor Tower affiche 2 M$ sur un mois côté Apple (`estimation`, non vérifié).
-**3. Les 3 décisions** : onboarding qui demande beaucoup de données ; paywall dès la fin de l'essai de 2 semaines, avec perte des données à l'arrêt (avis) ; retour par le poids et l'ajustement hebdomadaire.
-**4. Test des 3 traits** : ❌ émotion forte (outil de discipline) ; ❌ résultat en secondes (l'avis dit « pas intuitif ») ; ❌ distribution intégrée (vient de YouTubeurs : Jeff Nippard, etc.).
-**5. Ce qui manque** : 200 avis US (source apple), 56 sont à 1-2★ (28 %). Sur les 30 pires affichés (comptage manuel) : ~10 (33 %) base d'aliments et scan inexacts ; ~10 (33 %) prix, essai, prélèvement ; ~6 (20 %) trop compliqué. Citations : « Literally 1/5 things I eat show up » ; « cooked rice calculates as raw rice ». MAJ il y a 9 j.
-**6. Acquisition** : 0 pub Meta active (page 2 068 likes, à vérifier). Canal principal : YouTubeurs de musculation, communauté Facebook privée.
-**7. Stack** (`estimation`) : app native, base d'aliments vérifiée, intégration Apple Santé.
-**8. Réplication** : complexité 7/10 pour un suivi complet (base d'aliments), 4/10 pour un planificateur de repas à macros sans scan. Tests : « macro tracker » 0/10 prenables (ÉCARTÉ), « meal planner macros » 5/10 prenables, mise #5 food avec 5 575 avis. Angle : ne pas copier le suivi, prendre le plan et la liste de courses. Temps : 5 semaines.
+## 🔬 App creusée #2 : MeAgain (santé, suivi GLP-1)
+1. **Identification** : [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) (Dots Future Technologies), sortie App Store 2025-04-11, MAJ 2026-11-11, health & fitness. #35 (65→48 en 3 j), 42 001 notes 4,79★. Android aussi, [site](https://meagain.com/).
+2. **Proposition** : suivre doses, poids, nourriture, protéines, eau et effets secondaires pour qui prend un GLP-1, avec Capy, un compagnon IA, et une communauté. Cible : patients sous traitement. Prix : gratuit avec abonnement ; montant non confirmé (un avis parle d'un « prix réduit »), fonctions de base gratuites mais Capy payant (avis).
+3. **Les 3 décisions** : onboarding autour du traitement du patient (estimation) ; paywall sur l'IA et les fonctions avancées, le suivi de base reste gratuit, ce qui limite la colère (avis 5★ « I am using the free version ») ; retour : la mascotte capybara à « garder heureuse », rappels de doses, rapport PDF pour le médecin (v2.4.0).
+4. **3 traits** : émotion pour une action ✅ (la mascotte récompense chaque log). Résultat visible en secondes ✅ (vue d'ensemble de la journée). Distribution intégrée ❌ (communauté interne, pas de partage externe documenté).
+5. **Ce qui manque** (200 avis US, source apple ; 3 à 1-2★, 6 à 3★) : (1) synchro Apple Santé qui s'arrête ou double les repas : 2 des 3 1★ ; (2) « juste un tracker », l'IA ne donne pas de conseils : 1/3, et revient chez les 3★ ; (3) saisie des repas lourde, scan code-barres incomplet, animations imposées (3★/4★ : « stop these stupid animations »). Les 1-2★ sont trop rares pour des parts fiables. Mise à jour il y a 18 j.
+6. **Acquisition** : pubs Meta non trouvées (pages homonymes écartées : Mingo et Nuvo, concurrents GLP-1). Canal visible : SEO (le site publie « best GLP-1 tracker apps 2026 »).
+7. **Stack** : non documentée, estimation : iOS natif + HealthKit, Android, IA conversationnelle, iMessage pour Capy.
+8. **Réplication** : complexité 6/10. Niche : « side effects tracker » BUILD ; « glp-1 tracker » a 6/10 prenables mais seulement 480 recherches/mois. Marque : ne jamais citer Ozempic, Wegovy, Zepbound dans le nom ni les mots-clés. Règles Apple santé à vérifier. Angle Kyle : journal d'effets secondaires + PDF médecin, version française. Temps : 4 à 6 semaines.
+
+## 🔬 App creusée #3 : AntiqSnap (référence, identification d'antiquités)
+1. **Identification** : [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) (Next Vision Limited), sortie App Store 2025-10-15, MAJ 2026-11-18, reference. #16 top grossing reference, 31 547 notes 4,67★.
+2. **Proposition** : photographier un objet, obtenir identification et valeur (céramique, verre, argenterie, bijoux). Cible : héritiers, brocanteurs, curieux. Prix : « gratuit » avec essai 3 à 7 jours puis ~39,99 $ (plusieurs avis citent 39,99 $ et 43 $), abonnement annuel.
+3. **Les 3 décisions** : onboarding qui annonce « gratuit » puis demande la carte ; paywall au moment de la première photo, avant tout résultat (« used it once, charged 39.99 ») ; retour : collection d'objets et estimations (estimation).
+4. **3 traits** : émotion pour une action ✅ (« combien vaut l'objet de mamie ? »). Résultat visible en secondes ❌ (bloqué par l'essai). Distribution intégrée ❌.
+5. **Ce qui manque** (150 avis US, source apple ; 82 à 1-2★) : (1) « gratuit » trompeur et facturation après essai, annulation impossible : ~50/82, ~60 % (estimation) ; (2) estimations fausses, prix tirés d'annonces et non de ventes conclues : ~15/82, ~18 % ; (3) confidentialité, accès au compte : ~5/82, ~6 %. Citations : « Misidentifies 4 out of 5 pieces. Tested 108 pieces » ; « prices pulled from active listings, not actual sold prices ». Mise à jour il y a 12 j.
+6. **Acquisition** : pubs Meta non trouvées (pages AntiqSnap/AntiqueSnap écartées, catégories incertaines). Autres canaux : la promo « gratuit avec achats intégrés » cité par un avis, créateurs non vérifiés.
+7. **Stack** : estimation : vision par IA (modèle multimodal), comparaison à des bases de prix, abonnement StoreKit.
+8. **Réplication** : complexité 4/10 pour l'identification, 6/10 pour des prix vendus fiables. Niches : [Stamp Value](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156) (#95, 3 837 avis), [VinylSnap](https://apps.apple.com/us/app/vinylsnap-scan-value-record/id6748595105) (#86, sans MAJ 382 j), coins (leaders 100k+ avis). Angle Kyle : timbres/disques, prix affichés avant le scan, ventes conclues. Temps : 4 semaines.
 
 ## 📈 Tendances Émergentes
-- **Accroches publicitaires** (seule app avec pubs trouvées : Solid Starts) : le rappel de mythe (« Think babies can't have ANY salt ? »), l'opinion tranchée (« Hot take »), le cadeau de naissance en promotion Black Friday (−40 %). Aucune pub trouvée pour Penny ni MacroFactor.
-- **Plainte commune aux 3 apps creusées** : le prix arrive après la collecte de données ou sans essai (Penny : 11/14 avis à 1★ ; Solid Starts : 60 % des pires avis ; MacroFactor : ~33 %). Un produit qui montre un résultat avant le paywall est un trou répété.
-- **Petites apps jeunes dans le top grossing shopping** : Penny, Scavenger, Drop, Squish Alert, Drapiq. : alertes et fins de série, des apps de moins d'un an.
-- **Revenus déclarés** : les posts X de la semaine sont de petits montants (23 à 411 $ MRR) ; seul HabitKit apporte un chiffre solide (28k$ MRR fin 2025).
-- **GitHub Trending (semaine)** : agents de code et outils autour (plannotator, chrome-devtools-mcp, last30days-skill, n8n nod). Pas de signal grand public.
-- **Hacker News** : Audible retire le téléchargement des livres achetés (1 246 pts) ; Gmail « Send as » se termine en janvier 2027 (342 pts) : deux irritants à surveiller pour des outils de sauvegarde.
+- **Accroches publicitaires** : aucune pub Meta trouvée sur les 3 apps (aucune page sûre). Ce qui revient dans les avis : la promesse « gratuit » ou « on te doit de l'argent », puis un paywall au premier geste. C'est la plainte n°1 sur deux apps sur trois.
+- **Paywall avant valeur = plainte récurrente** : ClaimHunt (~68 % des 1-2★) et AntiqSnap (~60 %). Montrer le résultat d'abord est un angle commun à plusieurs paris.
+- **Niches à petites apps qui encaissent** : règlements (Collect #10, ClaimHunt #18), valeur d'objets (Stamp Value, VinylSnap), notes de soignants (MSK Sono 89→21).
+- **Apps à 0 $** : le contre-exemple de l'app calories (4 téléchargements en 6 mois) et les posts « la distribution est le vrai travail » confirment qu'un pari se juge sur son test d'acquisition de 48 h.
+- **Agents** : GitHub Trending hebdo dominé par les outils pour agents (plannotator, nod de n8n, last30days-skill). Rocket (concurrent de Lovable) ferme le 31 décembre : risque de dépendance aux plateformes de génération d'apps.
+- **Régulation** : New York interdit les jouets à chatbot IA pour 5 ans ([source](https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot)) : prudence sur les produits IA pour enfants.
+- **Vocal** : Voice Cursor (300 votes PH) montre la dictée toujours chaude sur Product Hunt, sans preuve d'argent.
