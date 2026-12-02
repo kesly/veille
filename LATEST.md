@@ -1,79 +1,102 @@
-# AI Watch — 2026-12-01 Matin
+# AI Watch — 2026-12-02 Matin
 
-> Collecte : treg 4/4 sources (Reddit : listes vides côté collecteur), 13 recherches extended, GitHub Trending ok, 4 pages lues (CIRG : page non lisible), 4 items confirmés par une deuxième source.
+> Collecte : treg 4/4 sources (Reddit renvoyé vide), 12 recherches extended, GitHub Trending ok, 1 page lue, 6 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
-### Anthropic retarde son prochain modèle frontier et appelle à « ralentir la frontière »
-- **Quoi** : Dario Amodei publie « We Must Pace the Frontier, Part 2 » : pretraining de la prochaine génération repoussé de novembre à janvier (≥ 6 semaines), plus de 100 ingénieurs réaffectés à la sécurité/alignement, règle interne de 14 jours d'attente avant qu'un modèle serve à concevoir le suivant, et proposition que le Congrès impose une pause avant usage d'un modèle pour construire le suivant.
-- **Date** : 2026-11-30
-- **Lien** : https://darioamodei.com/post/we-must-pace-the-frontier-part-2 (confirmé par Bloomberg, CyberScoop, CASRAI via recherche)
-- **Pourquoi c'est important** : premier grand labo qui ralentit publiquement et demande une régulation contraignante ; pèse sur le calendrier des releases 2027.
-- **Testable** : Non
+### Amazon Ergo (modèle open-weights)
+- **Quoi** : Premier modèle open-weights d'Amazon : MoE texte 1,1T de paramètres (55B actifs), contexte 1M tokens, orienté agents et code.
+- **Date** : 2026-12-01 (AWS re:Invent)
+- **Lien** : https://www.aboutamazon.com/amazon-ergo — https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+- **Pourquoi c'est important** : N°1 des modèles open-weights américains sur les benchmarks code d'Amazon (DeepSWE 74,2 %, derrière Kimi K3.1 Pro à 77,9 %). Licence commerciale, $1/$3 par M tokens sur Bedrock. Benchmarks auto-déclarés.
+- **Testable** : Oui — poids sur Hugging Face (open-weights, licence Amazon), Bedrock (payant), Kiro.
 
-### OpenAI : « People must remain in control of the future »
-- **Quoi** : Altman et Brockman proposent des limites évolutives à l'intelligence des superintelligences relative aux humains, et des seuils de capacité conditionnés à des garanties de sécurité (monitorabilité d'abord). OpenAI dit avoir mis en pause l'entraînement/évaluation de ses modèles les plus capables en septembre. TechCrunch note l'absence de détails sur l'application et le rôle de l'État.
-- **Date** : 2026-11-30
-- **Lien** : https://openai.com/index/people-must-remain-in-control-of-the-future/ (TechCrunch : https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)
-- **Pourquoi c'est important** : alignement rare des deux principaux labos sur l'idée de standards communs de capacité.
-- **Testable** : Non
+### Anthropic : articles sur la crypto post-quantique
+- **Quoi** : Quatre articles théoriques sur la cryptographie à réseaux (lattice) : des modèles Claude non publiés ont trouvé une attaque asymptotique, impraticable pour ML-KEM et ML-DSA aujourd'hui.
+- **Date** : 2026-12-01
+- **Lien** : https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html
+- **Pourquoi c'est important** : Calme les rumeurs de cassage de RSA-2048. Dario Amodei a aussi annoncé un report d'au moins six semaines du pretraining du prochain modèle (novembre vers janvier), avec plus de 100 techniciens réaffectés à l'alignement et à la sécurité (digests, source secondaire).
+- **Testable** : Non.
 
-### Anthropic publie des résultats sur la cryptographie à réseaux (lattices) ; CIRG : pas de menace pour ML-KEM/ML-DSA
-- **Quoi** : algorithme quantique quasi-polynomial contre certains problèmes de réseaux modulaires (4 papiers, formalisation Lean 4). L'évaluation initiale du CIRG conclut que le coût réel reste très supérieur aux meilleures attaques connues : pas de menace pratique pour les standards NIST, et aucune amélioration des attaques classiques. Évaluation préliminaire, non vérifiée de façon indépendante.
-- **Date** : 2026-11-30 (partage préalable à des cryptographes le 16/11)
-- **Lien** : https://cirg.org/statements/1/ ; papier : https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf ; HN : 394 pts
-- **Pourquoi c'est important** : premier résultat cryptanalytique majeur attribué à un modèle/labo IA ; sujet très discuté (HN 536 pts sur la fuite du titre).
-- **Testable** : Non (papiers et preuves Lean publics, lisibles)
+### OpenAI : GPT-6.2 Cyber et texte « People must remain in control of the future »
+- **Quoi** : Nouveau modèle cyber, 25 M$ de crédits AWS pour la cybersécurité, et un texte Altman/Brockman proposant des plafonds de capacité progressifs, sans seuils ni autorité d'application.
+- **Date** : 2026-12-01
+- **Lien** : https://www.ababnews.com/en/news/4c3d4082-ca66-474c-ac03-2851390c8a53
+- **Pourquoi c'est important** : Signal politique et rapprochement OpenAI/AWS. Source secondaire uniquement pour le nom exact du modèle (une autre source dit « GPT-6 Cyber »).
+- **Testable** : Non confirmé.
 
 ## 🆕 Nouveaux Outils & Produits
 
-### Cloudflare Clairic et Clairic-flash (open-weight)
-- **Quoi** : modèles d'extraction de données structurées (texte, images, PDF) ; Clairic-flash fait 9 Md de paramètres ; poids sur Hugging Face, hébergés sur Workers AI. Cloudflare se présente comme « neolab ».
-- **Date** : ~2026-11-30/12-01
-- **Lien** : https://blog.cloudflare.com/open-clairic/
-- **Pourquoi c'est important** : extraction typée avec scores de confiance et spans à bas coût ; évals fournies par Cloudflare uniquement (non indépendantes).
-- **Testable** : Oui — Workers AI ou poids HF, open-weight.
+### Claude sur site (AWS) et Claude Managed Agents pour Bedrock
+- **Quoi** : Claude exécutable dans les datacenters des entreprises ; agents gérés Claude sur Bedrock.
+- **Date** : 2026-12-01
+- **Lien** : https://tech.yahoo.com/ai/claude/articles/aws-making-anthropic-claude-available-140000600.html
+- **Pourquoi c'est important** : Ouvre Claude aux secteurs réglementés. Payant, entreprise.
+- **Testable** : Non (entreprise).
 
-### Mistral : Clipstral / Multimodal Embed et Managed Agents + Agents SDK en preview
-- **Quoi** : petit modèle open-weight (Apache 2.0, ~1,24 Md) d'embedding image/vidéo/texte ; Managed Agents et Agents SDK en public preview. Source : newsletters, non vérifié sur le site Mistral.
-- **Date** : 2026-11-30
-- **Lien** : https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-30
-- **Pourquoi c'est important** : recherche multimodale open-weight légère.
-- **Testable** : Oui (open-weight, à confirmer sur HF/Mistral)
+### Claude pour Apple Watch
+- **Quoi** : Première app Claude watchOS avec mode vocal et changement de modèle.
+- **Date** : 2026-12-01
+- **Lien** : https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch
+- **Pourquoi c'est important** : Interface vocale au poignet. Nécessite la dernière app iPhone.
+- **Testable** : Oui (App Store).
 
-### Anthropic Mythos 5.2 / Opus 5.5 / Sonnet 5.5 dans AWS GovCloud
-- **Quoi** : Mythos 5.2 accessible aux équipes cyber du secteur public US vérifiées, via Bedrock GovCloud, y compris charges ITAR.
-- **Date** : en front page HN le 12-01 ; date exacte non vérifiée
-- **Lien** : https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
-- **Pourquoi c'est important** : modèle gaté étendu au secteur public.
-- **Testable** : Non (accès vérifié uniquement)
+### Product Hunt du jour
+- **Quoi** : Obvious (316 votes, « software factory »), One (273, couche de confiance pour agents), RELAI Agent Eval Loop (165, open source, évaluation d'agents de code), Orthogonal (104, marché de données pour agents).
+- **Date** : 2026-12-02
+- **Lien** : https://www.producthunt.com/products/obvious
+- **Pourquoi c'est important** : Tendance nette sur l'outillage d'agents (évaluation, mémoire partagée, confiance). Non vérifié par seconde source.
+- **Testable** : Oui (voir les pages PH).
 
-### Product Hunt du jour (sélection)
-- Episode (257 votes, A/B test de pages Claude/Figma), fastn (184, agents d'intégration), Superserve (107, VM pour agents longue durée), Rystic (85, simulateurs d'API pour tester des agents), Dekho UI Models (91, open source, reconnaissance d'icônes on-device), August Cyber (89, open source, recherche de bugs de sécurité). Liens sur producthunt.com/products/<nom>. Payant/freemium non vérifié.
+### Trending GitHub (open source)
+- **Quoi** : obra/superpowers (framework de skills agents), HKUDS/CLI-Anything, firecrawl/firecrawl, jingyaogong/minimind (LLM 64M entraîné en 2 h), zhouxiaoka/autoclip, mvanhorn/last30days-skill.
+- **Date** : 2026-12-02
+- **Lien** : https://github.com/trending?since=daily
+- **Pourquoi c'est important** : Les skills pour agents de code dominent. Tous open source.
+- **Testable** : Oui (git clone).
 
 ## 🧠 Mises à jour de Modèles
 
-- **Gemini 4 Carbon** : GA depuis le 10/11 (hors fenêtre 72 h). Le tarif d'introduction ($2/$10 par M tokens) a pris fin le 30/11 ; le tarif passe à $4/$20 selon les sources secondaires. Voir « À surveiller ».
-- **Xing4.1 Preview (China Telecom)** : modèle open-weight entraîné sur 8 192 puces Huawei Ascend (source unique, agrégateur) — https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-30
-- **ByteDance Seed Audio 1.5** : génération de scènes sonores (dialogue, SFX, musique, stems), jusqu'à 6 min ; dates de lancement contradictoires selon les sources (28/10 ou 30/11), dispo CapCut/Dreamina/fal — https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production
-- **Gemini Omni** (génération/édition vidéo, remplace Veo dans l'app Gemini) : source unique, non confirmé.
+### Google DeepMind CellGemma
+- **Quoi** : Modèle ouvert (~4,5B, base Gemma 4 E4B) qui prédit la réponse génique des cellules à un médicament ; Apache 2.0, tourne sur un seul GPU.
+- **Date** : 2026-12-01
+- **Lien** : https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+- **Pourquoi c'est important** : Preuve de concept en labo sur des cellules de cancer de la thyroïde (CAR T). Chiffres auto-déclarés.
+- **Testable** : Oui — Hugging Face, Colab, AI Studio. Gratuit.
+
+### Mistral Clipstral (Multimodal Embed)
+- **Quoi** : Embeddings ouverts images/vidéo/texte, ~1,2B, Apache 2.0, espace partagé de 1 024 dimensions.
+- **Date** : 2026-11-30 / 12-01 (selon les sources)
+- **Lien** : https://thenextweb.com/news/mistral-clipstral-multimodal-embedding
+- **Pourquoi c'est important** : Retrieval multimodal local, annoncé meilleur que 14 encodeurs ouverts (test Mistral). Accès API contradictoire selon les sources.
+- **Testable** : Oui (Hugging Face).
+
+### Nvidia Nemotron 4 (annonce) et Nemotron 3.5 Decision
+- **Quoi** : Famille annoncée au GTC Washington ; Super prévu début 2027 (5x plus de tokens/s que Nemotron 3 Super), aucun détail sur taille ou licence. Nemotron 3.5 Decision (8B, routage) attendu mi-décembre.
+- **Date** : 2026-12-01
+- **Lien** : https://www.constellationr.com/insights/news/nvidia-launches-nemotron-4-family
+- **Pourquoi c'est important** : Positionnement « modèles ouverts = actif stratégique US ». Rien de téléchargeable maintenant.
+- **Testable** : Non (pas avant mi-décembre).
+
+### Xiaomi-Lens-0
+- **Quoi** : Modèle ouvert 4B qui pointe des objets au pixel près (139 votes PH).
+- **Date** : 2026-12-02
+- **Lien** : https://www.producthunt.com/products/xiaomi-lens-0
+- **Pourquoi c'est important** : Petit modèle de grounding visuel. Source unique, non confirmé.
+- **Testable** : Probablement (voir la page).
 
 ## 🔬 Research
-- Lattice cryptography : voir Breaking.
-- « Homomorphic encrypted Llama 3.1 8B at 1.7 tok/s » (Belfort Labs, HN 82 pts) : https://bel.belfortlabs.com/ — non vérifié.
-- AlexNot, solveur symbolique ARC-AGI-1/2 (HN 188 pts) : https://ncase.me/alexnot-paper/AlexNot2026.pdf — non vérifié.
-- « Writing a paper is no longer a signal » (Lemire) : https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
+RAS (hors les articles crypto d'Anthropic ci-dessus).
 
 ## 📝 À surveiller
-- **Hausse de prix Gemini 4 Carbon** au 1er décembre : vérifier la facturation.
-- **Amazon** : vente de puces Trainium à des clients externes dès fin 2027 (re:Invent) ; Meta dévoile sa 4ᵉ génération de puces MTIA ; Google ajoute une option de refus d'entraînement via l'historique Search ; la Bank of England alerte sur le financement circulaire de l'IA.
-- **Rocket** (vibe coding, Inde) ferme le 31/12.
-- **Skills over MCP** (beta, 24/11) ; Google impose ses serveurs MCP hébergés pour Workspace dès le 01/02/2027.
-- **Microsoft MAI Cyber 2 Flash** (17/11, accès réservé aux défenseurs vérifiés) : 137 votes PH.
-- GitHub Trending : Claude-BugHunter (skills de bug hunting, +1516 ★), obra/superpowers (+911), firecrawl (+794), last30days-skill (+763), autoclip (+741), CLI-Anything (+723), minimind (LLM 64M en ~2 h, +681), stitch-skills de Google (+571).
-- HN : Nvdriver (pilote Linux Nvidia open source en Rust, 833 pts), « Opus 5.5 is the most condescending model » (75 pts), décès signalé du développeur de Heretic (r/LocalLLaMA, non vérifié).
-- Reddit : collecteur sans résultat exploitable aujourd'hui.
+- Rumeurs : Gemini 4 Helium « cette semaine », Grok 4.8 — non confirmés (agrégateur TestingCatalog).
+- OpenAI retire les modes vocaux Standard/Advanced de ChatGPT le 11 décembre ; GPT-Live devient la voix par défaut.
+- Poursuite de parents contre Google pour retirer Gemini des produits éducatifs ; contre-poursuite d'OpenAI contre Apple (une seule source).
+- Voice : Microsoft retire MAI-Voice-2 le 31 décembre (remplacé par MAI-Voice-2.1-Flash).
+- Billet Simon Willison : illustrations générées par code plutôt que par modèles d'image (28 nov) — https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+- HN : comparaison du cache de prompt Claude (5 min) vs GPT (30 min) — https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+- Aucune sortie fiable trouvée cette nuit en image/vidéo, voix ou outil de code.
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) Anthropic retarde son prochain modèle et appelle à une pause réglementée ; 2) OpenAI publie ses principes de limites pour la superintelligence ; 3) résultats lattices d'Anthropic évalués par le CIRG (pas de menace pratique).
-- **À tester en priorité** : Cloudflare Clairic / Clairic-flash (open-weight), Mistral Multimodal Embed (à confirmer), Rystic / Superserve pour tester des agents, `obra/superpowers` et `firecrawl` côté agents.
+- **Top 3 du jour** : 1) Amazon Ergo open-weights 1,1T ; 2) Anthropic : papiers crypto post-quantique et report du pretraining ; 3) CellGemma (Google, Apache 2.0).
+- **À tester en priorité** : Ergo (Hugging Face/Bedrock), CellGemma (Colab), Clipstral (Hugging Face), skills trending (obra/superpowers).
