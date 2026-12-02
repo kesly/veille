@@ -1,224 +1,200 @@
-# 🔥 Market Scan — 2026-12-01
+# 🔥 Market Scan — 2026-12-02
 
-> Collecte : treg 5/5 sources, 22 tests App Store (source apple), 5 recherches extended, GitHub Trending ok, 0 pages lues (collecteur `read` non lancé), 3 candidats creusés (fiches App Store lues).
+> Collecte : treg 4/5 sources (X en erreur, Reddit vide), 20 tests App Store (source apple ou treg), 3 recherches extended (en dessous de la cible de 8, voir limites), GitHub Trending non consulté, 0 page lue, 3 candidats creusés.
+> Limites honnêtes : aucun revenu déclaré X/Reddit n'a pu être collecté ; les montants cités viennent d'estimateurs tiers (marqués `estimation`).
 
 ## 📊 Résumé Exécutif
-- Apps au radar : 15 · creusées : 3 (TapCook, FaxFlow, JetBack)
-- Mon pari : Pari #1 — Plan repas sous budget, plan visible avant le paywall (BUILD, 7,0/10)
-- Twist Lab : 18 twists testés, 11 BUILD, 5 À CREUSER, 2 ÉCARTÉS
+- Apps au radar : 15 · creusées : 3
+- Mon pari : Pari #1 Dépenses partagées pour co-parents (BUILD, 6.65/10)
+- Twist Lab : 18 twists testés, 8 BUILD, 6 À CREUSER, 4 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
-Source : bloc « Où l'argent bouge » de la collecte + `demand` (Google US) + tests App Store.
-
-| Niche (catégorie) | Mouvement | Demande | Leaders et faiblesse | Part à prendre |
+| Niche (catégorie) | Mouvement | Demande Google US | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Plan repas sous budget (food_and_drink) | TapCook #3, NeatEat #4, Whipp #3-5, mise #5, Potto #14 ; Plan to Eat 76→19, Samsung Food 86→62 (9 j) | « meal planner app » 2 400/mois, CPC $5,38 ; « meal prep planner » 2 400, CPC $13,37 ; stable sur 12 mois | TapCook 4,8★, 9 259 avis, 59 % des 1-2★ sur le paywall caché ; MAJ il y a 13 j | **oui** : 6/10 prenables sur « grocery budget » |
-| Fax depuis iPhone (business) | FaxFlow 71→42 ; FAX from iPhone 58→46 ; Genius Fax nouveau→92 (9 j) | « fax app » 4 400, CPC $7,75 ; « fax from phone » 3 600→6 600 (hausse), CPC $8,87 | FaxFlow 4,85★ mais 31 % de 1-2★ : prix révélé après l'envoi ; leader 380 k avis | **à creuser** : 3/10 prenables, gros acteurs |
-| Prix de vol / crédits (travel) | JetBack 48→24, FlyMeOut 71→22, Going #13, RatePunk #17 | « flight price tracker » 18 100, CPC $1,65 ; « flight deals » 18 100 en baisse | JetBack 4,67★, 822 avis ; 28 % de 1-2★ : $99 d'avance, rien économisé | **oui** : 7/10 prenables sur « flight price drop » |
-| Premiers aliments bébé (food/education) | BLW Meals 61→40 ; Solid Starts #30 ; Feeding Littles 66→54 | « baby led weaning » 49 500, CPC $1,98 | Feed Baby 2 035 j sans MAJ ; 9/10 prenables | **oui** : Solid Starts domine, mais niche mal servie |
-| Suivi de statut d'immigration (utilities) | Lawfully nouveau→88, MigraConnect nouveau→92 | non testé | MigraConnect 206 k avis, 4,8★ | **non** : conseil juridique, régulation lourde |
-| Notes IA / transcription (productivity, vocal) | Fieldy 84→49, Wave AI 93→80, Notability nouveau→95 | non testé | Otter 90 k avis | **non** : marché plein, une seule niche vocale permise |
-| Apprentissage de langues (education, vocal) | Teuida nouveau→53, Airlearn nouveau→57, Jumpspeak nouveau→95 | non testé | Speak 68 k avis | **à creuser** : voix, pas prioritaire |
-| Photos et albums bébé (lifestyle) | BackThen nouveau→65, FamilyAlbum 65→45 | non testé | FamilyAlbum 384 k avis | **non** : gros acteurs, effet réseau |
+| Scan de revente / thrift (shopping) | Offload AI 35→10, Thrift Hunt nouveau→47, Thrift AI Profit nouveau→62, Thrifty nouveau→75 (9 j) | « thrift scanner app » 10/mois, CPC 2.1 $ ; « book value scanner » 110/mois, CPC 1.13 $, courbe 50→170 | ThriftAI 4.8★, 20 921 avis ; 100 des 200 derniers avis à 1★, surtout prélèvements après essai | oui : plein de petites apps classées, demande Google faible (acquisition par pub/TikTok) |
+| Co-parentalité (productivity) | OurFamilyWizard 39→27 ; TalkingParents #18 | « co-parenting app » 27 100/mois, CPC 4.89 $, tendance en baisse (33 100→8 100) | OFW 4.6★ mais 45 % de 1★ sur 100 avis ; TalkingParents sans offre gratuite | oui : prix et bugs ; demande qui s'érode |
+| Suivi de colis (shopping) | #3 My Package Delivery Tracker ; Package Tracker nouveau→69 | « package tracker app » 210/mois, CPC 1.28 $ | Petites apps 3.8★ à 4.4★ | à creuser : demande basse |
+| Sports (cartes, équitation, golf) | Cowboy+ 20→5 ; Equilab #43 ; GolfFix nouveau→84 | « horse riding app » 110/mois, CPC 3.88 $ ; « sports card scanner » 4 400/mois, CPC 2.84 $ | Equilab 4.83★, 5 211 avis, abo 99,99 $/an | à creuser : marque et licence côté cartes |
+| Antiquités (reference) | AntiqSnap #13, Curio #36, Relic #56 | « antique identifier app » 1 600/mois, CPC 3.21 $ | Leaders à 8k à 31k avis | à creuser : 3 gros déjà installés |
+| Santé : coach IA, sommeil (health) | Bevel 66→26, Endel 41→31, Hevy 31→13 | non testé | Grosses bases d'avis | non : saturé, pas de test fait |
+| Éducation : langues (education) | Airlearn nouveau→57, Teuida 68→53 | non testé | Speak 68k avis | non testé ; catégorie vocale, on évite |
+| Photo et vidéo (photo_and_video) | PromoCut nouveau→91, Teleprompter.com nouveau→76 | non testé | — | à creuser : non testé |
 
-Vitesse des notes (hors niche principale) : Grok Bot +334/j, Camtro +214/j, Parrot +166/j ; aucune app de la niche repas ne figure dans ce bloc (apps trop jeunes ou hors seuil).
+Vitesse des notes : Jelly Busters (jeu, exclu), Cloaked +459/j, Deepstash +443/j. Aucune app des niches ci-dessus n'y figure.
 
 ## 🧪 Twist Lab
-Les colonnes Demande, Classable, Argent viennent de la sortie `keywords` (Store US sauf mention `fr:`).
+**ThriftAI**
 
-**TapCook (plan repas)**
-
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Plan et total visibles avant le paywall | grocery budget | ✅ (4 apps ≥ 1 000 avis) | ✅ 6/10 | ✅ TapCook #3 | BUILD | — |
-| Nouveau public | Étudiants, petit budget | college meal plan | ✅ (8 apps) | ✅ 4/10 | ✅ Plan to Eat #13, mise #5 | BUILD | — |
-| Niche plus étroite | Sans gluten sous budget | gluten free meal plan | ✅ (4 apps) | ✅ 8/10 | ✅ Plan to Eat #13, Potto #14 | BUILD | — |
-| Nouveau format | Version gratuite avec pub, premium léger | free meal planner | ✅ (7 apps) | ✅ 3/10 | ✅ NeatEat #4, mise #5 | BUILD | — |
-| Niche plus étroite | Repas pour bébé (baby led weaning) | baby led weaning meals | ❌ (0 Google, `baby led weaning` 49 500 ailleurs) | ✅ 9/10 | ✅ 101 before one #59 | À CREUSER | Mesure Google à 0 sur cette formulation ; Solid Starts installé |
-| Nouveau marché (fr) | Menu de la semaine budget en français | fr:menu semaine courses | ❌ (2 apps) | ✅ 8/10 | ✅ Whipp FR #3 | À CREUSER | Peu de volume FR ; Jow 49 537 avis |
+| Niche plus étroite | Valeur de livres | book value scanner | ✅ 110/mois | ✅ 7/10 | ✅ mais un gros acteur sans rapport (scan PDF) : douteux | BUILD | — |
+| Niche plus étroite | Vêtements vintage | vintage clothing value | ✅ | ✅ 6/10 | ✅ Thrifted #53, Revalue #67 | BUILD | — |
+| Nouveau public | Antiquaires et chineurs | antique identifier | ✅ 1 600/mois | ✅ 5/10 | ✅ AntiqSnap #13, Relic #56 | BUILD | — |
+| Nouveau format | Scan en magasin | thrift store scanner | ❌ 0 | ✅ 8/10 | ✅ ThriftAI #11 | À CREUSER | Demande Google nulle |
+| Plainte n°1 corrigée | Essai honnête | resale profit scanner | ❌ 0 | ✅ 9/10 | ✅ ResalePal #35, Pocket Pricer #91 | À CREUSER | Demande Google nulle |
+| Nouveau marché (fr) | Brocante en France | fr: brocante prix | ❌ | ✅ 10/10 | ✅ Price Snap #89 | À CREUSER | Aucune app à 1 000 avis : marché non prouvé |
 
-**FaxFlow (fax)**
+**OurFamilyWizard**
 
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau public | Fax pour tous, prix affiché | fax app | ✅ 4 400 | ✅ 3/10 | ✅ gros acteurs, Fax from iPhone - Send Docs #88 | BUILD | — |
-| Plainte n°1 corrigée | Prix par fax avant l'envoi | send fax | ✅ (7 apps) | ✅ 3/10 | ✅ FaxFree #15 | BUILD | — |
-| Nouveau format | Scan + fax en un geste | fax scanner | ✅ (8 apps) | ✅ 5/10 | ✅ CamScanner #8 prod., FaxFree #15 | BUILD | — |
-| Niche plus étroite | Fax médical | medical fax | ❌ 40 | ✅ 5/10 | ✅ FaxFlow #37 | À CREUSER | Demande trop faible ; données de santé |
-| Plainte n°1 corrigée | Fax unique, sans abonnement | one time fax | ✅ (9 apps) | ✅ 4/10 | ❌ seulement gros acteurs | À CREUSER | Aucune petite app qui gagne |
-| Nouveau marché (fr) | Envoyer un fax depuis l'iPhone en France | fr:envoyer fax | ❌ (0 apps) | ✅ 10/10 | ✅ FAX iPhone FR #22 (62 notes) | À CREUSER | Demande FR quasi nulle (10/mois) |
+| Plainte n°1 corrigée | Dépenses partagées à prix plat | coparent expense tracker | ✅ | ✅ 8/10 | ✅ (Smart Receipts #46 finance, hors sujet) | BUILD | — |
+| Nouveau format | Plan de garde | parenting plan | ✅ 40/mois | ✅ 6/10 | ✅ AppClose #35, OFW #22, TalkingParents #18 | BUILD | — |
+| Nouveau public | Tous parents | co-parenting app | ✅ 27 100/mois | ✅ 7/10 | ✅ 3 gros acteurs | BUILD | — |
+| Niche plus étroite | Calendrier de garde | custody calendar | ❌ | ✅ 8/10 | ✅ OFW, AppClose | À CREUSER | Demande trop faible |
+| Nouveau marché (fr) | Garde alternée | fr: garde alternée | ❌ | ✅ 9/10 | ✅ OFW FR #22 (14 notes) | À CREUSER | Pas d'app française à 1 000 avis |
+| Niche plus étroite | Planning seul | custody schedule | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Aucune app du top grossing |
 
-**JetBack (vols)**
+**Equilab**
 
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Commission au résultat, pas $99 d'avance | flight price drop | ✅ (4 apps) | ✅ 7/10 | ✅ JetBack #16, RatePunk #17 | BUILD | — |
-| Niche plus étroite | Suivi de crédits compagnie | airline credit tracker | ✅ (8 apps) | ✅ 4/10 | ✅ JetBack #16, Flightview #62 | BUILD | — |
-| Nouveau format | Suivi de tarif généraliste | airfare tracker | ✅ 18 100 | ✅ 4/10 | ✅ Going #11, RatePunk #17 | BUILD | — |
-| Nouveau public | Alertes d'offres | flight deals | ✅ 18 100 (en baisse) | ✅ 3/10 | ✅ Going #11, TripDeals #69 | BUILD | — |
-| Nouveau marché (fr) | Alerte de baisse de prix en français | fr:vol pas cher alerte | ❌ (1 app) | ✅ 9/10 | ❌ aucune | ÉCARTÉ | Aucune app qui gagne |
-| Leader (recherche large) | Vols pas chers | cheap flights | ✅ (9 apps) | ❌ 1/10 | ❌ aucune | ÉCARTÉ | Leaders installés |
+| Nouveau public | Cavaliers western | western riding tracker | ✅ | ✅ 4/10 | ✅ Equilab #43 | BUILD | — (résultats à vérifier à la main) |
+| Niche plus étroite | Carnet de santé | horse health record | ✅ 30/mois | ✅ 8/10 | ✅ Equilab #43 | BUILD | — |
+| Nouveau format | Ration alimentaire | horse feed calculator | ✅ 720/mois | ✅ 10/10 | ❌ | À CREUSER | Aucune app qui gagne |
+| Niche plus étroite | Gestion d'écurie | barn management | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Pas de demande, pas d'argent |
+| Nouveau marché (fr) | Équitation en France | fr: équitation suivi | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Pas d'argent |
+| Plainte n°1 corrigée | GPS précis | trail riding gps | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | AllTrails et Ride with GPS tiennent la recherche |
 
-18 twists testés : 11 BUILD, 5 À CREUSER, 2 ÉCARTÉS
+18 twists testés : 8 BUILD, 6 À CREUSER, 4 ÉCARTÉS
 
 ## 🎯 Quoi builder
-### Pari #1 : Plan repas sous budget, plan visible avant le paywall
-- **L'idée** : foyers américains sous pression budgétaire, plan de dîners + liste de courses chiffrée, $29,99/an avec aperçu gratuit du plan complet. Twist sur TapCook : plainte n°1 corrigée (plan et total visibles avant paiement).
-- **3 tests** (« grocery budget ») : Demande ✅ (4 apps ≥ 1 000 avis ; « meal planner app » 2 400/mois, CPC $5,38), Classable ✅ 6/10, Argent ✅ (TapCook #3 food, 9 259 avis) → **BUILD**.
-- **Preuve d'argent** : [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) #3 food ; [NeatEat](https://apps.apple.com/us/app/neateat-recipes-meal-planner/id6783742855) #4 ; [mise](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) #5 (rangs, pas revenus ; TapCook estimé $45-90K/mois, `estimation`).
-- **Le trou** : ~60 % des 1-2★ de TapCook (118 sur 200 avis, source apple, estimé sur les 30 pires) visent le paywall caché : « Just use ChatGPT for free ».
-- **Pièges** : aucune marque d'enseigne dans le nom ni les mots-clés (Walmart, Kroger…) ; prix de magasins = données à licencier ou estimer, ne pas affirmer un prix « au magasin » sans source ; abonnement : prix et renouvellement clairs (règle 3.1.2) ; pas de conseil médical (pas de régime sur diagnostic).
-- **Fiche** : nom « Grocery Budget Meal Planner » (27) ; sous-titre « Weekly dinners within budget » (28) ; mots-clés `dinner,cheap,weekly,shopping,list,family,recipes,save,money,college,prep,cost,store,menu` (86).
-- **Pourquoi Kyle** : full-stack + SaaS, génération de plans par LLM, version française (Jow existe mais le menu budget manque).
-- **MVP** : (1) formulaire 4 questions, (2) plan 7 dîners + liste totalisée, (3) échange d'un repas. 3-4 semaines.
-- **Argent** : paywall après l'aperçu du plan, au moment de l'export de la liste ; $29,99/an, $6,99/mois.
-- **Acquisition** : TikTok créateurs. Accroche : « 7 dîners pour moins de $60, voyez le plan avant de payer ».
-- **Test en 48 h** : landing + vidéo TikTok ; go si 100 inscrits email à moins de $2 chacun, stop sinon.
+Aucun des 9 paris des rapports précédents ne revient. Sources de départ : [OurFamilyWizard](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393), [ThriftAI](https://apps.apple.com/us/app/thriftai-profit-identifier/id6746565278), [Equilab](https://apps.apple.com/us/app/equilab-horse-riding-tracker/id1133163586).
 
-### Pari #2 : Fax à prix affiché avant l'envoi (déjà vu 1 fois)
-- **L'idée** : particuliers qui envoient 1 à 2 fax par an, $4,99 par envoi avec prix visible avant le scan. Twist sur FaxFlow : plainte n°1 corrigée. Nouveau cette semaine : 192 avis lus, 31 % de 1-2★, « $15 a week » découvert après l'envoi.
-- **3 tests** (« send fax ») : Demande ✅ (7 apps ≥ 1 000 avis ; « fax app » 4 400/mois, CPC $7,75), Classable ✅ 3/10, Argent ✅ (FaxFree #15 ; petite app Fax from iPhone - Send Docs #88) → **BUILD**.
-- **Preuve d'argent** : [FaxFree](https://apps.apple.com/us/app/faxfree-send-fax-from-iphone/id1151406354) #15 business ; [FaxFlow](https://apps.apple.com/us/app/faxflow-send-fax-from-iphone/id6479331793) #37-42.
-- **Le trou** : prix hebdo révélé après l'envoi (~65 % des 30 pires avis, `estimation`) ; « I fax maybe one time a year ».
-- **Pièges** : fournisseur d'API fax à vérifier (disponibilité et coût) ; envois médicaux et administratifs : ne pas promettre la réception ; Apple : achat consommable par envoi ; aucune marque de fax dans le nom.
-- **Fiche** : nom « Send Fax, Pay Per Fax » (21) ; sous-titre « Price shown before you send » (27) ; mots-clés `iphone,scan,pdf,document,number,email,online,medical,onetime,receive,page,cover` (77).
-- **Pourquoi Kyle** : SaaS simple, backend d'envoi et paiement, 2-3 semaines.
-- **MVP** : (1) scan caméra, (2) prix fixe affiché, (3) preuve de transmission PDF.
-- **Argent** : paiement par envoi $4,99 ; abonnement optionnel.
-- **Acquisition** : SEO + App Store. Accroche : « Un fax, un prix. Pas d'abonnement ».
-- **Test en 48 h** : landing + pub à $50 ; go si 3 % cliquent « payer » sur une page prix.
+### Pari #1 : Dépenses partagées pour co-parents, prix plat
+- **L'idée** : parents séparés, suivi des dépenses des enfants et des remboursements avec reçus, export PDF, ~4,99 $/mois pour les deux parents. Twist sur OurFamilyWizard : plainte n°1 corrigée (prix, bugs, année payée d'avance).
+- **Les 3 tests** : « coparent expense tracker » : Demande ✅, Classable ✅ (8/10), Argent ✅ (faible : seul Smart Receipts #46 finance) → BUILD. Appui : « co-parenting app » 27 100/mois, CPC 4,89 $, mais en baisse (33 100→8 100 sur 12 mois).
+- **Preuve d'argent** : OFW #22 productivity, TalkingParents #18, AppClose #35 (rangs, pas des revenus).
+- **Le trou** : 52 % de 1-2★ sur 100 avis OFW ; « Way too expensive to not work. Court ordered so no choice. » (Apple). Année payée d'avance, pas de remboursement. TalkingParents et AppClose ont retiré leur gratuit en 2026.
+- **Pièges** : pas de marque d'autrui dans le nom. Pas de conseil juridique (règles Apple finance et abonnements). Sans valeur légale auprès d'un tribunal : à dire clairement. Aucun piège de licence ou de données. Demande Google qui s'érode.
+- **Fiche App Store** : nom `Split Kids: Shared Expenses` (27) ; sous-titre `Co-parent expense tracker` (25) ; mots-clés `custody,child,support,reimburse,receipts,divorce,budget,split,kids,costs` (≈ 73).
+- **Pourquoi Kyle** : SaaS et application web de dépenses, marché simple à construire seul ; ciblage possible aussi en France (pension alimentaire).
+- **MVP** : saisie de dépense avec photo de reçu ; part de chaque parent et solde ; export PDF mensuel. 4 à 6 semaines.
+- **Argent** : paywall au moment de l'export PDF, 4,99 $/mois ou 39,99 $/an pour le foyer.
+- **Acquisition** : Reddit r/Custody et SEO. Accroche : « Pas 300 $ par an pour partager un reçu. »
+- **Test en 48 h** : landing + post Reddit ; go si 50 inscriptions e-mail, stop sinon.
 
-### Pari #3 : Baisse de prix de vol, commission au résultat (déjà vu 1 fois)
-- **L'idée** : voyageurs US en vols domestiques, 25 % du gain récupéré, rien d'avance. Twist sur JetBack : plainte n°1 corrigée. Nouveau : 135 avis lus, 28 % de 1-2★, $99 d'avance reproché.
-- **3 tests** (« flight price drop ») : Demande ✅ (4 apps ≥ 1 000 avis ; « flight price tracker » 18 100/mois, CPC $1,65), Classable ✅ 7/10, Argent ✅ (JetBack #16, RatePunk #17) → **BUILD**.
-- **Preuve d'argent** : [JetBack](https://apps.apple.com/us/app/jetback-flight-price-savings/id6744909694) #16 ; [Going](https://apps.apple.com/us/app/going-find-flight-deals/id6443738607) #13.
-- **Le trou** : ~50 % des 30 pires avis : zéro économie, remboursement refusé (`estimation`).
-- **Pièges** : aucune marque de compagnie dans le nom ni les mots-clés ; accès aux emails (OAuth sensible, vérification Google) ; règles de crédit par compagnie ; pas d'accès aux comptes compagnie.
-- **Fiche** : nom « Flight Price Drop Credits » (25) ; sous-titre « Pay only when you save » (22) ; mots-clés `airfare,tracker,airline,refund,rebook,cheap,tickets,alert,deals,monitor,travel,savings` (86).
-- **Pourquoi Kyle** : intégrations et backend ; moins adapté (marché US, support). 
-- **MVP** : (1) transfert d'email de confirmation, (2) suivi de prix, (3) alerte de crédit à réclamer. 8 semaines.
-- **Argent** : commission 25 % du gain ; paywall après une première économie prouvée.
-- **Acquisition** : Reddit voyage. Accroche : « Prix baissé après votre achat ? Récupérez-le, payez seulement si ça marche ».
-- **Test en 48 h** : post Reddit + liste d'attente ; go si 150 inscrits.
+### Pari #2 : Valeur de vêtements vintage, essai honnête
+- **L'idée** : chineurs et revendeurs, photo d'un vêtement → fourchette de prix de revente, 9,99 $/mois avec annulation visible. Twist sur ThriftAI : niche plus étroite (vêtements) et plainte n°1 corrigée.
+- **Les 3 tests** : « vintage clothing value » : Demande ✅ (5 apps à 1 000 notes ou plus ; Google 0), Classable ✅ (6/10), Argent ✅ (Thrifted #53 shopping, Revalue #67) → BUILD.
+- **Preuve d'argent** : ThriftAI #13 shopping (20 921 avis), Thrifted #53 (23 notes). ThriftAI estimé ~45 k$/mois (estimation).
+- **Le trou** : ~50 % des 1★ ThriftAI sur prélèvement après essai (estimation sur 24 avis) ; « I cancelled during my free trial… charged in full ».
+- **Pièges** : aucune marque (Levi's, Nike) dans le nom, le sous-titre, l'icône ni les mots-clés. Source de prix de vente : eBay et autres exigent des conditions d'accès API, à vérifier. Bidstitch (2 052 notes, 98 j) est déjà là. Règles Apple abonnements.
+- **Fiche App Store** : `Vintage Thrift Value Scanner` (28) ; `Price clothes before you buy` (28) ; mots-clés `thrift,resale,flip,reseller,secondhand,worth,fashion,estate,sale,garage` (≈ 63).
+- **Pourquoi Kyle** : produit d'abonnement simple en IA de vision ; marché francophone possible (friperies, Vinted).
+- **MVP** : scan photo ; fourchette de prix avec 3 ventes comparables ; historique des trouvailles. 6 à 8 semaines.
+- **Argent** : paywall après 3 scans gratuits, 9,99 $/mois.
+- **Acquisition** : TikTok de chineurs. Accroche : « Annule en un tap. Aucun piège. »
+- **Test en 48 h** : vidéo TikTok + landing ; go si 100 inscriptions, stop sinon.
 
-**Mon pari : #1 — Plan repas sous budget** : le meilleur score et un trou net (paywall caché) sur une niche où 5 petites apps de moins de 175 jours encaissent. Kyle décide.
+### Pari #3 : Carnet de santé du cheval
+- **L'idée** : propriétaires de chevaux, vaccins, vermifuges, maréchal-ferrant et rappels, 4,99 $/mois. Twist sur Equilab : niche plus étroite.
+- **Les 3 tests** : « horse health record » : Demande ✅ (30/mois Google, en baisse), Classable ✅ (8/10), Argent ✅ (Equilab #43) → BUILD.
+- **Preuve d'argent** : Equilab #43 sports. Comparables hors sujet (Fishbrain #7, HuntStand #10 sports) : preuve faible, une seule app du besoin.
+- **Le trou** : ~35 % des 1-2★ Equilab sur abonnement et fonctions retirées (30 avis, estimation) ; aucune des 5 apps « horse health » n'a plus de 12 avis.
+- **Pièges** : pas de conseil vétérinaire (règles Apple santé). Pas de marque (Equilab, Coggins ok comme terme générique). Demande faible.
+- **Fiche App Store** : `Horse Health Log` (16) ; `Vet, farrier & vaccine records` (30) ; mots-clés `equine,barn,farrier,coggins,deworming,western,vaccination,reminder,rider` (≈ 66).
+- **Pourquoi Kyle** : app simple et locale, sans backend lourd.
+- **MVP** : profils de chevaux ; rappels de soins ; export PDF pour le vétérinaire. 3 à 4 semaines.
+- **Argent** : paywall au 2e cheval, 4,99 $/mois.
+- **Acquisition** : groupes Facebook de cavaliers. Accroche : « Tous les soins de tes chevaux, un seul écran. »
+- **Test en 48 h** : post dans 3 groupes ; go si 30 inscriptions.
+
+**Mon pari : #1 — Dépenses partagées pour co-parents**, car il a le meilleur score (6.65), trois apps classées sur le besoin et un leader mal noté. Tu proposes, Kyle décide.
 
 ## 🧮 Scorecard des paris
-| # | Pari | Verdict | 📊 Marché | ⚙️ Complexité inv. | ⏱️ Time-to-market | 🏟️ Concurrence inv. | 💰 Revenu | 🧑‍💻 Fit Kyle | Score | 3 traits |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Plan repas sous budget | BUILD | 7 | 7 | 8 | 5 | 7 | 8 | **7,0** | 2 |
-| 2 | Fax à prix affiché | BUILD | 6 | 7 | 8 | 3 | 6 | 7 | **6,2** | 2 |
-| 3 | Baisse de prix de vol | BUILD | 7 | 4 | 5 | 6 | 6 | 5 | **5,6** | 2 |
+| Pari | Marché 20 % | Complexité 15 % | Mise sur le marché 15 % | Concurrence 15 % | Revenu 20 % | Fit Kyle 15 % | Score | 3 traits | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| #1 Dépenses co-parents | 7 | 7 | 6 | 6 | 6 | 8 | **6.65** | 2/3 (émotion, distribution par le juge ; non) | BUILD |
+| #2 Vêtements vintage | 7 | 5 | 6 | 4 | 7 | 6 | **5.95** | 1/3 (émotion) | BUILD |
+| #3 Carnet cheval | 3 | 8 | 8 | 7 | 4 | 6 | **5.75** | 1/3 (émotion) | BUILD |
 
-Scores honnêtes : concurrence faible sur le fax (3/10 prenables, leaders à 380 k avis). Revenus : estimations. 3 traits à titre d'information, hors score.
+Scores personnels, sans mesure de marché : Marché #3 reste bas (30 recherches/mois).
 
-## 💰 Unit Economics — Pari #1 : Plan repas sous budget
-Comparables : TapCook (estimation tierce $45-90K/mois), NeatEat, mise. Tous les chiffres sont des `estimation`.
-
-| Indicateur | Estimation |
-|---|---|
-| ARR | $120K à 12 mois (≈ $10K MRR) |
-| ARPU | $24/an net après commission Apple 15 % |
-| Users payants | ~5 000 à 12 mois |
-| CAC | $12 (TikTok organique + pub) |
-| LTV | $36 (1,5 an de rétention moyenne) |
-| LTV/CAC | 3,0 |
-| Payback | 6 mois |
-| Burn | $1,5K/mois (API LLM, outils) |
-| Runway | illimité si Kyle seul |
-| Rev/Employee | $120K (1 personne) |
-| Rule of 40 | n.c., croissance non mesurable avant lancement |
-
-Verdict : 🟡. Marge saine, mais le CAC dépend de TikTok, et le risque de désabonnement après essai est visible dans les avis TapCook.
+## 💰 Unit Economics — Pari #1 : Dépenses partagées co-parents
+Toutes les valeurs sont des **estimations** à partir des prix publics ; aucune donnée financière d'OFW n'a été trouvée.
+- Comparables : OFW ~110 à 300 $/an par parent ; TalkingParents ~7 $/mois par parent ; AppClose ~7,99 $/mois.
+- ARPU : ~40 $/an par foyer (prix plat 3,99 $/mois). Users cible à 12 mois : 2 500 payants → ARR ≈ 100 k$ (estimation).
+- CAC : ~15 $ (Reddit, SEO, un peu de pub). LTV : ~40 $ × 1,5 an = 60 $. LTV/CAC ≈ 4. Payback : ~4 mois.
+- Burn : ~0 (fondateur seul, hébergement et abonnements ~300 $/mois). Runway : illimité hors salaire. Rev/employé : ~100 k$ (1 personne). Rule of 40 : non significatif.
+- Risque : demande Google qui baisse (33 100→8 100), churn élevé quand la situation se règle (estimation).
+- Verdict santé : 🟡 petit mais rentable seul ; pas un projet à lever des fonds.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) | food #3, 9 259 avis | 136 j | Plan de dîners + liste chiffrée au magasin, $9,99/mois ou $29,99/an | Paywall avant le plan : 59 % des 1-2★ |
-| [NeatEat](https://apps.apple.com/us/app/neateat-recipes-meal-planner/id6783742855) | food #4, 1 667 avis | 136 j | Recettes + planificateur | Clone de TapCook, à comparer |
-| [mise](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) | food #5, 5 823 avis | 173 j | Planificateur de repas | — |
-| [FaxFlow](https://apps.apple.com/us/app/faxflow-send-fax-from-iphone/id6479331793) | business #37-42, 9 067 avis | 990 j | Fax depuis iPhone, $9,99-14,99/sem. | Prix révélé après l'envoi |
-| [JetBack](https://apps.apple.com/us/app/jetback-flight-price-savings/id6744909694) | travel #16, 822 avis | 579 j | Crédits compagnie si le prix baisse, $99/an | Payer à la commission |
-| [Bevel](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) | health #16 (65→16), 18 393 avis | n.c. | Coach santé IA | Hors de portée (wearables) |
-| Gravl: AI Personal Trainer (lien non relevé) | health #51 (68→51, 6 712 avis) | n.c. | Entraînement IA en salle | — |
-| [Potto](https://apps.apple.com/us/app/potto-meal-planner/id6778760884) | food #14, 2 422 avis | 171 j | Planificateur de repas | MAJ il y a 41 j |
-| [Airclub](https://apps.apple.com/us/app/airclub-flight-deals/id6740247064) | travel #5, 19 304 avis | n.c. | Offres de vols | Leader non classable |
-| [Going](https://apps.apple.com/us/app/going-find-flight-deals/id6443738607) | travel #13, 6 772 avis | n.c. | Alertes de vols en promo | Concurrent JetBack |
-| Parrot: Learn Spanish (lien non relevé) | education #94 (nouveau), +166 notes/j | n.c. | Cours d'espagnol | Voix, pas prioritaire |
-| [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151) | education #30 (25 le 29/11), 48 125 avis | 2 030 j | Premiers aliments bébé | 9/10 prenables sur « baby led weaning » |
-| [Plan to Eat](https://apps.apple.com/us/app/plan-to-eat/id1215348056) | food #13-19 (76→19), 6 114 avis | 3 421 j | Planificateur payant | Gluten-free peu servi |
-| [Simply Fluent](https://x.com/mvrsn_dev/status/2127511366932312134) | revenu déclaré $625 en nov., non vérifié | n.c. | App de langue, 43 abonnés | Voix |
-| [HabitKit](https://x.com/SebastianRoehl/status/2126332522028241387) | $28K MRR (jan. 2026), déclaré non vérifié | 4 ans | Suivi d'habitudes | — |
+| [ThriftAI](https://apps.apple.com/us/app/thriftai-profit-identifier/id6746565278) | #13 shopping, 20 921 avis | 544 j | Scan photo → valeur de revente, essai 3 j puis abo (~40 $/an) | Plaintes sur prélèvement après essai |
+| [Thrifted: Scan & Price Clothes](https://apps.apple.com/us/app/thrifted-scan-price-clothes/id6757867446) | #53 shopping, 23 avis | 309 j | Prix de vêtements d'occasion | Vêtements vintage |
+| [Offload AI](https://apps.apple.com/us/app/offload-ai/id6790490668) | #10 shopping (35→10), 418 avis | jeune (estimation) | Revente assistée par IA | — |
+| [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) | #13 reference, 31 557 avis | 412 j | Identification d'antiquités | — |
+| [OurFamilyWizard](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393) | #22 productivity (39→27), 58 162 avis | 5 401 j | Messagerie, calendrier, dépenses de co-parents, ~110-300 $/an | Prix et bugs |
+| [TalkingParents](https://apps.apple.com/us/app/talkingparents-co-parent-app/id1092220726) | #18 productivity, 28 761 avis | 3 868 j | Messages et appels horodatés, offre gratuite supprimée le 30/03/2026 | Prix |
+| [AppClose](https://apps.apple.com/us/app/appclose/id1019290876) | #35 productivity, 39 784 avis | 3 850 j | Co-parentalité, gratuit jusqu'au 01/01/2026 puis ~8 $/mois | Prix |
+| [Equilab](https://apps.apple.com/us/app/equilab-horse-riding-tracker/id1133163586) | #43 sports, 5 211 avis | 3 785 j | Suivi de sorties à cheval, 99,99 $/an | Cavaliers western, GPS |
+| [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971) | #6 sports, 12 691 avis | — | Valeur de cartes à collectionner | — |
+| Spoly Sports Card Scanner (lien non retrouvé) | #64 lifestyle (89→64), 6 313 avis | — | Scan de cartes | Marque d'équipes : piège |
+| LogTen Pilot Logbook (lien non retrouvé) | #83 utilities (nouveau), 10 081 avis | — | Carnet de vol | Niche pro |
+| [Bevel: AI Health Coach](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) | #26 health (66→26), 18 416 avis | — | Coach santé IA | — |
+| [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471) | #11 health, 24 496 avis, 4.8★ | — | Suivi de macros | — |
+| [Plaud](https://apps.apple.com/us/app/plaud-ai-work-companion/id6450364080) (voix) | #30 productivity, 24 675 avis | — | Enregistreur IA matériel | Dépend du matériel : exclu |
+| [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226) | #3 shopping, 11 550 avis | — | Suivi de colis | Demande Google 210/mois |
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (déclaré, non vérifié) :
-- Hugo (18 ans), app lancée 6 jours avant, « $12k MRR », 2026-11-25 · [post X](https://x.com/hugofrfrr/status/2125586401198526891) · produit non nommé dans l'extrait.
-- HabitKit (Sebastian Röhl) : app qui lui a permis de quitter son job, 4 ans ; $28K MRR en janvier 2026 selon [getappniche](https://getappniche.com/guides/ios-app-success-stories) · [post X](https://x.com/SebastianRoehl/status/2126332522028241387) 2026-11-27.
-- Simply Fluent (mvrsn_dev) : $624,96 en novembre, MRR $248, 43 abonnés payants · [post X](https://x.com/mvrsn_dev/status/2127511366932312134) 2026-11-30.
-- Garden – Sober Tracker : $115 sur la semaine, MRR $28, 5 abonnés · [post X](https://x.com/lucasvribeiro_/status/2127188992911089665) 2026-11-29.
-- NovaCal AI : 4 téléchargements, $0 après 6 mois (contre-exemple : distribution) · [post X](https://x.com/Ilkinmamadov_/status/2127176713566306487) 2026-11-29.
-- TapCook : estimations tierces $45K à $90K/mois, `estimation`, pas de chiffre officiel · [screensdesign](https://screensdesign.com/apps/tapcook-budget-meal-plans/).
+**Revenus déclarés** : aucun. X est en erreur (`TREG_ERREUR: 'id'`) et Reddit est vide ce jour. Estimations tierces, non déclarées par les fondateurs :
+- ThriftAI : ~45 k$/mois, 10k installs (estimation, [screensdesign](https://screensdesign.com/apps/thriftai-profit-identifier/)) ; un autre estimateur donne ~116 k$/mois.
+- Equilab : 70 à 100 k$/mois selon les estimateurs, tous non datés 2026 (estimation, [Adapty](https://adapty.io/paywall-library/equilab-horse-riding-app/), [trendapps](https://trendapps.dev/app/ios/1133163586/)).
 
-**App Store US (top grossing, moins de 100k avis, hors jeux)** :
-- #3 food_and_drink [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) (9 259 avis) : plans de dîners + liste de courses chiffrée au magasin choisi.
-- #4 food_and_drink [NeatEat](https://apps.apple.com/us/app/neateat-recipes-meal-planner/id6783742855) (1 667 avis) : planificateur de repas et recettes.
-- #5 food_and_drink [mise](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) (5 823 avis) : planificateur de repas.
-- #37 business [FaxFlow](https://apps.apple.com/us/app/faxflow-send-fax-from-iphone/id6479331793) (9 067 avis ; classé #42 dans « Où l'argent bouge ») : envoi de fax, abonnement hebdo à environ $10-15.
-- #16 travel [JetBack](https://apps.apple.com/us/app/jetback-flight-price-savings/id6744909694) (822 avis) : crédits compagnie quand le prix d'un vol réservé baisse, $99/an.
-- #16 health_and_fitness [Bevel: AI Health Coach](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) (18 393 avis) : coach santé IA (65→16 en 7 jours).
-- #11 health_and_fitness [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471) (24 435 avis) : suivi de macros.
-- #8 productivity [Grok Bot](https://apps.apple.com/us/app/grok-bot/id6794501026) (29 596 avis) : assistant IA, +334 notes/j (marque Big Tech possible, non copiable).
-Mouvements : MyFitnessPal 58→45, Perplexity 80→70 (rang, pas revenu).
+**App Store US (top grossing, <100k avis, hors jeux)** : un rang n'est pas un revenu.
+- #3 shopping [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226), 11 550 avis : suivi de colis.
+- #4 shopping [Package Tracker – TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278), 2 090 avis, 3.8★ : suivi de colis.
+- #7 shopping [Scavenger: Penny Deal Finder](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165), 498 avis : produits à 1 cent.
+- #10 shopping [Offload AI](https://apps.apple.com/us/app/offload-ai/id6790490668), 418 avis (35→10 en 9 j) : revente.
+- #13 shopping [ThriftAI](https://apps.apple.com/us/app/thriftai-profit-identifier/id6746565278), 20 921 avis : scan de valeur de revente.
+- #22 productivity [OurFamilyWizard](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393), 58 162 avis (39→27) : co-parentalité.
+- #6 sports [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971), 12 691 avis : prix de cartes à collectionner.
+- #5 sports Cowboy+ (20→5, 4.3k avis, 2.7★) : mal noté, en forte hausse.
 
-**Jeunes apps qui gagnent déjà** (âge < 365 j) :
-- [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) : #3 food, 136 j, planification de dîners sous budget.
-- [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199) : #3 food (le 22/11), 171 j, planificateur.
-- [mise](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) : #5 food, 173 j.
-- [Bunlo](https://apps.apple.com/us/app/bunlo-meal-planner-recipes/id6800858599) : #55 food, 59 j, 17 avis.
-- [TablePass](https://apps.apple.com/us/app/tablepass/id6760045661) : #47 food, 245 j, 2 avis.
-- [GetMyVisa](https://apps.apple.com/us/app/getmyvisa/id6758928748) : #95 travel, 286 j, 14 avis.
-- [Travel Memento](https://apps.apple.com/us/app/travel-memento/id6815056131) : #51 travel, 26 j, 0 avis.
-- Places à prendre (sans MAJ > 180 j) : Feed Baby (2 035 j sans MAJ, 11 111 notes) sur « baby led weaning » ; Real Plans (251 j) sur « gluten free meal plan » ; Fax Burner (411 j, 45 941 notes). Aucun montant n'est écrit pour une app du classement : un rang n'est pas un revenu.
+**Jeunes apps qui gagnent déjà** (moins de 365 j, bloc « Âge des apps à surveiller » de treg) :
+- #66 shopping [YellowTagFinder](https://apps.apple.com/us/app/yellowtagfinder/id6839189979), 6 j, 2 notes : chasse aux étiquettes jaunes.
+- #69 shopping [Package Tracker: Parcel & Mail](https://apps.apple.com/us/app/package-tracker-parcel-mail/id6829070076), 4 j.
+- #47 shopping [Thrift Hunt](https://apps.apple.com/us/app/thrift-hunt-resale-scanner-ai/id6760717302), 251 j, 6 notes.
+- #80 shopping [Thrifty Joe](https://apps.apple.com/us/app/thrifty-joe/id6762083255), 217 j, 4 notes.
+- #86 shopping [Risky Toys](https://apps.apple.com/us/app/risky-toys/id6764599591), 179 j, 5 notes.
+- Place à prendre : [Patina - Identify & Value](https://apps.apple.com/us/app/patina-identify-value/id6747730655), #76, sans mise à jour depuis 168 j (limite de 180 j non atteinte).
 
-## 🔬 App creusée #1 : TapCook: Budget Meal Plans
-1. **Identification** : [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354), éditeur TestMaxx, sortie App Store 2026-07-17 (136 j), MAJ 2026-11-17, food_and_drink, #3 top grossing, 4,77★ sur 9 259 notes. Estimations tierces $45K-90K/mois (`estimation`, [screensdesign](https://screensdesign.com/apps/tapcook-budget-meal-plans/)). Fondateurs non trouvés.
-2. **Proposition** : problème = décider quoi cuisiner et combien ça coûte. Solution : code postal + magasin + nombre de personnes + budget → une semaine de dîners et une liste totalisée au magasin. Cible : foyers sous pression budgétaire. Prix : $9,99/mois ou $29,99/an, 7 jours d'essai sur l'annuel seulement ([source](https://screensdesign.com/apps/tapcook-budget-meal-plans/)) ; un avis cite « $30 ».
-3. **3 décisions** : onboarding de ~20 minutes de questions (avis) ; paywall posé après le formulaire, avant le plan (avis : « I just entered all that info… need to pay ») ; retour = nouveau plan chaque semaine (`estimation`, recettes répétées d'une semaine à l'autre selon un avis).
-4. **3 traits** : ✅ émotion pour une action (économiser sur les courses) ; ❌ résultat en quelques secondes (rien avant le paywall) ; ✅ distribution intégrée (TikTok : 3 des 4 posts hors norme de la niche en parlent, [gethandler](https://gethandler.ai/blog/grow-meal-planning-app-tiktok-outliers)).
-5. **Ce qui manque** : 200 avis lus (source apple), 118 à 1-2★. Thèmes sur les 30 pires affichés, `estimation` : ~60 % paywall caché/« pas gratuit » (« Just use ChatGPT for free ») ; ~20 % facturation (« charged even though I canceled ») ; ~13 % recettes pauvres ou répétitives (« sharpen an egg »). Autre : impossible de changer de magasin. MAJ récente (13 j), pas d'abandon.
-6. **Acquisition** : pubs Meta non trouvées. Créateurs TikTok (promesse « plan sous budget » puis découverte du paywall, selon les avis). Pas de lancement PH.
-7. **Stack** : non publiée, `estimation` : app iOS native ou React Native, génération IA de recettes, prix de magasins par ZIP (source de données à identifier).
-8. **Réplication** : complexité 5/10 (le prix par magasin est la partie dure). Niche à prendre : « grocery budget » 6/10 prenables, leader qui déçoit sur le paywall. Angle Kyle : même promesse, plan visible avant paiement, version francophone possible. Temps : 3-4 semaines.
+## 🔬 App creusée #1 : ThriftAI (revente / thrift)
+1. **Identité** : [ThriftAI](https://apps.apple.com/us/app/thriftai-profit-identifier/id6746565278), éditeur smallstack ApS, sortie 2025-06-05, shopping, #13 shopping, 20 921 notes 4.77★. Dernière MAJ il y a 8 j (« bug fixes »). Fondateurs non trouvés.
+2. **Valeur** : revendeurs, brocanteurs et amateurs de vide-greniers. Photo d'un objet → valeur de revente d'après des ventes réelles. Essai gratuit 3 j puis abonnement, ~40 $/an, plus une option « taux de vente » à ~40 $ (avis). Estimation tierce : ~45 k$/mois.
+3. **Les 3 décisions qui font l'argent** : onboarding avec compte à rebours d'offre de 10 min juste après l'installation (avis) ; paywall avant le premier résultat utile, au pic d'envie de savoir « combien ça vaut » ; retour par le réflexe de scanner à chaque magasin visité.
+4. **3 traits** : ✅ une émotion pour une action (« est-ce que je gagne ? ») ; ⚠️ résultat en quelques secondes : ❌ pour beaucoup d'avis (« ça prend une éternité », 3 photos) ; ❌ distribution intégrée absente (pas de partage ni de code).
+5. **Ce qui manque** (200 avis Apple, 100 à 1★ et 11 à 2★, soit 111 sur 200). Thèmes lus sur les 24 avis 1★ affichés, donc estimation : ~50 % essai gratuit qui débite quand même et support injoignable (« ils ignoreront les mails d'abonnement ») ; ~30 % valeurs fausses (livre à 300 $ estimé 20 $ ; bague de 200 $ estimée 5 $) ; ~15 % lenteur, 3 photos, app figée. Mise à jour récente, donc pas de place laissée par l'abandon.
+6. **Acquisition** : pubs Meta non trouvées (aucune page d'app sûre). Pas d'autre canal confirmé.
+7. **Stack** : estimation : app native, vision par IA, comparaison avec ventes eBay/historiques, abonnement RevenueCat.
+8. **Réplication** : complexité 5/10 (la donnée de ventes est le vrai coût). Niche à prendre : vêtements vintage ou livres, avec essai honnête (annulation visible, un seul abonnement). Temps de dev : 6 à 8 semaines (estimation).
 
-## 🔬 App creusée #2 : FaxFlow
-1. **Identification** : [FaxFlow](https://apps.apple.com/us/app/faxflow-send-fax-from-iphone/id6479331793), Mobile Flow Ltd, sortie 2024-03-15 (990 j), MAJ 2026-11-06 (24 j), Business, #37-42 top grossing, 4,85★ sur 9 067 notes. Site : [fax-flow.com](https://www.fax-flow.com/help).
-2. **Proposition** : envoyer et recevoir des fax depuis l'iPhone sans machine ni ligne ; scan caméra, numéro, confirmation de livraison. Cible : particuliers avec un fax ponctuel (administration, santé, RH). Prix : hebdo $9,99 ou $14,99 (US), mensuel $29,99, annuel $149,99, achats jusqu'à $199,99 ([help center](https://www.fax-flow.com/help)).
-3. **3 décisions** : onboarding court (scan puis numéro) ; paywall au moment de l'envoi, juste après la demande de note (avis : « asks to rate, then reveals $15 a week ») ; retour : réception de fax et abonnement hebdo récurrent (`estimation`).
-4. **3 traits** : ✅ émotion (urgence administrative) ; ✅ résultat en secondes (scan + envoi) ; ❌ distribution intégrée (aucun partage).
-5. **Ce qui manque** : 192 avis lus (source apple), 60 à 1-2★ (31 %). Sur les 30 pires affichés, `estimation` : ~65 % « pas gratuit », prix $10-15 révélé après l'envoi (« I fax maybe one time a year ») ; ~15 % facturation ($199 débités au lieu de l'essai) ; ~20 % fax non livré ou illisible. Une plainte grave : fax « livré » mais non reçu par une administration.
-6. **Acquisition** : pubs Meta non trouvées. SEO : le site publie des pages « best fax app » et « iFax alternative ». Demande Google : « fax app » 4 400/mois CPC $7,75 ; « fax from phone » 3 600 → 6 600 sur 12 mois.
-7. **Stack** : non publiée, `estimation` : app native + API fax (fournisseur à identifier), stockage chiffré.
-8. **Réplication** : complexité 4/10 (API fax payée au volume). Niche : 3/10 prenables ; leader FAX from iPhone 380 k avis. Piste = le fax unique à prix affiché. Angle Kyle : SaaS simple, Stripe/IAP consommable. Temps : 2-3 semaines.
+## 🔬 App creusée #2 : OurFamilyWizard (co-parentalité)
+1. **Identité** : [OurFamilyWizard](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393), OurFamilyWizard LLC, sortie 2012-02-17, productivity, #22 (39→27 en une semaine), 58 162 notes 4.6★, MAJ il y a 1 j.
+2. **Valeur** : parents séparés, souvent contraints par un juge. Messagerie traçable, calendrier de garde, dépenses partagées, appels. ~110 à 300 $/an par parent ([comparatifs 2026](https://www.parentingpath.net/blog/ourfamilywizard-alternative)), un avis cite 300 $ pour deux parents, payés à l'année.
+3. **3 décisions** : onboarding par l'ordonnance du tribunal (distribution B2B2C, estimation) ; paywall immédiat, année payée d'avance (avis) ; retour forcé par l'obligation légale d'utiliser l'app.
+4. **3 traits** : ✅ émotion forte (conflit, preuve) ; ❌ pas de résultat visible en quelques secondes ; ✅ distribution intégrée : le juge et l'autre parent imposent l'app.
+5. **Ce qui manque** (100 avis Apple, 45 à 1★ et 7 à 2★, soit 52 %). Sur les 30 avis 1★ affichés (estimation) : ~40 % bugs et plantages (messages envoyés 2-3 fois, appels coupés) ; ~25 % mise à jour qui casse l'écran d'accueil, plus de recherche de messages, calendrier ; ~20 % prix, pas de remboursement, support injoignable. Citations : « Way too expensive to not work. Court ordered so no choice. » ; « Cash Grab for Courts ». App mise à jour il y a 1 j.
+6. **Acquisition** : pubs Meta non trouvées. Canaux : prescription par avocats et juges (source : site de l'app), SEO.
+7. **Stack** : estimation : app native iOS/Android, backend web, exports PDF horodatés.
+8. **Réplication** : complexité 6/10 (valeur légale hors de portée, mais le suivi de dépenses est simple). TalkingParents a supprimé son offre gratuite le 30/03/2026 et AppClose son gratuit le 01/01/2026 : les parents cherchent moins cher. Nombreuses apps de moins de 100 avis y sont déjà. Temps : 4 à 6 semaines pour un suivi de dépenses seul.
 
-## 🔬 App creusée #3 : JetBack
-1. **Identification** : [JetBack](https://apps.apple.com/us/app/jetback-flight-price-savings/id6744909694), JetBack Flight Tracking LLC, sortie 2025-04-30 (579 j), MAJ 2026-11-27 (3 j), Travel, #16 (48→24 en 9 j), 4,67★ sur 822 notes. Déclaré : $2 M+ de crédits et remboursements récupérés depuis mars 2025 ([press kit](https://getjetback.com/presskit/), déclaré, non vérifié).
-2. **Proposition** : surveille les vols réservés (confirmation transférée par email) et réclame un crédit à la compagnie quand le prix baisse. Cible : voyageurs américains en vols domestiques. Prix : $99-100/an, garantie de remboursement annoncée ([Yahoo Finance](https://finance.yahoo.com/news/jetback-launches-help-travelers-automatically-205700673.html)).
-3. **3 décisions** : onboarding long avec accès email et parfois comptes compagnie ; paywall $99 après la configuration, avant toute preuve de gain ; retour : notification quand un crédit tombe (`estimation`).
-4. **3 traits** : ✅ émotion (récupérer de l'argent) ; ❌ résultat en secondes (il faut attendre une baisse) ; ❌ distribution intégrée.
-5. **Ce qui manque** : 135 avis lus (source apple), 38 à 1-2★ (28 %). Sur les 30 pires affichés, `estimation` : ~50 % « aucun centime économisé » et remboursement refusé (« 10 flights and not even a cent saved ») ; ~33 % prix de $99 découvert après la configuration ; ~15 % accès aux comptes compagnie, bugs de connexion Apple. Pas de vols internationaux. MAJ il y a 3 j.
-6. **Acquisition** : 0 pub Meta active, mais la page trouvée est un groupe de musique : `pubs Meta non trouvées`. Press kit et communiqué de lancement.
-7. **Stack** : non publiée ; `estimation` : lecture d'emails (OAuth), suivi de tarifs, dépôt automatisé de demandes de crédit.
-8. **Réplication** : complexité 7/10 (emails, règles par compagnie, support). Niche : « flight price drop » 7/10 prenables ; leader qui déçoit sur le prix d'avance. Angle Kyle : commission au résultat au lieu de $99. Temps : 8 semaines.
+## 🔬 App creusée #3 : Equilab (équitation)
+1. **Identité** : [Equilab](https://apps.apple.com/us/app/equilab-horse-riding-tracker/id1133163586), Equestrian Insights AB (Suède), sortie 2016-07-21, sports, #43, 5 211 notes 4.83★, MAJ il y a 8 j. Plus d'un million d'utilisateurs déclarés (2021).
+2. **Valeur** : cavaliers. Suivi de sorties (GPS, allures), profils de chevaux, contact de sécurité. Premium 12,99 $/mois, 59,99 $/6 mois, 99,99 $/an. Estimation tierce : 70 à 100 k$/mois, non datée 2026.
+3. **3 décisions** : fonctionnalités gratuites retirées (avis : « horses already registered… blocked ») ; paywall au moment où l'on veut voir sa vitesse et ses allures ; retour par la routine de sortie et par le contact de sécurité.
+4. **3 traits** : ✅ émotion (passion du cheval) ; ✅ résultat visible : carte et allures après la sortie ; ❌ distribution intégrée faible (partage Facebook cassé, avis d'oct. 2026).
+5. **Ce qui manque** (200 avis, 27 à 1★, 18 à 2★ ; beaucoup datent de 2019 à 2023). Sur les 30 affichés (estimation) : ~35 % distance et suivi imprécis, Apple Watch qui ne synchronise pas ; ~35 % abonnement, essai ou prélèvement et fonctions retirées ; ~10 % pas de monte western (« only 6 breeds », « Not For Western Riders »). Mise à jour récente.
+6. **Acquisition** : 0 pub Meta active (page « Equilab », 12 316 j'aime, Instagram @equilabapp, à vérifier). Canal probable : bouche-à-oreille, Instagram.
+7. **Stack** : estimation : natif iOS/Android, Apple Watch, GPS, abo.
+8. **Réplication** : complexité 4/10 pour un carnet de santé de cheval sans GPS. Preuve d'argent d'une seule app dans la niche. Temps : 4 semaines (estimation).
 
 ## 📈 Tendances Émergentes
-**Accroches et motifs qui reviennent** (aucune pub Meta trouvée, donc motifs tirés des avis et de la presse) :
-- « Free » en vitrine, paywall au moment de la valeur : TapCook (« I saw a video on TikTok… never disclosed »), FaxFlow (« not free »), JetBack (« FREE app » puis $99). Dans les 3 apps creusées, le prix caché est la plainte n°1 : un prix affiché avant l'effort est un angle.
-- « Just use ChatGPT for free » : les générateurs de plans IA sont comparés à un chatbot gratuit.
-- Le prix par semaine ($9,99-14,99) fâche les usages uniques.
-
-**Autres signaux** :
-- Meal planners jeunes dans le top 5 food (TapCook, NeatEat, Whipp, mise, tous < 175 jours) : la niche s'est ouverte cet été.
-- X : distribution > build (« Building has never been easier. Getting downloads has never been harder »). Contre-exemple NovaCal : 4 téléchargements en 6 mois.
-- Revenus solo déclarés : HabitKit $28K MRR, Simply Fluent $248 MRR (déclaré, non vérifié).
-- GitHub Trending (semaine) : outils d'agents (plannotator, last30days-skill, n8n nod) ; développeur, pas grand public.
-- Hacker News : cryptographie post-quantique et agents ; rien de monétisable grand public.
+- **Accroches pub** : aucune pub Meta récupérée ce jour (0 page sûre pour ThriftAI et OFW, 0 pub active pour Equilab). Pas de régularité à signaler.
+- **Fin d'une offre gratuite** : TalkingParents (30/03/2026) et AppClose (01/01/2026) sont passés au payant ; la demande « co-parenting app » baisse (33 100→8 100 sur 12 mois).
+- **Essai gratuit mal vécu** : ThriftAI et Equilab récoltent des 1★ pour des prélèvements après essai. Un essai clair est un argument de vente.
+- **Essaim d'apps de revente** : une dizaine d'apps à moins de 130 notes se classent sur « resale scanner » ; 4 sont dans le top grossing shopping.
+- **Product Hunt du jour** : surtout des outils pour agents IA (Obvious 318 votes, One 276) ; rien de grand public à copier. Hacker News : rien d'exploitable.
