@@ -1,96 +1,96 @@
-# AI Watch — 2026-12-03 Matin
+# AI Watch — 2026-12-04 Matin
 
-> Collecte : treg 4/4 sources (Reddit et X quasi vides), 15 recherches extended, GitHub Trending ok (16 repos seulement), 3 pages lues, 5 items confirmés par une deuxième source.
+> Collecte : treg 4/4 sources (Reddit vide : 0 post remonté), 17 recherches extended, GitHub Trending ok, 4 pages lues, 8 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
-### Amazon Ergo — modèle open-weights de coding (1,1T paramètres)
-- **Quoi** : MoE de 1,1T paramètres (≈55B actifs, contexte 1M tokens, texte seul) pour agents de code, présenté à re:Invent. Poids sur Hugging Face, disponible sur Bedrock à 1 $/M tokens en entrée et 3 $/M en sortie. Amazon annonce la 1re place parmi les modèles open-weights américains sur 7 benchmarks de coding, mais Kimi K3.1 Pro le bat encore sur plusieurs (selon des tests indépendants).
-- **Date** : 1-2 décembre 2026
-- **Lien** : https://www.aboutamazon.com/amazon-ergo — https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/
-- **Pourquoi c'est important** : Amazon passe à « on donne le modèle, on vend la vitesse » (Trainium3SR). Plus de 1 700 pts sur HN. Licence non permissive : accord séparé requis pour l'hébergement commercial au-dessus d'un seuil de revenus (≈20 M$ selon un média).
-- **Testable** : Oui — Bedrock (payant) ou poids HF (open-weights, licence Amazon), conteneurs vLLM/SGLang.
+### Qwen4-35B-A3B (Alibaba) — poids ouverts
+- **Quoi** : premier modèle open-weight de la famille Qwen4. MoE multimodal (entrée image), attention hybride linéaire/sparse, contexte natif 1M tokens, ~3B paramètres actifs (total 56-57B selon les sources), licence Apache 2.0.
+- **Date** : 2026-12-04 (poids publiés vers 02:00 UTC)
+- **Lien** : https://huggingface.co/Qwen/Qwen4-35B-A3B
+- **Pourquoi c'est important** : un modèle agentique/coding tournant en local avec 1M de contexte. Déjà dispo sur Ollama (`ollama run qwen4`, `ollama launch claude --model qwen4`). Les benchmarks (meilleur que Qwen3.8-27B) viennent de Qwen. API Qwen Cloud « bientôt », sans prix publié.
+- **Testable** : Oui, open source et gratuit. Ollama, vLLM, SGLang, Transformers.
 
-### Gemini 4 Live et Gemini 4 Live Translate (Google)
-- **Quoi** : nouveaux modèles audio temps réel. Latence au premier audio de 0,39 s (plus de 3x plus rapide que Gemini 3.8 Live), traduction dans 70+ langues, vidéo proactive, 2 000+ voix, SynthID sur l'audio généré. Tarif d'environ 0,023 $/min cité par une seule source.
-- **Date** : 2 décembre 2026
-- **Lien** : https://x.com/Google/status/2128176089730257358 — https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/
-- **Pourquoi c'est important** : fait pression sur ElevenLabs et sur les modèles voix d'OpenAI. Sur Tau Voice v2, il est 4e selon Artificial Analysis. Les lunettes Gemini sortent le 10 décembre.
-- **Testable** : Oui — Google AI Studio et Gemini Live API (payant), app Gemini, Google Translate.
+### MiniMax M4 — lancement API (poids non publiés)
+- **Quoi** : MoE multimodal de 2,74T paramètres (66B actifs), contexte 1M, entraîné/optimisé pour puces chinoises (Huawei Ascend, T-Head).
+- **Date** : 2026-12-03
+- **Lien** : https://github.com/MiniMax-AI/MiniMax-M4 (source croisée : https://qz.com/minimax-m4-ai-model-huawei-ascend-chips-120326)
+- **Pourquoi c'est important** : premier modèle chinois à plus d'un billion de paramètres depuis les nouvelles restrictions sur les puces. Le README dit « weights soon » : le titre HN « open-weight » est donc prématuré. Classement revendiqué par MiniMax, non confirmé indépendamment.
+- **Testable** : Oui via API (payant : 0,8 $/M tokens en entrée, 3,1 $/M en sortie), MiniMax Code. Poids : pas encore.
 
-### Anthropic retarde son prochain modèle et suspend les sorties frontier
-- **Quoi** : annoncé le 30 novembre par Dario Amodei, le pretraining du prochain modèle passe de novembre à janvier 2027 (au moins 6 semaines) pour la sécurité des poids et l'alignement. Anthropic suspend aussi la sortie générale de nouveaux modèles frontier tant que ses classifieurs anti-abus ne sont pas meilleurs. Amodei plaide pour une pause réglementaire de 60 à 90 jours.
-- **Date** : 30 novembre 2026 (débat toujours actif le 2 décembre)
-- **Lien** : https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/ — https://www.dwarkesh.com/p/no-internal-external-gap
-- **Pourquoi c'est important** : le calendrier des modèles Claude glisse. Dwarkesh répond en proposant que les modèles internes soient déployés publiquement avant de servir à construire leur successeur (607 pts HN).
-- **Testable** : Non
+### Amazon Ergo — premier modèle open-weight d'Amazon
+- **Quoi** : MoE texte de ~1,1T paramètres pour le coding et les agents longs, poids sur Hugging Face et sur Bedrock (1 $/M en entrée, 3 $/M en sortie). Licence Amazon propre, usage commercial autorisé, non OSI.
+- **Date** : 2026-12-01 (re:Invent), à la limite des 72 h
+- **Lien** : https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+- **Pourquoi c'est important** : alternative américaine aux modèles chinois ouverts. Amazon annonce la 1re place parmi les modèles open-weight US sur 7 benchmarks de code. Kimi K3.1 Pro reste devant sur la plupart des benchmarks publics.
+- **Testable** : Oui via Bedrock ou en téléchargeant les poids (1,1T : infra lourde).
 
 ## 🆕 Nouveaux Outils & Produits
 
-### Cursor devient Grok Build (SpaceX)
-- **Quoi** : l'app Cursor est renommée Grok Build, avec une Agents Window réécrite (3x plus réactive) en bêta ouverte. Le terminal Grok Build tourne sur le système d'agents de Cursor et ajoute des modèles Anthropic, Google et open.
-- **Date** : 30 novembre 2026
-- **Lien** : https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/
-- **Pourquoi c'est important** : à partir du 7 décembre, @Cursor devient @Build dans Slack, GitHub, Linear et Jira. Impact sur les intégrations d'équipe. Rien n'est dit sur les prix.
-- **Testable** : Oui — app Cursor/Grok Build (payant).
+### Gemini 4 Live + Live Translate (Google) — voice AI
+- **Quoi** : modèle voix temps réel, premier audio en 0,39 s (>3x plus rapide que Gemini 3.8 Live), traduction live ~70 langues, 2000+ voix preset.
+- **Date** : 2026-12-02
+- **Lien** : https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x
+- **Pourquoi c'est important** : moins cher qu'ElevenLabs et que les modèles voix OpenAI selon VentureBeat. Les chiffres de benchmark varient d'un média à l'autre. Cible les lunettes Google (sortie le 10 déc.).
+- **Testable** : Oui, Gemini app, AI Studio, Live API (payant). Le clonage de voix est limité au Tier 3.
 
-### Mistral Multimodal Embed (« Clipstral »)
-- **Quoi** : modèle d'embedding open-weight de 1,2B (Apache 2.0) qui met images, vidéo et texte dans un même espace de 1 024 dimensions. Réputé en tête des modèles open jusqu'à 4B en retrieval image/vidéo. Mistral marque aussi les sorties IA des déploiements Serverless à partir du 2 décembre (AI Act).
-- **Date** : 30 novembre 2026
-- **Lien** : https://casrai.org/news/mistral-releases-clipstral-open-multimodal-embedding-model-research-2026
-- **Pourquoi c'est important** : brique RAG multimodale open source.
-- **Testable** : Oui — poids ouverts (gratuit).
+### FLUX 3.1 Image (Black Forest Labs)
+- **Quoi** : modèle unifié génération + édition d'image, ~3 s pour 1 MP, variantes Fast et Quality.
+- **Date** : 2026-12-03
+- **Lien** : https://bfl.ai/blog/flux-3-1
+- **Pourquoi c'est important** : 0,015 $ (Fast) et 0,03 $ (Quality) par image selon BFL, soit environ 69 % de moins que la version précédente. BFL revendique un meilleur Elo que Nano Banana 2.1 (chiffre de l'éditeur). Disponibilité des poids incertaine.
+- **Testable** : Oui via API BFL, fal.ai, Vercel AI Gateway (payant).
 
-### AWS Greenlight
-- **Quoi** : règles en langage naturel transformées en politiques formellement vérifiées pour contraindre les agents IA.
-- **Date** : 1-2 décembre 2026 (re:Invent)
-- **Lien** : https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-01-anthropic-pauses-frontier-releases-openai-apple-feud-eon-raises-250m/
-- **Pourquoi c'est important** : garde-fous vérifiables pour les agents. Un seul agrégateur et pas de page produit lue, donc à confirmer.
-- **Testable** : Non (détails inconnus).
+### Cursor devient Grok Build (SpaceX/xAI)
+- **Quoi** : fusion de Cursor et de l'ancien Grok Build sous le nom Grok Build : app desktop, web, CLI/TUI unifié, Agents Window en bêta ouverte, modèles open-weight, Anthropic, Google et OpenAI selon le plan.
+- **Date** : 2026-11-30 (Product Hunt le 12-03)
+- **Lien** : https://www.heise.de/en/news/AI-coding-Cursor-folds-into-Grok-Build-11544347.html
+- **Pourquoi c'est important** : le rebranding du principal IDE IA. À partir du 7 déc., il faut utiliser @Build à la place de @Cursor dans Slack, GitHub, Linear et Jira.
+- **Testable** : Oui, payant.
 
-### Product Hunt / Open source notables
-- **Quoi** : Amazon Ergo (136 votes), Friday (Claude Code écrit, Codex relit, 76 votes, open source), HRun (sessions de coding IA Mac/SSH, open source), Keynod (agents qui utilisent des clés API sans les voir, open source), Phanera (personas IA de test d'usabilité, open source), Software Factory Security (contrôle d'accès pour flottes d'agents de code), Atelier Social MCP. Hacker News : Truss (langage pensé pour le code écrit par des agents, https://github.com/finiteloop/truss, 111 pts).
-- **Date** : 2 décembre 2026
-- **Lien** : https://www.producthunt.com/products/friday-work — https://www.producthunt.com/products/keynod
-- **Pourquoi c'est important** : l'outillage agents se concentre sur la sécurité, les secrets et l'orchestration multi-modèles.
-- **Testable** : Oui (open source pour Friday, HRun, Keynod, Phanera).
+### OpenAI Dots étendu à ChatGPT Plus
+- **Quoi** : assistant « always-on » avec son propre ordinateur cloud et son navigateur, joignable via ChatGPT ou Slack. Lancé en sept. pour Pro/Business, ouvert à Plus le 12-02.
+- **Date** : 2026-12-02 (extension, pas un lancement)
+- **Lien** : https://winbuzzer.com/2026/12/03/openai-releases-improved-chatgpt-mobile-app-and-dots-always-on-ai-agents-for-plus-plan-users-xcxwbn/
+- **Pourquoi c'est important** : agents persistants à 20 $/mois. Les achats passent par ChatGPT Wallet, avec validation de l'utilisateur.
+- **Testable** : Oui avec un abonnement Plus.
 
-### GitHub Trending (AI)
-- **Quoi** : Claude-BugHunter (1 595 étoiles/jour), obra/superpowers (973), firecrawl/firecrawl (839), diagram-design (809), autoclip (790), last30days-skill (693), HKUDS/CLI-Anything (577), minimind (557, LLM 64M entraîné en ~2 h), google-labs-code/stitch-skills (400). Les « skills » pour agents de code dominent.
-- **Date** : 3 décembre 2026
-- **Lien** : https://github.com/trending?since=daily
-- **Pourquoi c'est important** : l'écosystème skills/plugins pour agents est en pleine croissance.
-- **Testable** : Oui — repos open source.
+### Product Hunt — agents et MCP
+- **Quoi** : CreateOS Sandbox OSS (sandboxes open source pour agents, 268 votes), Rook for Agent Assurance (test d'agents, 364), athletedata MCP (Garmin/WHOOP dans Claude/ChatGPT, 205), siliXon (design de PCB depuis ChatGPT/Claude, 86), MAI Realtime 1 de Microsoft (speech-to-speech dès 0,01 $/min, 77).
+- **Date** : 2026-12-03
+- **Lien** : https://www.producthunt.com/products/createos
+- **Pourquoi c'est important** : l'outillage autour des agents (sandbox, test, MCP) domine. MAI Realtime 1 est en preview à accès limité sur Foundry, sur demande.
+- **Testable** : CreateOS (open source) oui. MAI Realtime 1 : sur candidature.
 
 ## 🧠 Mises à jour de Modèles
 
-### CellGemma (Google DeepMind)
-- **Quoi** : modèle biologique ouvert basé sur Gemma 4 E4B (~4,5B), Apache 2.0, qui prédit la réponse de cellules à des médicaments, cytokines et éditions CRISPR. Annonce ~50 % de signal biologique en plus qu'une moyenne statistique, résultats de l'éditeur ou précoces.
-- **Date** : 1er décembre 2026 (une source dit le 2)
-- **Lien** : https://deepmind.google/models/gemma/cellgemma/ — https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/
-- **Pourquoi c'est important** : tourne sur un seul GPU de station de travail, criblage virtuel pour la recherche sur le cancer. 568 pts sur HN.
-- **Testable** : Oui — Hugging Face, Colab, AI Studio (gratuit).
+### Prelude 9B (OpenEuroLLM)
+- **Quoi** : modèle de base dense 9B, ~10T tokens, 35-36 langues, contexte 256K. Poids, données, code et logs d'entraînement publiés sous Apache 2.0.
+- **Date** : 2026-12-03
+- **Lien** : https://openeurollm.eu/blog/prelude-announcement
+- **Pourquoi c'est important** : modèle européen entièrement ouvert, données comprises. C'est un modèle de base sans instruction-tuning ; la version instruct est annoncée « dans les prochaines semaines ».
+- **Testable** : Oui (Transformers, vLLM, SGLang), à fine-tuner.
 
-### Autres modèles
-- **Quoi** : Nvidia Nemotron 4 (famille pour agents de longue durée ; Super prévu début 2027, Nemotron 3.5 Decision plus tard en décembre) ; Ai2 DR Tulu 2 (agent de deep research open, 4B) ; Kling Image 4.0 (8K natif) ; OpenAI : GPT-6 Cyber, Sol et Luna sur Bedrock, agent Dots ouvert aux utilisateurs Plus.
-- **Date** : 1-2 décembre 2026
-- **Lien** : https://aienews.org/digest/2026-12-02/ — https://itbrief.com.au/story/kling-launches-image-4-0-with-native-8k-generation
-- **Pourquoi c'est important** : surtout des annonces d'agrégateurs, donc à vérifier avant usage.
-- **Testable** : Partiellement.
+### Mistral Crash Dynamics (« Crashtral »)
+- **Quoi** : premier modèle de physique de Mistral (famille Forged), prédit la déformation d'un véhicule en choc frontal en quelques secondes. Aperçu précoce.
+- **Date** : 2026-12-03
+- **Lien** : https://mistral.ai/news/mistral-crash-dynamics/
+- **Pourquoi c'est important** : scaling laws appliquées à la simulation industrielle. Poids ouverts annoncés pour janvier 2027 (papier : arxiv 2612.04257).
+- **Testable** : Non pour l'instant.
 
 ## 🔬 Research
-- DeepMind : algorithmes quantiques plus rapides trouvés avec des agents et de la vérification formelle (https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/, 112 pts HN).
-- Papier : les agents de code à contexte compacté ne gardent que ~6 % des réponses exactes contre 40 % des réponses « gist ». Une seule source, donc à confirmer.
-- OpenAI aurait publié un résultat sur l'exposant de la multiplication matricielle (2,25), selon un agrégateur seulement : à vérifier.
+RAS vérifié. Un seul item repéré : un billet de Sebastian Raschka, « How far behind are open-weight models? » (573 pts HN), https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html. Je ne l'ai pas lu, il va dans « À surveiller ».
 
 ## 📝 À surveiller
-- OpenAI : difficulté à boucler un tour de 20 Md$, procès Apple (481 secrets commerciaux allégués). Agrégateurs seulement.
-- NSA : recommandation de passer à la cryptographie post-quantique tout de suite (1 758 pts HN), WireGuard v2 post-quantique, OpenSSH PQ.
-- Nvidia et SpaceX : datacenters en orbite, premier système prévu l'an prochain.
-- Meta : app IRL et wearables Muse Charm, titres seulement.
-- Google : Search en agent personnel (rumeur de presse), « Gemini 4 Neon » (une seule source, non confirmé).
-- Apple et OpenAI : escalade juridique avant la concurrence sur le matériel.
+- **Open-weight vs frontier** : 5 sorties ouvertes en 4 jours (Qwen4, Ergo, MiniMax M4, Prelude, DeepSeek-v4.1-Flash). Le billet de Raschka sur l'écart est à lire.
+- **DeepSeek-v4.1-Flash 748B sur une seule RTX 4090** : étude d'axel-labs (254 pts HN), non vérifiée. https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+- **Anthropic** : retard de pré-entraînement du prochain modèle (source : un agrégateur, non confirmé). Anthropic a aussi publié « Containing AI agents with honeytokens » et un déploiement de Claude dans les datacenters clients via AWS. Le fil d'actualité mentionne aussi son IPO (Nasdaq : ANT).
+- **Sécurité post-quantique** : l'avis NSA (2718 pts HN) et la déclaration commune des grands labs, d'Amazon, d'Apple, de Cloudflare, de Google et de Microsoft sur le passage au post-quantique. Les articles disent que l'IA affaiblit le chiffrement actuel.
+- **Mistral** : Clipstral (~1,2B, Apache 2.0, non confirmé sur le site de Mistral), Vibe Slides, Workflows SDK v4, GLM-5.4 sur Mistral Cloud.
+- **Politique** : audition de Jensen Huang au Sénat US, sur l'open source IA et la Chine ; Sanders et le « Ban Artificial Superintelligence Act ».
+- **Financement** : Cognition > 3 Md$ à 78 Md$ de valorisation ; Discovery Loop (Jeff Dean) 1,2 Md$ en seed. Non vérifié par une source primaire.
+- **GitHub Trending** : Claude-BugHunter (+1,4k étoiles/jour), firecrawl, obra/superpowers, diagram-design, last30days-skill, CLI-Anything, google-labs-code/stitch-skills, opensre. Les skills pour agents de code dominent.
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) Amazon Ergo (open-weights 1,1T), 2) Gemini 4 Live / Live Translate, 3) le report du prochain modèle d'Anthropic et la pause des sorties frontier.
-- **À tester en priorité** : Ergo (Bedrock ou HF), Gemini 4 Live via AI Studio, CellGemma (Colab), Mistral Multimodal Embed, le Grok Build en bêta (avant le passage @Build du 7 décembre).
+- **Top 3 du jour** : (1) Qwen4-35B-A3B en Apache 2.0, déjà sur Ollama ; (2) MiniMax M4, 2,74T de paramètres, avec poids encore attendus ; (3) la vague open-weight, avec Amazon Ergo en tête côté US.
+- **À tester en priorité** : `ollama run qwen4` ; Gemini 4 Live (Live API) ; FLUX 3.1 Image via fal.ai ; CreateOS Sandbox OSS ; le rebranding Grok Build avant le 7 déc.
