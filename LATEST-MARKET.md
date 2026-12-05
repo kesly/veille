@@ -1,192 +1,220 @@
-# 🔥 Market Scan — 2026-12-04
+# 🔥 Market Scan — 2026-12-05
 
-> Collecte : treg 5/5 sources, 17 tests App Store (source apple ou treg), 2 recherches extended, GitHub Trending non consulté (collecte raccourcie), 0 pages lues, 3 candidats creusés (4 fiches App Store lues).
+> Collecte : treg 5/5 sources, 20 tests App Store (source apple et treg), 9 recherches extended, GitHub Trending ok, 0 pages lues (lecture de sites non lancée), 3 candidats creusés (TrackPack, Spoly, LogTen). Reddit : bloc vide dans la collecte treg.
 
 ## 📊 Résumé Exécutif
 - Apps au radar : 15 · creusées : 3
-- Mon pari : Pari #1 Menu de la semaine à petit budget, en français (BUILD, 7,1/10)
-- Twist Lab : 16 twists testés, 9 BUILD, 5 À CREUSER, 2 ÉCARTÉS
+- Mon pari : Pari #1 « Suivi de colis pour vendeurs » (BUILD, 6,8/10)
+- Twist Lab : 18 twists testés, 4 BUILD, 9 À CREUSER, 5 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
 | Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Plan repas à petit budget (food) | Yuma nouveau→#19, Plan to Eat 77→#32, Chow 76→#63, 23 apps bougent en 9 j | « meal planner app » 2 400/mois, CPC 5,38 $ ; « budget meal planner » 1 000 → 2 400 le dernier mois ; « grocery budget app » 320 → 880 | mise 4,7★ 6 062 avis, MAJ 7 j ; plainte : paywall d'entrée, essai facturé à l'année | **oui** : demande qui monte plus vite que l'offre, version FR peu présente |
-| Fax mobile (business) | uFAX nouveau→#90, Fax from iPhone 70→#59, Genius Fax 92→#79 en 3 j | « online fax » 6 600, CPC 14,66 $ ; « fax from iphone » 5 400, CPC 6,39 $ | Genius Fax 4,86★ 44 583 avis, MAJ 19 j ; plainte : fax qui échoue, 0,99 $/page | **à creuser** : CPC élevé mais 3/10 places prenables |
-| Liste de valise (travel) | Roam 70→#52, Bagio nouveau→#68, Packing list apps entrent | « packing list app » 260, CPC 5,14 $ ; « cruise packing list » 14 800 (CPC 0,32 $) | Roam 3,7★ 16 avis ; Packr 4,7★ 7 170 avis | **à creuser** : demande saisonnière faible en valeur, preuve d'argent mince |
-| Ferries et transports (travel) | FerryFriend 73→#16, 4,9★ 2 908 avis | « ferry schedule app » 0 | FerryFriend MAJ 9 j ; plainte : fonctions passées en abonnement | **non** : niche régionale, pas de volume mesuré |
-| Suivi GLP-1 et calories (health) | MeAgain 63→#39, Calorie Counter Numify 66→#38, BitePal nouveau→#21 | « calorie counter app » 49 500, CPC 3,27 $ ; « glp-1 tracker app » 0 | Leaders 4,7-4,8★, 40-60 k avis | **non** : saturé, règles Apple santé |
-| Co-parentalité (productivity) | OurFamilyWizard #24, TalkingParents #25 | « co-parenting app » 27 100 mais en baisse (49 500 → 8 100) | OFW 4,6★ 58 316 avis ; TalkingParents 4,4★ | **à creuser** : demande qui retombe |
-| Apps d'études IA (education) | Knowunity nouveau→#70, Scholarly 86→#64, Quizard nouveau→#93 | non testé | 4,7-4,8★ | **non** : non mesuré |
+| Suivi de colis (shopping) | TrackPack #4, Tracko 96→54 (7 j), My Package Delivery Tracker #3 | « parcel tracker » 49 500/mois, CPC 0,46 $, plat ; « package tracking free » 1 900, +160 % sur 12 mois ; « package tracker app » 210, CPC 2,62 $ | TrackPack 3,8★, 2 117 avis, MAJ il y a 57 j, paywall hebdo ; pkge 21 912 avis | **oui** : 64/77 avis à 1★ sur le paywall |
+| Cartes de collection (lifestyle, sports) | Spoly 79→52 ; Card Ladder #7 ; StarSnap #46 | « sports card value » 22 200, CPC 0,56 $ ; « baseball card value » 18 100, CPC 2,04 $ ; « basketball card value » 3 600, en baisse ; « sports card scanner » 4 400→5 400 | CollX (51 732 avis), LUDEX (28 498), Spoly 4,6★ mais prix faux | **à creuser** : demande forte, 4 gros acteurs, 3/10 places prenables |
+| Carnet de vol pilote (utilities) | LogTen nouveau→54 | « pilot logbook app » 50, CPC 7,30 $ ; « helicopter logbook » 40, CPC 5,61 $ | LogTen 4,66★, 10 080 avis, MAJ il y a 9 j, 80–130 $/an, synchro cassée | **à creuser** : 7/10 prenables, mais demande Google quasi nulle |
+| Bonnes affaires et baisses de prix (shopping) | Luxe Hunt 45→30, PriceHUD 77→36, YellowTagFinder nouveau→45, Scavenger #7 | « penny items dollar general » 6 600 (pic 12 100, retombé à 4 400) ; « price drop tracker » 170→880 en 12 mois, CPC 13,04 $ | Penny déjà vu ; PriceHUD 17 avis | **à creuser** : CPC élevé, marques de magasins à éviter |
+| GLP-1 et nutrition (health) | MeAgain 67→38, BitePal nouveau→24, Numify 66→45 | « glp-1 tracker » 480, CPC 3,44 $, +50 % ; « calorie counter app » 49 500, CPC 3,27 $ | MeAgain 4,8★, 42 392 avis | **à creuser** : demande montante, régulation santé |
+| Co-parentalité (productivity) | OurFamilyWizard 43→22 | « co-parenting app » 27 100, CPC 5,31 $, en baisse (pic 49 500) | OFW 4,6★ 58 396 avis ; TalkingParents 4,4★ | **non** : déjà proposé, demande qui baisse |
+| Nettoyeurs de stockage (utilities) | Content Manager 43→14, Clean AI 99→76, CleanNova nouveau→93 | non testée | CleanX +111 notes/j | **à creuser** : saturé d'IA, demande non testée |
 
-*Vitesse des notes : Parrot (Spanish) +167 notes/j, Learn to Read +113/j ; aucune app food ou fax dans le bloc, vitesse non disponible pour ces niches.*
+Vitesse des notes : Camtro +212/j, Parrot +163/j, CleanX +111/j. Aucune app de colis, de cartes ou de vol dans ce bloc.
 
 ## 🧪 Twist Lab
-**mise (plan repas)**
+**TrackPack**
+
 | Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Plan visible avant paywall, essai clair | budget meal planner | ✅ 1 000/mois | ✅ 4/10 | ✅ Whipp #3, TapCook | BUILD | — |
-| Niche plus étroite | Budget courses chiffré | grocery budget | ✅ 3 apps ≥ 1 000 notes | ✅ 7/10 | ✅ TapCook | BUILD | — |
-| Nouveau public | Plan pour deux | meal planner for two | ✅ 7 apps ≥ 1 000 notes | ✅ 5/10 | ✅ Real Plans #84 | BUILD | — |
-| Nouveau marché (FR) | Menus de la semaine en français | fr:menu de la semaine | ✅ 4 apps | ✅ 6/10 | ✅ Yuma #19 | BUILD | — |
-| Nouveau format | Garde-manger d'abord | pantry meal planner | ❌ 30/mois | ✅ 7/10 | ✅ Cooklist | À CREUSER | Demande trop faible |
-| Nouvelle saison | Keto | keto meal plan | ✅ 9 apps | ✅ 4/10 | ❌ eMeals seul | À CREUSER | Leader installé, aucune petite app qui gagne |
+| Plainte n°1 corrigée | Suivi sans paywall à l'ajout | parcel tracker | ✅ 49 500/mois | ✅ 4/10 | ❌ | À CREUSER | Aucune petite app qui gagne |
+| Plainte n°1 corrigée (large) | Idem, recherche large | package tracker | ✅ | ❌ 1/10 | ✅ | À CREUSER | Leaders installés (Route 522k avis) |
+| Nouveau marché (FR) | Suivi de colis en français | fr:suivi colis | ✅ | ❌ 2/10 | ✅ | À CREUSER | pkge FR #9 business déjà là |
+| Nouvelle saison | Colis et liste de cadeaux de Noël | holiday gift tracker | ✅ | ✅ 5/10 | ✅ | BUILD | — (fenêtre de Noël très courte) |
+| Niche plus étroite | Suivi pour vendeurs et revendeurs | seller shipment tracker | ✅ | ✅ 5/10 | ✅ | BUILD | — |
+| Nouveau public | Suivi des retours et remboursements | return tracker | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Demande nulle, aucune app qui gagne |
 
-**Genius Fax**
+**Spoly**
+
 | Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Prix affiché, remboursement si échec | fax app | ✅ 4 400/mois | ✅ 3/10 | ✅ #6, #55, #88 | BUILD | — |
-| Nouveau format | Envoi ponctuel | send fax | ✅ 6 apps | ✅ 4/10 | ✅ #6, #55 | BUILD | — |
-| Niche plus étroite | Numéro de réception | fax receive number | ✅ 10 apps | ✅ 4/10 | ✅ Fax.Plus #43 | BUILD | — |
-| Nouveau format | Signer puis faxer | sign and fax documents | ✅ 8 apps | ❌ 2/10 | ❌ gros acteurs | ÉCARTÉ | Leaders installés, 2 places prenables |
-| Nouveau marché (FR) | Envoyer un fax | fr:envoyer un fax | ❌ 0 app ≥ 1 000 notes | ✅ 10/10 | ✅ FaxFree #15 | À CREUSER | Demande FR non prouvée |
+| Plainte n°1 corrigée | Scan avec essai honnête | sports card scanner | ✅ 4 400 | ❌ 1/10 | ✅ | À CREUSER | Leaders CollX, LUDEX, StarSnap |
+| Niche plus étroite | Basketball seulement | basketball card scanner | ✅ | ✅ 4/10 | ✅ | BUILD | — |
+| Niche plus étroite (variante) | Baseball seulement | baseball card value | ✅ 18 100 | ✅ 3/10 | ❌ | À CREUSER | PSA et CollX tiennent la recherche |
+| Nouveau public | Revendeurs de salons | card show profit | ✅ | ❌ 2/10 | ✅ | À CREUSER | Double Holo, Card Ladder installés |
+| Nouveau format | Estimation de note avant envoi | card grader | ✅ | ❌ 2/10 | ✅ | À CREUSER | Marques déposées (PSA), gros acteurs TCG |
+| Nouveau marché (FR) | Scanner de cartes en français | fr:scanner carte | ✅ | ✅ 6/10 | ✅ | ÉCARTÉ (déclassé à la main) | Faux positif : le top 10 est composé de scanners de documents |
 
-**Roam (liste de valise)**
+**LogTen**
+
 | Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau public | Familles avec enfants | kids packing list | ✅ 3 apps | ✅ 7/10 | ✅ Bagio #63 | BUILD | — |
-| Nouveau format | Bagage cabine seul | carry on packing | ✅ 3 apps | ✅ 8/10 | ✅ Roam #52, Bagio #63 | BUILD | — |
-| Format générique | Liste simple | packing list | ✅ 40 500/mois | ✅ 6/10 | ❌ aucune | À CREUSER | Aucune app du top grossing |
-| Nouvelle saison | Croisière | cruise packing list | ✅ 14 800/mois | ✅ 3/10 | ❌ aucune | À CREUSER | Peu de places, pas d'argent visible |
-| Nouveau marché (FR) | Liste de valise | fr:liste de valise | ❌ 1 app | ✅ 9/10 | ❌ aucune | ÉCARTÉ | Aucune app FR qui gagne |
+| Plainte n°1 corrigée | Carnet fiable, export ouvert | pilot logbook | ✅ | ✅ 7/10 | ✅ | BUILD | — (demande Google faible : 50/mois) |
+| Nouveau public | Élèves-pilotes | student pilot logbook | ❌ 50 | ✅ 7/10 | ✅ | À CREUSER | Demande trop faible |
+| Niche plus étroite | Hélicoptère | helicopter logbook | ❌ 40 | ✅ 6/10 | ✅ | À CREUSER | Demande trop faible |
+| Nouveau format | Journal de vol de drone | drone flight log | ❌ 140 | ✅ 7/10 | ❌ | ÉCARTÉ | Aucune app qui gagne |
+| Nouveau marché (FR) | Carnet de vol en français | fr:carnet de vol | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Aucune app qui gagne |
+| Nouvelle niche | Parachutisme | skydive logbook | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Aucune app qui gagne |
 
-16 twists testés : 9 BUILD, 5 À CREUSER, 2 ÉCARTÉS
+La recherche « logbook » (BUILD) est un faux positif : le top 10 est dominé par les carnets de camionneurs, non comptée. Les recherches « trading card price checker » (À CREUSER) et « package tracker » (utilisée ci-dessus) complètent les 20 tests.
+
+18 twists testés : 4 BUILD, 9 À CREUSER, 5 ÉCARTÉS
 
 ## 🎯 Quoi builder
-### Pari #1 : Menu de la semaine à petit budget, en français (déjà vu 1 fois côté « plan repas sous budget » ; nouveau : marché FR testé, Yuma #19 en FR)
-- **L'idée** : familles francophones, plan repas hebdo + liste de courses chiffrée, plan visible avant paywall, 29,99 €/an. Twist sur mise : nouveau marché (FR) + plainte n°1 corrigée.
-- **Les 3 tests** : « menu de la semaine » (FR) : Demande ✅ (4 apps ≥ 1 000 notes), Classable ✅ 6/10, Argent ✅ Yuma #19 : BUILD. Variante « budget meal planner » US : 1 000/mois, 4/10, Whipp #3 : BUILD.
-- **Preuve d'argent** : [mise #4 food](https://apps.apple.com/us/app/mise-meal-planner/id6777471316), [TapCook #5](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354), Yuma #19. Demande : « meal planner app » 2 400/mois CPC 5,38 $ ; « budget meal planner » 1 000 → 2 400 en dernier mois.
-- **Le trou** : paywall d'entrée et essai facturé à l'année : ~70 % des 30 pires avis affichés de mise (`estimation`) ; « Free trial charged me a year, no refund. » Source : fiche App Store de mise.
-- **Pièges** : aucune marque (ni Yuma, mise, Lidl, Carrefour dans nom/mots-clés) ; prix des courses : données magasin à licencier ou saisies à la main ; pas d'allégations de santé ; règles Apple sur essais et renouvellements.
-- **Fiche App Store** : nom « Menu Malin : repas budget » (28) ; sous-titre « Plan semaine et courses » (23) ; mots-clés `menu,semaine,courses,planning,budget,famille,recettes,liste,economies,repas` (hors mots du nom).
-- **Pourquoi Kyle** : dev full-stack, marché francophone, IA de génération de plans déjà dans ses cordes.
-- **MVP** : 1) plan hebdo selon budget et foyer, 2) liste de courses avec total estimé, 3) aperçu complet avant paywall. 6 semaines.
-- **Argent** : paywall après l'aperçu du plan, 29,99 €/an, essai 3 jours avec rappel avant facturation.
-- **Acquisition** : TikTok (« 5 repas pour 40 € »). Accroche : « Ton menu de la semaine, avant de payer. »
-- **Test en 48 h** : landing + vidéo TikTok ; go si ≥ 5 % d'inscriptions sur 200 visiteurs, sinon stop.
+### Pari #1 : Suivi de colis pour vendeurs, sans paywall à l'ajout
+- **L'idée** : pour les petits vendeurs et revendeurs en ligne, un suivi de tous leurs envois avec alertes clients, 4,99 $/mois ou 29,99 $/an. Twist sur TrackPack : niche plus étroite (vendeurs) et plainte n°1 corrigée (premier colis gratuit, essai honnête).
+- **Les 3 tests** : « seller shipment tracker » : Demande ✅ (7 apps à 1 000 avis ou plus ; « parcel tracker » 49 500/mois, CPC 0,46 $), Classable ✅ 5/10 prenables, Argent ✅ (Tracko #54 shopping, 59 avis ; TrackPack #4 shopping). **BUILD**.
+- **Preuve d'argent** : [TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278) #4 shopping ; [Tracko](https://apps.apple.com/us/app/tracko-package-tracking-app/id6741073278) #54 shopping avec 59 avis ; [pkge](https://apps.apple.com/us/app/package-tracker-pkge-mobile/id1397865865) #9 business.
+- **Le trou** : 64 avis sur 77 de TrackPack sont à 1★, ~57 % des 1-2★ sur le paywall (« should not have to pay to look up tracking number ») ; ParcelTrack sans MAJ depuis 1 947 j et OneTracker 2 083 j. Source : fiche App Store lue.
+- **Pièges** : pas de nom de transporteur (UPS, FedEx, DHL, USPS) dans le nom, le sous-titre ou les mots-clés ; données de suivi via une API payante (coût par colis) ; règles Apple sur les abonnements (essai clairement affiché). Aucune licence.
+- **Fiche App Store** : nom « Parcel Tracker for Sellers » (26) · sous-titre « Track every order, no paywall » (29) · mots-clés `shipping,delivery,orders,customers,notify,status,numbers,mail,reseller,eta,carrier,bulk,batch` (93).
+- **Pourquoi Kyle** : dev full-stack SaaS ; produit B2C/B2B léger vendable aussi aux vendeurs francophones.
+- **MVP** : import de numéros en lot ; alertes de statut vers le client final ; tableau des retards. 3 à 4 semaines.
+- **Argent** : paywall après 5 colis gratuits (pas à l'ajout du premier), 29,99 $/an.
+- **Acquisition** : recherche App Store ; posts Reddit de vendeurs. Accroche à tester : « Suivi de 100 colis, sans payer pour regarder le premier ».
+- **Test en 48 h** : landing + post Reddit de vendeurs ; go si 30 inscriptions à la liste d'attente, stop sous 10.
 
-### Pari #2 : Liste de valise pour familles avec enfants
-- **L'idée** : parents, listes prêtes par âge d'enfant et durée, 19,99 $/an. Twist sur Roam : nouveau public (familles).
-- **Les 3 tests** : « kids packing list » : Demande ✅ (3 apps ≥ 1 000 notes), Classable ✅ 7/10, Argent ✅ Bagio #63 : BUILD. Variante « carry on packing » : ✅ 8/10, Roam #52 : BUILD.
-- **Preuve d'argent** : [Roam #52](https://apps.apple.com/us/app/roam-travel-packing-lists/id6798393574) (16 avis, `preuve faible`), Bagio #63 (159 avis). « packing list app » 260/mois, CPC 5,14 $.
-- **Le trou** : Roam : pas d'essai gratuit, pas de place pour vols/hôtels (2 des 8 avis en 1-2★ sur 8 lus, échantillon trop petit). Aucun leader avec un grand nombre d'avis sur « kids packing list ».
-- **Pièges** : aucune marque ; app enfants : on cible les parents, pas les enfants ; peu de demande payante mesurée.
-- **Fiche App Store** : nom « Valise Famille » (14) ; sous-titre « Listes par âge d'enfant » (23) ; mots-clés `voyage,bagage,enfants,bebe,checklist,vacances,cabine,liste,famille,avion`.
-- **Pourquoi Kyle** : simple à construire seul, marché francophone peu servi (Packr domine).
-- **MVP** : 1) listes par âge, 2) partage conjoint, 3) rappels de départ. 3 semaines.
-- **Argent** : paywall après la première liste, 19,99 $/an.
-- **Acquisition** : Reddit/TikTok parents. Accroche : « La valise de bébé en 2 minutes. »
-- **Test en 48 h** : post Reddit + landing ; go si 50 inscrits en liste d'attente.
+### Pari #2 : Scanner de cartes de basketball, prix de ventes réelles
+- **L'idée** : pour les collectionneurs de cartes de basketball, un scan avec la valeur tirée de ventes conclues et sa source, 29,99 $/an avec essai honnête. Twist sur Spoly : niche plus étroite (basketball) et plainte n°1 corrigée (prix faux, essai piège).
+- **Les 3 tests** : « basketball card scanner » : Demande ✅ (6 apps à 1 000 avis ou plus ; « basketball card value » 3 600/mois, CPC 1,88 $, en baisse), Classable ✅ 4/10, Argent ✅ (CollX #17 sports, LUDEX #36 sports, Spoly #52 lifestyle). **BUILD**.
+- **Preuve d'argent** : [CollX](https://apps.apple.com/us/app/collx-sports-card-scanner/id1581164444) #17 sports ; [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971) #7 sports (Pro 19,99 $/mois) ; Spoly ~150 k$/mois (estimation).
+- **Le trou** : ~47 % des 1-2★ de Spoly sur l'essai/limite de scans, ~33 % sur les prix faux (« $5 cards at $75-$100 »). Source : 200 avis lus.
+- **Pièges** : aucune marque (Topps, Panini, Hoops, NBA, PSA) dans le nom, l'icône ou les mots-clés ; source des prix (conditions d'utilisation d'eBay) ; qualité d'identification des cartes.
+- **Fiche App Store** : nom « Court Cards: Value Scanner » (26) · sous-titre « Basketball cards, sold comps » (28) · mots-clés `basketball,rookie,collection,price,checker,comps,sold,listing,flip,binder,graded,raw,hobby,hobbyist` (99).
+- **Pourquoi Kyle** : IA et données de ventes ; produit vendable sans équipe ; marché américain, pas francophone (désavantage).
+- **MVP** : scan et identification ; valeur avec ventes récentes affichées ; suivi de collection. 6 à 8 semaines.
+- **Argent** : paywall après 10 scans gratuits, rappel 24 h avant l'essai, 29,99 $/an.
+- **Acquisition** : TikTok de déballages ; accroche : « Chaque prix a sa vente, sinon pas de prix ».
+- **Test en 48 h** : vidéo TikTok de 3 scans comparés à Spoly ; go à 5 000 vues et 50 clics, stop sinon.
 
-### Pari #3 : Fax à prix affiché avant l'envoi (déjà vu 2 fois)
-- **L'idée** : particuliers, envoi de fax avec prix fixe affiché et remboursement si échec, 4,99 $ par envoi. Twist sur Genius Fax : plainte n°1 corrigée. Nouveau : tests de ce run confirment 4/10 places prenables.
-- **Les 3 tests** : « send fax » : Demande ✅ (6 apps ≥ 1 000 notes), Classable ✅ 4/10, Argent ✅ #6 et #55 : BUILD.
-- **Preuve d'argent** : FAX from iPhone #6 business (381 k avis), [Genius Fax #76](https://apps.apple.com/us/app/genius-fax-faxing-app/id566504821), Fax.Plus #43. « online fax » 6 600/mois, CPC 14,66 $.
-- **Le trou** : fax qui échouent (~40 % des 30 pires avis affichés, `estimation`) : « Fax won't send and I paid for it. » Source : fiche Genius Fax (62 avis 1-2★ sur 200).
-- **Pièges** : fournisseur d'API fax (coûts par page), numéros dédiés, spam ; documents sensibles (médical) : politique de confidentialité ; aucune marque.
-- **Fiche App Store** : nom « Fax Clair : envoi simple » (23) ; sous-titre « Prix avant envoi » (15) ; mots-clés `fax,pdf,document,scanner,envoyer,formulaire,iphone,medical,signature`.
-- **Pourquoi Kyle** : backend simple avec API telecom, marge claire.
-- **MVP** : 1) scan et envoi, 2) prix avant envoi, 3) remboursement auto si échec. 5 semaines.
-- **Argent** : paiement à l'envoi 4,99 $, pack de 5 à 14,99 $.
-- **Acquisition** : SEO « send fax from iPhone ». Accroche : « Fax envoyé ou remboursé. »
-- **Test en 48 h** : landing + pub 30 € ; go si 20 clics vers l'achat.
+### Pari #3 : Carnet de vol à prix annuel plat, synchro fiable
+- **L'idée** : pour les pilotes privés et élèves, un carnet web + mobile avec export ouvert et sauvegarde, 39 $/an. Twist sur LogTen : plainte n°1 corrigée (perte de données et synchro). **Preuve faible**.
+- **Les 3 tests** : « pilot logbook » : Demande ✅ (3 apps à 1 000 avis ou plus ; Google 50/mois, CPC 7,30 $), Classable ✅ 7/10, Argent ✅ (LogTen #54 utilities). **BUILD**.
+- **Preuve d'argent** : [LogTen](https://apps.apple.com/us/app/logten-pilot-logbook/id837274884) #54 utilities, 80–130 $/an ; FlyCowboys - Pilot Training #96 education (192 avis ; formation, pas carnet : preuve indirecte, lien non relevé).
+- **Le trou** : ~57 % des 1-2★ de LogTen : synchro, perte ou doublons de données (« After 10 year I lost all my info »). Source : 200 avis lus.
+- **Pièges** : pas de marque (LogTen, ForeFlight) ; données de vol liées à des obligations réglementaires (FAA) : pas de promesse de conformité ; marché très étroit.
+- **Fiche App Store** : nom « Pilot Logbook: Flat Price » (25) · sous-titre « Sync that never loses hours » (27) · mots-clés `flight,hours,student,private,helicopter,instrument,currency,endorsement,export,backup,csv,pdf` (92).
+- **Pourquoi Kyle** : synchro et sauvegarde sont du SaaS pur ; peu de concurrence active.
+- **MVP** : saisie hors ligne ; import CSV/LogTen ; export PDF au format FAA. 6 semaines.
+- **Argent** : 50 premières heures gratuites, puis 39 $/an.
+- **Acquisition** : forums de pilotes et écoles ; accroche : « Vos 10 ans de vol, sauvegardés ».
+- **Test en 48 h** : landing + post sur un forum de pilotes ; go à 50 inscriptions, stop sous 15.
 
-**Mon pari : #1 — Menu de la semaine à petit budget, en français** : BUILD, meilleur score, demande en hausse et un seul concurrent FR visible.
+**Mon pari : #1 — Suivi de colis pour vendeurs** : seul pari avec une demande Google massive (49 500/mois), une plainte comptée de ~57 % sur le paywall et des leaders sans mise à jour.
 
 ## 🧮 Scorecard des paris
-| Pari | 📊 Marché | ⚙️ Complexité | ⏱️ Mise en marché | 🏟️ Concurrence | 💰 Revenu | 🧑‍💻 Fit Kyle | Score | 3 traits | Verdict |
+| Pari | 📊 Market (20 %) | ⚙️ Complexité inv. (15 %) | ⏱️ Time-to-market (15 %) | 🏟️ Compétition inv. (15 %) | 💰 Revenu (20 %) | 🧑‍💻 Fit Kyle (15 %) | Score | 3 traits | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| #1 Menu semaine FR | 6 | 8 | 8 | 6 | 6 | 9 | **7,05** | 2 | BUILD |
-| #2 Valise familles | 5 | 9 | 9 | 6 | 4 | 8 | **6,60** | 2 | BUILD |
-| #3 Fax prix clair | 7 | 6 | 6 | 4 | 8 | 6 | **6,30** | 1 | BUILD |
+| #1 Suivi de colis vendeurs | 7 | 7 | 8 | 5 | 6 | 8 | **6,8** | 2 | BUILD |
+| #2 Cartes de basketball | 7 | 5 | 6 | 5 | 7 | 6 | **6,1** | 2 | BUILD |
+| #3 Carnet de vol | 3 | 6 | 6 | 7 | 4 | 7 | **5,3** | 1 | BUILD |
 
-*Scores honnêtes : le marché FR n'est pas chiffré, estimation. Le pari #2 repose sur une preuve d'argent faible.*
+Scores honnêtes : le #3 a un marché étroit (demande Google 50/mois) et une preuve d'argent faible ; le #2 dépend d'une source de prix externe.
 
-## 💰 Unit Economics — Pari #1 : Menu de la semaine à petit budget (FR)
-Tout est `estimation`, comparables : mise, TapCook, Yuma (aucun revenu publié).
-- Users payants visés : 5 000 · ARPU 25 €/an · **ARR ≈ 125 k€**
-- CAC 8 € (TikTok organique + pubs) · LTV ≈ 40 € (1,6 an de rétention) · **LTV/CAC ≈ 5** · Payback ≈ 4 mois
-- Burn ≈ 1 k€/mois (API IA, outils) · Runway : au-delà de 12 mois en solo · Rev/Employee 125 k€ (1 personne)
-- Rule of 40 : non applicable en phase de lancement.
-- Verdict santé : 🟡 (hypothèses non vérifiées, rétention incertaine)
+## 💰 Unit Economics — Pari #1 : Suivi de colis pour vendeurs
+Toutes les valeurs sont des **estimations**, partant de TrackPack (~60 k$/mois, estimation tiers) et d'apps comparables ; aucune source directe de revenu.
+
+| Indicateur | Estimation |
+|---|---|
+| ARR visé à 12 mois | ~60 k$ (une fraction de TrackPack) |
+| ARPU | ~25 $/an (29,99 $ moins frais Apple 15 %) |
+| Utilisateurs payants | ~2 400 |
+| CAC | ~8 $ (App Store, Reddit) |
+| LTV | ~45 $ (18 mois de rétention moyenne) |
+| LTV/CAC | ~5,6 |
+| Payback | ~4 mois |
+| Burn | ~1 k$/mois (API de suivi, hébergement) |
+| Runway | long, solo bootstrap |
+| Revenu/employé | ~60 k$ (1 personne) |
+| Rule of 40 | non pertinent à ce stade |
+
+Verdict santé : 🟡 — les marges tiennent, mais le coût par colis de l'API et l'attention de 30 à 60 j en App Store restent à prouver. Sources : [TrackPack](https://trendapps.dev/app/ios/6762376278/) (estimation de revenu), fiches App Store.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199) | #3 food, 1 459 avis | 174 j | Plan repas + recettes (gratuit, IAP) | Beaucoup de clones, pas de FR |
-| [mise](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) | #4 food, 6 062 avis | 176 j | Plan repas budget, supermarchés UK | Plaintes paywall/essai |
-| [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) | #5 food, 9 475 avis | 139 j | Plans repas petit budget | Budget US, pas FR |
-| Yuma | nouveau→#19 food (version FR « Menus de la semaine ») | jeune | Menus hebdo | Version FR existe déjà : tester |
-| [Genius Fax](https://apps.apple.com/us/app/genius-fax-faxing-app/id566504821) | #76 business, 44 583 avis | 13 ans | Fax par crédits | Fax qui échoue, prix par page |
-| Fax from iPhone | #6 business, 381 k avis | ancien | Fax abonnement | Clones qui entrent au classement |
-| [Roam packing](https://apps.apple.com/us/app/roam-travel-packing-lists/id6798393574) | #52 travel, 16 avis | 110 j | Liste de valise, paywall d'entrée | Preuve faible |
-| Bagio | #63 travel, 159 avis | jeune | Liste de valise | Famille/enfants |
-| [FerryFriend](https://apps.apple.com/us/app/ferryfriend/id918755226) | #16 travel, 73→16 | 12 ans | Horaires ferries, dons 3-100 $/mois | Niche régionale, copiable ailleurs (Bretagne, Méditerranée) |
-| [MeAgain GLP-1](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) | #39 health, 63→39 | 1,5 an | Suivi GLP-1 | Règles santé : prudence |
-| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | nouveau→#21 health | 3 ans | Compteur de calories photo | Saturé |
-| [Wanderlog](https://apps.apple.com/us/app/wanderlog-travel-planner/id1476732439) | #9 travel, 36 711 avis | ancien | Planificateur de voyage | Leader bien noté, 4,9★ |
-| Wyndy | nouveau→#47 lifestyle | jeune | Baby-sitters de confiance | Marketplace, licence : écarté |
-| [Cowboy+](https://apps.apple.com/us/app/cowboy/id1494157233) | 82→#30 all, 2,7★ | ancien | Vidéo/réseau | Note faible, pas copiable |
-| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | #28 productivity, 20 980 avis | 2 ans | Dictée vocale | Vocal, gros acteur |
+| [TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278) | #4 shopping, 3,8★ | 170 j | Suivi de colis, abonnement (30–40 $/an, 10 $/sem selon les avis) | Paywall détesté : 64 avis sur 77 à 1★ |
+| [Tracko](https://apps.apple.com/us/app/tracko-package-tracking-app/id6741073278) | #54 shopping (96→54), 59 avis | 571 j | Suivi de colis | Petite app qui encaisse |
+| [Scavenger](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) | #7 shopping, 539 avis | n.c. | Alertes d'articles à 1 cent | Déjà vu, marque de magasin à éviter |
+| [Spoly](https://apps.apple.com/us/app/sports-card-scanner-spoly/id6760181919) | #52 lifestyle (79→52) | 261 j | Scan de cartes de sport, essai 7 j puis annuel | Prix faux, essai piège |
+| [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971) | #7 sports, 4,9★ | n.c. | Prix de cartes, 19,99 $/mois | Gros acteur, aucune version légère |
+| [LogTen](https://apps.apple.com/us/app/logten-pilot-logbook/id837274884) | #54 utilities (nouveau→54) | 4 432 j | Carnet de vol, 80–130 $/an | Synchro et perte de données |
+| [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) | #38 health (67→38) | n.c. | Suivi GLP-1 | Déjà proposé, marché FR à tester |
+| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | #24 health (nouveau→24) | n.c. | Compteur de calories par photo | Marché dense |
+| [Gizmo](https://apps.apple.com/us/app/gizmo-ai-tutor/id1610516671) | #29 education (44→29) | n.c. | Révisions par IA | Version française ? à tester |
+| [PriceHUD](https://apps.apple.com/us/app/pricehud/id6805600030) | #36 shopping (77→36), 17 avis | 75 j | Suivi des baisses de prix | CPC « price drop tracker » 13 $ |
+| [OurFamilyWizard](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393) | #22 productivity (43→22) | n.c. | Communication de co-parents | Déjà proposé (dépenses partagées) |
+| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | #27 productivity, 21 036 avis | n.c. | Dictée vocale (voix) | — |
+| Simply Fluent | 625 $ en novembre (déclaré) | n.c. | Apprentissage de langue par abonnement | Preuve très faible (43 abonnés) |
+| Garden – Sober Tracker | 28 $ de MRR (déclaré) | n.c. | Suivi de sobriété | Preuve très faible |
+| [Postiz](https://x.com/NosisTheGod/status/2127473328487342223) | 5,3 M$ d'ARR (déclaré par un tiers) | n.c. | Planification de réseaux sociaux | B2B, hors périmètre app |
 
-*Yuma, Fax from iPhone, Bagio, Wyndy : sans lien, ids non retrouvés (voir la sortie keywords). Revenus déclarés au radar : Simply Fluent 625 $/mois, HabitKit (non chiffré), Postiz 5,3 M$ ARR (voir section cash). Catégories : food, business, travel, health, lifestyle, social, productivity (7). Apps vocales : 1.*
+Voix : 1 app sur 15. Catégories : shopping, lifestyle, sports, utilities, health, education, productivity.
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (X, 7 derniers jours, `déclaré, non vérifié`)
-- Simply Fluent (app de langue) : 624,96 $ en novembre, MRR 248 $, 43 abonnés payants — 2026-11-30 — [post](https://x.com/mvrsn_dev/status/2127511366932312134)
-- HabitKit : l'app a permis de quitter un emploi après 4 ans, montant non donné — 2026-11-27 — [post](https://x.com/SebastianRoehl/status/2126332522028241387)
-- App « AEO » du fondateur brandonholt94 : 4 k$ MRR en 43 jours, 0 $ de pub — 2026-12-03 — [post](https://x.com/brandonholt94/status/2128560101061693879) (produit non nommé)
-- Postiz : 5,3 M$ ARR (cité dans un audit de « one-person companies ») — 2026-11-30 — [post](https://x.com/NosisTheGod/status/2127473328487342223)
-- Contre-exemples : app fitness à 0 vente après 256 £ de pub ([post](https://x.com/StefMichalak/status/2128087053304742104)) ; app d'alarme musique classique à 7 $ MRR ([post](https://x.com/charlie_whh/status/2128537878934192483)).
+**Revenus déclarés** (déclaré, non vérifié)
+- Simply Fluent : 624,96 $ en novembre, MRR 248 $, 43 abonnés payants, 2026-11-30 — [post](https://x.com/mvrsn_dev/status/2127511366932312134)
+- Garden – Sober Tracker : 115 $ sur la semaine, MRR 28 $, 5 abonnés, 2026-11-29 — [post](https://x.com/lucasvribeiro_/status/2127188992911089665)
+- Postiz : 5,3 M$ d'ARR, cité dans un audit tiers (post sur les « entreprises solo »), 2026-11-30 — [post](https://x.com/NosisTheGod/status/2127473328487342223)
+- Polsia : 25 M$ de run rate, même post — [post](https://x.com/NosisTheGod/status/2127473328487342223)
+- Slotbound : 1,33 M$ en 7 jours, même post — [post](https://x.com/NosisTheGod/status/2127473328487342223)
+- Contre-exemples utiles : Classical music alarm app à 7 $ de MRR ([post](https://x.com/charlie_whh/status/2128537878934192483)) ; app fitness à domicile, 256 £ de pub pour 0 vente malgré 250k abonnés YouTube ([post](https://x.com/StefMichalak/status/2128087053304742104)) ; NovaCal AI, 4 téléchargements en 6 mois ([post](https://x.com/Ilkinmamadov_/status/2127176713566306487)). La distribution décide, pas le produit.
+- Écartés : « 30+ apps et 1 M$ » (aucun produit identifiable), « 4 k$ de MRR en 43 jours » (app non nommée).
 
-**App Store US, top grossing, moins de 100k avis, hors jeux** (un rang n'est pas un revenu)
-- #3 Whipp (food, 1 459 avis) : planificateur de repas et recettes — [lien](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199)
-- #4 mise (food, 6 062 avis) : plan repas au budget — [lien](https://apps.apple.com/us/app/mise-meal-planner/id6777471316)
-- #5 TapCook (food, 9 475 avis) : plans repas à petit budget — [lien](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354)
-- #16 FerryFriend (travel, 2 908 avis) : horaires de ferries, abonnement soutien — [lien](https://apps.apple.com/us/app/ferryfriend/id918755226)
-- #5 ATC Live Air Traffic Radio (travel, 4 724 avis) : radio de contrôle aérien — [lien](https://apps.apple.com/us/app/atc-live-air-traffic-radio/id6755132266)
-- #12 SimplyWise (business, 44 009 avis) : estimation de coûts — [lien](https://apps.apple.com/us/app/simplywise-cost-estimator/id6670619664)
-- #39 MeAgain GLP-1 Tracker (health, 42 330 avis, 63→39) — [lien](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534)
-- #21 BitePal calorie (health, 59 397 avis, nouveau→21) — [lien](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917)
+**App Store US, top grossing, moins de 100k avis, hors jeux et grandes marques** (un rang n'est pas un revenu)
+- #4 shopping — [Package Tracker - TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278), 2 117 avis : suivi de colis, abonnement hebdo.
+- #7 shopping — [Scavenger: Penny Deal Finder](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165), 539 avis : repère les produits soldés à 1 cent.
+- #7 sports — [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971), 12 779 avis : prix de cartes de collection, Pro 19,99 $/mois.
+- #12 health — [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471), 24 793 avis : suivi de macros.
+- #16 health — [STNDRD](https://apps.apple.com/us/app/stndrd-workout-fitness-plans/id1573298047), 4 820 avis : plans d'entraînement (31→16 en 7 jours).
+- #38 health — [MeAgain: GLP-1 Tracker](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534), 42 392 avis : suivi de traitement GLP-1 (67→38).
+- #29 education — [Gizmo: AI Tutor](https://apps.apple.com/us/app/gizmo-ai-tutor/id1610516671), 19 563 avis : révisions par IA (44→29).
+- #54 utilities — [LogTen Pilot Logbook](https://apps.apple.com/us/app/logten-pilot-logbook/id837274884), 10 080 avis : carnet de vol (nouveau→54).
 
-**Jeunes apps (< 365 j) qui apparaissent** : Yuma meal planner (food, #19, 40 avis), Whipp (sortie 2026-06-12, #3), TapCook (2026-07-17, #5), NeatEat (2026-07-17, #6), Potto (2026-06-12, #15), Roam packing (2026-08-15, #52, 16 avis). Petites apps à surveiller : Sifted. (sortie 2026-11-25, #65, 0 avis), Lets Go There (212 j, #94).
-**Leaders sans mise à jour > 180 j** : aucun repéré dans la liste du jour. Sans fiche, rien d'inventé.
+**Jeunes apps qui gagnent déjà** (liste « Âge des apps »)
+- #4 shopping TrackPack, 170 j : suivi de colis.
+- #52 lifestyle Spoly, 261 j (rang 79→52) : scanner de cartes de sport.
+- #36 shopping [PriceHUD](https://apps.apple.com/us/app/pricehud/id6805600030), 75 j, 17 avis : suivi de baisses de prix (77→36).
+- #80 shopping [SneakScan](https://apps.apple.com/us/app/sneakscan/id6759068528), 270 j, 11 avis : scan de baskets.
+- #83 shopping [NotiFi](https://apps.apple.com/us/app/notifi-stock-alerts-for-unifi/id6771999708), 165 j, 6 avis : alertes de stock pour matériel UniFi.
+- #45 shopping [YellowTagFinder](https://apps.apple.com/us/app/yellowtagfinder/id6839189979), 9 j, 2 avis : trouve les étiquettes jaunes en magasin (nouveau→45). Trop récent pour conclure.
+- Places à prendre (leaders sans mise à jour > 180 j dans les tests) : ParcelTrack (MAJ il y a 1 947 j, 12 245 avis) et OneTracker (2 083 j, 1 154 avis) sur « seller shipment tracker ».
 
-## 🔬 App creusée #1 : mise (meal planner)
-1. **Identification** : [mise](https://apps.apple.com/us/app/mise-meal-planner/id6777471316), TEGS LABS LTD (UK), sortie App Store 2026-06-10, Food & Drink, #4 top grossing food, 6 062 avis 4,7★, gratuit avec IAP. Fondateurs non trouvés.
-2. **Valeur** : décider quoi manger : plan hebdo selon régime, calories, supermarchés UK, budget, ingrédients en stock + liste de courses. Cible : foyers serrés, vus sur TikTok. Prix : environ 43 $/an, 3,33 $/mois affiché en essai, 10 $ en mensuel (avis).
-3. **3 décisions** : onboarding long (compte + budget) puis paywall d'entrée avant tout aperçu, essai 2-3 jours ; paywall avant la valeur, au pic de curiosité ; retour = liste de courses et nouvelle fonction communauté (notes de version).
-4. **3 traits** : émotion ✅ (soulagement budget) ; résultat en secondes ❌ (plan caché derrière le paywall) ; distribution ✅ partielle (TikTok, partage de liste).
-5. **Ce qui manque** (191 avis US source apple, 125 en 1-2★) : sur les 30 pires affichés, environ 70 % portent sur paywall/essai facturé à l'année (`estimation` sur 30), ~10 % sur les bugs (gel), ~10 % sur les prix de courses inexacts. « Free trial charged me a year, no refund. » « Needs an option for what's already in your pantry. » MAJ il y a 7 j, pas de dette de mise à jour.
-6. **Acquisition** : pubs Meta : page « Mise - Meal Planner » (7 likes) avec 0 pub active, page à vérifier. Canal réel : TikTok (avis citent TikTok).
-7. **Stack** : estimation : app mobile native/RN, IA pour génération de plans, API prix supermarchés.
-8. **Réplication** : 5/10, 6-8 semaines. Niche : marché FR (« menu de la semaine » BUILD, Yuma #19 seul visible). Angle Kyle : plan visible avant paywall, essai honnête.
+## 🔬 App creusée #1 : Package Tracker - TrackPack
+1. **Identification** : [TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278), EpicScale Inc, sortie le 2026-06-17 (170 j), MAJ 2026-10-09 (57 j), Shopping, gratuit avec abonnement. #4 shopping, 3,76★ sur 2 117 avis. Classée #3–#7 du top grossing shopping dans plusieurs pays (FR, AU, UK, [source](https://trendapps.dev/app/ios/6762376278/)). Revenu estimé ~60 k$/mois (estimation, modèle tiers).
+2. **Proposition de valeur** : toutes les livraisons dans une app, 1 700 transporteurs. Cible : tout acheteur en ligne. Prix : annuel 29,99 $ et 10 $/semaine cités dans les avis ; essai 3 à 7 jours.
+3. **Les 3 décisions qui font l'argent** (tirées des avis) : onboarding : on saisit un numéro de suivi ; paywall : tombe à l'ajout du colis, au pic d'anxiété, et revient à chaque ajout ; retour : notifications de livraison.
+4. **3 traits** : ✅ une émotion pour une action (« où est mon colis ? ») ; ✅ résultat visible en secondes (statut) ; ❌ pas de distribution intégrée.
+5. **Ce qui manque** (77 avis US, source apple ; 64 à 1★ ; analyse sur les 30 pires affichés) : ~57 % des 1-2★ parlent du paywall (« pourquoi payer pour suivre un colis »), ~73 % de suivi cassé ou carte fausse (cumul possible), ~20 % d'essai gratuit facturé. « Should not have to pay to look up tracking number location ». « I thought it said 3 days FREE » puis débité. MAJ il y a 57 j, sous le seuil de 180 j.
+6. **Acquisition** : 0 pub Meta active (page « Package Tracker App - Parcel » à vérifier, probablement une autre app). Canaux : recherche App Store ; pas de créateurs relevés. Données insuffisantes.
+7. **Stack** (estimation) : app native, agrégateur d'API de transporteurs (type 17TRACK/AfterShip), push.
+8. **Réplication** : complexité 4/10. Niche : vendeurs et revendeurs plutôt que acheteurs (« seller shipment tracker », 5/10 places prenables, ParcelTrack sans MAJ depuis 1 947 j). Angle Kyle : SaaS léger + app, marché FR (« suivi colis » 2/10 prenables). Dev : 3 à 4 semaines.
 
-## 🔬 App creusée #2 : Genius Fax
-1. **Identification** : [Genius Fax](https://apps.apple.com/us/app/genius-fax-faxing-app/id566504821), The Grizzly Labs, sortie 2013-02-06, Business, #76 top grossing business, 44 583 avis 4,86★, gratuit + crédits.
-2. **Valeur** : envoyer/recevoir des fax depuis iPhone sans magasin. Prix : crédits (6,99 $ pour 10 pages d'après un avis), numéro de réception payant, 0,99 $/page selon un avis.
-3. **3 décisions** : onboarding minimal (choisir un fichier) ; paywall au moment d'envoyer, quand le besoin est urgent ; retour = numéro de réception, usage récurrent administratif (`estimation`).
-4. **3 traits** : émotion ❌ (corvée) ; résultat en secondes ✅ (fax envoyé) ; distribution ❌ (aucune boucle virale).
-5. **Ce qui manque** (200 avis source apple, 62 en 1-2★) : 1) fax qui échouent ou ne partent pas (~40 % des 30 affichés), 2) prix par page/crédits opaque (~30 %), 3) numéro payé non fonctionnel / support lent (~20 %). « Fax won't send and I paid for it. » « Only when u send the fax u realize it's expensive. » MAJ il y a 19 j.
-6. **Acquisition** : `pubs Meta non trouvées` (aucune page sûre). SEO probable : « online fax » 6 600/mois, CPC 14,66 $.
-7. **Stack** : estimation : app iOS, API fax (Twilio/Telnyx/Phaxio), stockage PDF.
-8. **Réplication** : 6/10, 6-8 semaines. Pièges : fournisseur télécom, numéros, spam. Angle : prix affiché avant l'envoi, remboursement automatique si échec.
+## 🔬 App creusée #2 : Sports Card Scanner: Spoly
+1. **Identification** : [Spoly](https://apps.apple.com/us/app/sports-card-scanner-spoly/id6760181919), Scaling Engine Limited, sortie 2026-03-18 (261 j), MAJ 2026-11-16 (18 j), Lifestyle, 4,6★ sur 6 364 avis, #52 lifestyle (79→52). Revenu estimé ~150 k$/mois ([ScreensDesign](https://screensdesign.com/apps/sports-card-scanner-spoly/), estimation).
+2. **Proposition de valeur** : scanner une carte, obtenir son identité et sa valeur à partir des ventes eBay et enchères. Cible : collectionneurs et revendeurs. Prix : essai 7 jours puis annuel (14 $ à 39,99 $ cités dans les avis).
+3. **Les 3 décisions** : onboarding : scan immédiat (quelques scans gratuits) ; paywall : après 3 à 73 scans gratuits, quand la pile est entamée ; retour : valeur de la collection.
+4. **3 traits** : ✅ émotion (« combien vaut ma carte ? ») ; ✅ résultat visible en secondes ; ❌ pas de partage intégré.
+5. **Ce qui manque** (200 avis US, source apple, 72 à 1★ ; analyse des 30 pires) : ~47 % des 1-2★ : essai ou limite de scans trompeurs (« charged $39.99 immediately »), ~33 % : prix faux (« $5 cards at $75-$100 »), reste : dossiers perdus, pas de désabonnement. Plus de MAJ depuis 180 j : non (18 j).
+6. **Acquisition** : 0 pub Meta (page « Sports Card Scanner », 120 likes, à vérifier). Canaux non relevés : créateurs TikTok probables (estimation).
+7. **Stack** (estimation) : iOS, vision par ordinateur pour l'identification, données de ventes eBay, abonnement RevenueCat.
+8. **Réplication** : complexité 6/10 (qualité des prix). Niche : basketball seulement, 4/10 prenables, preuve d'argent via CollX #17 sports et LUDEX #36. Angle Kyle : prix issus de ventes réellement conclues, affichés avec leur source. Dev : 6 à 8 semaines.
 
-## 🔬 App creusée #3 : Roam: Travel Packing Lists
-`preuve faible` : 16 avis seulement, rang #52 travel.
-1. **Identification** : [Roam: Travel Packing Lists](https://apps.apple.com/us/app/roam-travel-packing-lists/id6798393574), Trevor Ringle (indie), sortie 2026-08-15, Travel, #52 (70→52), 16 avis 3,69★, MAJ aujourd'hui.
-2. **Valeur** : liste de valise personnalisée selon destination, durée, météo, activités, lessive, avec plans et souvenirs. Prix : 3,99 $ de départ cité en avis, lifetime existe (montant non vu).
-3. **3 décisions** : onboarding qui construit une première liste et en montre un aperçu ; paywall après l'aperçu (« unlock Roam ») ; retour : multi-voyages, météo, listes partagées.
-4. **3 traits** : émotion ✅ (anxiété du bagage) ; résultat en secondes ✅ (aperçu de liste) ; distribution ✅ partielle (liste partagée entre amis).
-5. **Ce qui manque** (8 avis source apple, 2 en 1★ : 50 %/50 %) : pas d'essai gratuit ; pas de place pour vols et hôtels. « Can't even try the app out with a free trial. » Échantillon trop petit.
-6. **Acquisition** : `pubs Meta non trouvées` : les 17 pubs trouvées appartiennent à « Roam HQ », un autre produit (bureau virtuel). Canaux : inconnus.
-7. **Stack** : estimation : app native, base de règles + météo API.
-8. **Réplication** : 3/10, 3-4 semaines. Niche : « kids packing list » (7/10 prenables, Bagio #63) et « carry on packing » (BUILD).
+## 🔬 App creusée #3 : LogTen Pilot Logbook
+1. **Identification** : [LogTen Pilot Logbook](https://apps.apple.com/us/app/logten-pilot-logbook/id837274884), Coradine Aviation Systems, sortie 2014-10-16, MAJ 2026-11-26 (9 j), Utilities, 4,66★ sur 10 080 avis, #54 utilities (nouveau dans le top 100 sur 7 jours). Plus de 160 000 pilotes (dit l'éditeur).
+2. **Proposition de valeur** : carnet de vol numérique, import des plannings de compagnies, vérification des vols (« Flight Audit », nouveauté). Prix : 50 premières heures gratuites, Basic ~79,99 $/an, Pro ~129,99 $/an ([source](https://www.pilotaudit.com/faaresources/which-digital-pilot-logbook-should-you-choose)). L'abonnement est requis pour ajouter des vols.
+3. **Les 3 décisions** (estimation) : onboarding : import de l'ancien carnet ; paywall : après 50 h, au moment où le carnet devient précieux ; retour : obligations de validité (expérience récente).
+4. **3 traits** : ❌ pas d'émotion forte ; ✅ résultat visible (total d'heures) ; ❌ pas de partage.
+5. **Ce qui manque** (200 avis US, source apple, 83 à 1★ ; analyse des 30 pires) : ~57 % des 1-2★ : synchro, perte ou doublons de données (« After 10 year I lost all my info ») ; ~30 % : support absent ; ~33 % : import raté et facturation (« charged me $130 »). Pas de version web. MAJ récente (9 j).
+6. **Acquisition** : pubs Meta non trouvées (page écartée : « Airline Industry Service »). Canaux : bouche-à-oreille des écoles de pilotage (estimation).
+7. **Stack** (estimation) : iOS/macOS, base locale avec synchro cloud maison.
+8. **Réplication** : complexité 5/10. Niche : 7/10 places prenables sur « pilot logbook » (MyFlightbook gratuit, autres < 200 avis). Angle Kyle : web + mobile, export ouvert, prix annuel plat. Limite : demande Google quasi nulle (50 recherches/mois, CPC 7,30 $, estimation de marché très étroit). Dev : 6 semaines.
 
 ## 📈 Tendances Émergentes
-- **Accroches/pubs** : pubs Meta introuvables ou à 0 pour mise et FerryFriend ; aucune accroche réutilisable relevée ce jour. Le canal visible est TikTok (mise) et le bouche-à-oreille local (FerryFriend).
-- **Plainte récurrente : paywall d'entrée et essai facturé à l'année**, vue chez mise, Roam, FerryFriend (favoris derrière abonnement) et Genius Fax (prix par page). Le prix affiché avant paiement est un angle répété.
-- **Vague de plans repas clonés** : Whipp, mise, TapCook, NeatEat, Potto, Yuma montent ensemble en food, 4 des 6 sont sortis en juin-juillet 2026.
-- **Clones de fax** qui entrent au top business (uFAX, Fax from iPhone, Smart Printer for HP).
-- **HN** : Personal Finance in Claude (111 pts) montre les assistants IA qui avancent sur la finance perso ; pas d'app grand public tirée de HN aujourd'hui. Outils « AI agents » dominent Product Hunt (hiCreator 459 votes), peu de preuves d'argent.
-- **Limite du run** : GitHub Trending et lecture de sites non faits.
+**Accroches publicitaires** : aucune pub Meta active trouvée pour les 3 apps (TrackPack, Spoly ; LogTen : page non trouvée). Pas d'accroche récurrente à citer. Le canal de ces apps est la recherche App Store, pas la pub.
+
+**Autres signaux**
+- Le paywall dur dès la première action ressort partout : TrackPack (« pourquoi payer pour suivre un colis »), Spoly (essai de 7 jours facturé), LogTen (« charged me $130 »). Un essai honnête, avec rappel avant débit, est un trou récurrent.
+- Le prix d'abord, la preuve avant paiement : les avis punissent les prix faux (Spoly) et les données perdues (LogTen). La confiance est vendable.
+- Le CPC de « price drop tracker » (13 $) monte avec la demande (170→880 en 12 mois) : des annonceurs paient cher pour ce client.
+- Product Hunt et Hacker News : surtout agents IA et outils développeurs ; seul grand public notable : finerd split (337 votes, dépenses de groupe). Aucun pari ne s'appuie sur un lancement PH.
+- GitHub Trending : outils d'agents (orca, superpowers, Claude-BugHunter) ; rien de réplicable en app grand public.
+- Signal de distribution : plusieurs posts X (0 vente après pubs et 250k abonnés) rappellent que construire sans canal ne rapporte rien.
