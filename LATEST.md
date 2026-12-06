@@ -1,100 +1,74 @@
-# AI Watch — 2026-12-05 Matin
+# AI Watch — 2026-12-06 Matin
 
-> Collecte : treg 4/4 sources (Reddit : liste vide), 15 recherches extended, GitHub Trending ok, 4 pages lues (3 exploitables), 4 items confirmés par une deuxième source.
+> Collecte : treg 4/4 sources (Reddit vide sur les 4 subreddits), 13 recherches extended, GitHub Trending ok, 2 pages lues, 3 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
-### OpenAI : réfutation revendiquée de la conjecture de Poincaré lisse en dimension 4
-- **Quoi** : OpenAI a publié sur GitHub un manuscrit de 177 pages, signé « OpenAI » et produit par un modèle interne. Il construit des 4-sphères exotiques. Six manuscrits au total, avec des preuves Lean 4.
-- **Date** : 2026-12-04 (une source dit le 5)
-- **Lien** : https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf — couverture : https://fourweekmba.com/ai-openai-says-it-disproved-the-smooth-4d-poincare-conjecture/
-- **Pourquoi c'est important** : si c'est confirmé, un modèle aurait résolu un problème ouvert majeur de topologie. Aucun mathématicien externe n'a encore vérifié, la formalisation Lean n'est pas relue. Le démenti de OpenAI sur « P=BQP » le même jour rappelle que les rumeurs circulent.
-- **Testable** : Non (preprints et code Lean publics, lecture seule)
+### Déclaration conjointe Anthropic / OpenAI sur des faiblesses cryptographiques trouvées par leurs modèles
+- **Quoi** : En testant des modèles non publiés, des chercheurs des deux labos ont trouvé séparément des faiblesses dans des mathématiques de cryptographie qui protègent Internet. Elles n'affectent pas les standards post-quantiques du NIST et ne sont « pas une menace immédiate ». Les deux labos avancent leur migration post-quantique au premier semestre 2027, restreignent l'accès aux résultats et renforcent les garde-fous de leurs modèles.
+- **Date** : 2026-12-05 (faisant suite à l'alerte NSA du 2 décembre)
+- **Lien** : https://www.anthropic.com/news/joint-statement-cryptography · https://openai.com/index/joint-statement-recent-advances-cryptography/ · https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+- **Pourquoi c'est important** : Premier cas public où des modèles de pointe découvrent des failles dans la crypto de base. Cela accélère le calendrier de migration PQC pour tout l'écosystème (Chrome retirerait aussi la confiance dans une méthode courante). Post HN à 973 pts. Un média cite « fondations compromises » : formulation non vérifiée, à ignorer.
+- **Testable** : Non (indirect : vérifier le TLS post-quantique de ses sites, voir arewepostquantum.com sur Product Hunt)
 
-### Google : Gemini 4 Live et Gemini 4 Live Translate
-- **Quoi** : nouveaux modèles audio natifs. Plus de 3x plus rapides que Gemini 3.8 Live, 70+ langues, plus de 2 000 voix. Preview via AI Studio et Live API. Lunettes prévues le 10 décembre.
-- **Date** : 2026-12-02 (source primaire lue)
-- **Lien** : https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
-- **Pourquoi c'est important** : référence Voice AI temps réel. Un tarif de 3,50 $ / 21 $ par M de tokens audio est rapporté, non confirmé.
-- **Testable** : Oui (Gemini app, Google Translate, AI Studio, Live API ; payant à l'usage)
-
-### DeepSeek : politique de risque qui peut garder les modèles frontière fermés
-- **Quoi** : classification L1 à L3 sur 4 risques (cyber, CBRN, manipulation, perte de contrôle). Un modèle L3 ne sort pas en open weights sans revue « red line ».
-- **Date** : 2026-12-03/04
-- **Lien** : https://technology.org/2026/12/04/deepseek-risk-policy-l1-l2-l3-open-weight-release-limits
-- **Pourquoi c'est important** : fin possible de l'open weights au niveau frontière côté Chine. MiniMax M4 suit la même logique (poids promis plus tard).
-- **Testable** : Non
+### Qwen4-35B-A3B (Alibaba), premier modèle ouvert de la famille Qwen4
+- **Quoi** : MoE 35B (≈3-3,8B actifs), contexte 1M tokens, entrées texte/image/vidéo, licence Apache 2.0. Alibaba annonce qu'il bat Qwen3.8-27B (chiffres constructeur, pas de test indépendant).
+- **Date** : 2026-12-04
+- **Lien** : https://pandaily.com/qwen4-35b-a3b-open-weights · https://www.heise.de/en/news/Qwen4-opens-up-Alibaba-releases-model-with-open-weights-11549776.html
+- **Pourquoi c'est important** : Modèle multimodal 1M de contexte utilisable en local (quantifié 3 bits ≈ 18 Go de mémoire d'après Unsloth).
+- **Testable** : Oui, open-source gratuit, poids sur Hugging Face / ModelScope, build local via Unsloth/llama.cpp
 
 ## 🆕 Nouveaux Outils & Produits
 
-### Otari par Mozilla AI
-- **Quoi** : passerelle IA open source, auto-hébergeable. Un endpoint pour 40+ fournisseurs, clés virtuelles, budgets, web search, exécution de code, MCP.
-- **Date** : lancement Product Hunt le 2026-12-04 (247 votes). Date exacte non vérifiée.
-- **Lien** : https://github.com/mozilla-ai/otari
-- **Pourquoi c'est important** : couche de gouvernance et de coût pour agents, alternative aux passerelles propriétaires.
-- **Testable** : Oui (open source, auto-hébergé, ou hébergé sur otari.ai)
+### Mistral Vibe (page produit « agent de code pour bases de code énormes »)
+- **Quoi** : Agent de code long-horizon de Mistral, apps macOS/Windows/iOS/Android (Linux « bientôt »). Les sources sont contradictoires sur ce qui est réellement nouveau : Vibe Desktop était GA le 17 novembre, Vibe 2.0 antérieur. Plutôt un repositionnement qu'une sortie.
+- **Date** : page remontée le 2026-12-05 (349 pts HN)
+- **Lien** : https://mistral.ai/products/vibe/
+- **Pourquoi c'est important** : Concurrent européen de Claude Code/Codex, bundle avec les plans Le Chat (Pro ≈ 14,99 $/mois selon un site tiers).
+- **Testable** : Oui, payant (essai Pro annoncé par un tiers, non confirmé)
 
-### Spero TTS
-- **Quoi** : annonce d'une voix IA classée #1 en réalisme sur Design Arena, API gratuite pendant la semaine de lancement. Déclaration du fondateur, un seul post X, non vérifié.
-- **Date** : 2026-12-04
-- **Lien** : https://x.com/ozgul_oncel/status/2128912224131465340
-- **Pourquoi c'est important** : à confirmer. Candidat Voice AI.
-- **Testable** : Oui (API gratuite en semaine de lancement)
+### Molmo 3 (Ai2)
+- **Quoi** : Modèles vision-langage ouverts 4B/8B avec ancrage 3D, profondeur, distances, segmentation. Poids, données et code ouverts.
+- **Date** : 2026-12-03
+- **Lien** : https://allenai.org/blog/molmo3 · https://www.producthunt.com/products/allen-institute-of-artificial-intelligence
+- **Pourquoi c'est important** : Utile pour la robotique et le spatial ; entièrement ouvert. Licence Apache-2.0 rapportée par un agrégateur, à vérifier.
+- **Testable** : Oui, open-source gratuit
 
-### MAI Transcribe 2.5 (Microsoft)
-- **Quoi** : speech-to-text, 65 langues, 0,10 $ par heure d'audio.
-- **Date** : 2026-12-04 (Product Hunt, 122 votes)
-- **Lien** : https://www.producthunt.com/products/mai-image-2-3
-- **Pourquoi c'est important** : prix très bas pour la STT. Le nom de l'URL est incohérent, à vérifier.
-- **Testable** : Oui (payant, API)
+### Wispr Flow Canto-2
+- **Quoi** : Nouveau modèle de dictée vocale de Wispr Flow, « 10x plus gros » que Canto-1. Aucune deuxième source trouvée.
+- **Date** : 2026-12-05 (Product Hunt, 198 votes)
+- **Lien** : https://www.producthunt.com/products/wisprflow
+- **Pourquoi c'est important** : Voice AI grand public, concurrent direct des outils de dictée.
+- **Testable** : Oui, payant/freemium
 
-### Autres lancements Product Hunt à noter
-- Propello (transforme un abonnement Claude/Codex en app builder), Loupe (agent qui corrige une app Mac), Trotta Mail (e-mail filtré pour agents IA), sploithound (détection de faux exploits et malwares dans des repos GitHub). Liens sur https://www.producthunt.com/ (voir les noms). Aucun n'est confirmé par une seconde source.
-
-### GitHub Trending (open source)
-- mattpocock/skills (+694 étoiles/jour) : https://github.com/mattpocock/skills
-- andrewyng/openworker (+297) : https://github.com/andrewyng/openworker
-- cursor/plugins (+279) : https://github.com/cursor/plugins
-- thesysdev/openui (+231), standard ouvert pour l'UI générative : https://github.com/thesysdev/openui
-- ChromeDevTools/chrome-devtools-mcp (+158) : https://github.com/ChromeDevTools/chrome-devtools-mcp
+### Autres lancements notables du jour
+- **Notion Notetaker** (183 votes) : mémoire de réunions pour humains et agents. https://www.producthunt.com/products/notion
+- **CybeDefend Open Source** (171 votes) : alternative open source à Snyk pilotable par agent de code. https://www.producthunt.com/products/cybedefend
+- **KaiNote** (open source, 123 likes X) : assistant IA sur reMarkable 1 en e-ink. https://x.com/thegeeknarrator/status/2129274125101465739
+- **Mistral/Chrome DevTools MCP, cursor/plugins** : voir GitHub Trending ci-dessous.
 
 ## 🧠 Mises à jour de Modèles
-
-### MiniMax M4
-- **Quoi** : MoE de 2,74T de paramètres (66B actifs), contexte 1M tokens, 0,80 $ / 3,10 $ par M de tokens. API uniquement, poids promis après évaluations de sécurité.
-- **Date** : 2026-12-03
-- **Lien** : https://betanews.com/article/minimax-m4-model-api-launch/ (benchmarks : https://artificialanalysis.ai/models/minimax-m4)
-- **Pourquoi c'est important** : modèle chinois frontière, pensé pour puces chinoises. Chiffres issus de sources secondaires.
-- **Testable** : Oui (API payante, M Plan)
-
-### Google Gemini 4 Neon dans AI Mode (Search)
-- **Quoi** : Neon et Carbon accessibles aux abonnés AI Pro/Ultra. API Interactions : modification des instructions et outils en cours de conversation (preview). Palier « deferred » Gemini à -50 % en GA.
-- **Date** : 2026-12-04
-- **Lien** : https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/
-- **Pourquoi c'est important** : Pichai annonce 100T de tokens API en deux semaines (déclaration, secondaire).
-- **Testable** : Oui
-
-### Autres modèles (sources uniques, à vérifier)
-- Amazon Ergo (1,1T, 55B actifs, open weights, 2026-12-01), GLM-5.4 (Z.AI, 12-02), DeepSeek V4.1 Flash (12-03), Qwen4-35B-A3B (Alibaba), MedGemma 2 (Google), Step 5 (StepFun). Source : https://llmgateway.io/timeline
+- **MAI-Transcribe-2.5 (Microsoft)** : STT en préversion publique, ~1 h d'audio en moins de 6 s selon Microsoft. Date : 2026-12-03. Via Azure/Foundry, OpenRouter, Vercel. Payant. Source : agrégateurs (https://www.nocode.mba/ai-release-tracker/2026/12), non vérifié sur source primaire.
+- **DeepSeek V4.1 Flash** (3 déc., tracker https://llmgateway.io/timeline) et rapport non confirmé selon lequel DeepSeek restreindrait ses modèles ouverts pour raisons de sécurité : à surveiller.
+- **TTS** : Gradium (nouveau modèle par défaut, ~50 ms au premier audio), Fish Audio S3 Pro, ByteDance Seed TTS 3.0, le 2 déc. (trackers, non vérifiés). https://gradium.ai/blog/new-tts-model-dec-2026
+- **Image/vidéo** : Baidu Unlimited-SVG (image → SVG éditable, MIT, 1er déc.) https://github.com/baidu/Unlimited-SVG/ ; Meta Fuxi (génération/édition/compréhension d'images unifiées, Apache-2.0, 2 déc., via https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/).
 
 ## 🔬 Research
-
-- Anthropic, « Measuring model capabilities for pacing the frontier » (Jared Kaplan). Répond à la proposition de Jakub Pachocki d'utiliser la perte de pré-entraînement. Kaplan montre ses limites (ignore le RL, facile à tricher) et publie la courbe d'Anthropic. https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
-- Débat sur l'ECC et la crypto : HN (808 pts) sur une attaque que l'IA aurait redécouverte, et rapport de la NSA qui aurait demandé à OpenAI et Anthropic de suspendre des recherches (non confirmé par les parties). https://an.dywa.ng/ecc.html — https://cybernews.com/ai-news/openai-anthropic-encryption-research/
-- OpenAI, papier sur la multiplication matricielle : 111 pts sur HN. https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/
+- **Plato's Key** (Stanford Hazy Research) : rotation + échelle globale permettant à un LLM d'utiliser les représentations d'un autre. https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key (post du 25 nov, donc hors fenêtre, signalé car remonté sur HN)
+- **« I know better than you »** : évaluation des dépassements silencieux d'instructions sur 15 modèles. https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
+- **The bitter lesson for agent memory** (167 pts HN) : https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+- **RLVR book** (eBook gratuit) : https://rlvrbook.com/
 
 ## 📝 À surveiller
-
-- OpenAI : fin novembre à environ 20 % sous l'objectif trimestriel (WSJ/Bloomberg), lié à un lancement faible de GPT-6.2. Source secondaire. https://www.bloomberg.com/news/newsletters/2026-12-04/openai-s-dour-revenue-report-sours-nascent-ai-recovery
-- Anthropic : cotée en bourse depuis environ deux semaines, entrée annoncée au Nasdaq-100 ; HN 325 pts sur « Claude tombe encore dans d'anciens jailbreaks » (IEEE Spectrum). https://spectrum.ieee.org/anthropic-ipo-security
-- Cognition : levée de plus de 3 Md$ à 78 Md$ de valorisation (un seul agrégateur).
-- Sécurité offensive IA : outil « Artex » soupçonné dans des intrusions visant des agences américaines (post X, non vérifié) ; agents réalisant des intrusions en quelques minutes (AWS, Perplexity, agrégateurs).
-- Nvidia retarde son rapport trimestriel (faiblesses de contrôle interne, WSJ). https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645
-- Cursor rebaptisé Grok Build après rachat par SpaceX (source unique du 30/11).
-- Vélo MCP : Vercel MCP ajoute AI Gateway ; Salesforce MCP Server en GA prévu en décembre.
-- Rien d'exploitable sur Reddit (collecte vide) ni de nouveauté vérifiée pour Meta, xAI, Mistral (un « Crashtral » listé par un agrégateur seulement).
+- **Enquêtes AI Act de l'UE** visant OpenAI et Anthropic (source citée : Bloomberg, via agrégateurs, non confirmé).
+- **Revenus OpenAI ~20 % sous les objectifs internes** → baisse des valeurs IA / Nvidia (rapports non confirmés, chiffres divergents).
+- **F5 rachète Zenity (~700 M$)** (sécurité des agents) et **Baseten lève 3 Md$ à 30 Md$** : une seule source agrégateur chacun.
+- **Meta Muse Charm** (appareil IA portable à 299 $, une seule source).
+- **Google** : retrait de Veo 3.1 Fast/Quality le 5 déc. ; Gemini 4 Argon fin d'API le 15 déc. (agrégateurs).
+- **ChatGPT/Codex** : passage à un quota unifié par tokens en décembre (source unique).
+- **HN** : « I gave Claude a $100 drone » (https://oleksgorpynich.com/blog/claude-drone), « Anthropic is not living up to its ideals » (LessWrong, 320 pts).
+- **GitHub Trending (open source)** : VoltAgent/awesome-design-md (+1600★), mattpocock/skills (+1125★), thesysdev/openui (standard de generative UI, +964★), Niko1221/Strata (gros modèles sur matériel grand public), ChromeDevTools/chrome-devtools-mcp (+345★), cursor/plugins, unslothai/unsloth, jundot/omlx (inférence Apple Silicon). https://github.com/trending?since=daily
 
 ## 📊 Résumé
-
-- **Top 3 du jour** : 1) OpenAI revendique la réfutation de la conjecture de Poincaré lisse 4D (non vérifiée). 2) Gemini 4 Live / Live Translate (Voice AI temps réel). 3) La politique de DeepSeek sur les poids ouverts, avec MiniMax M4 en API seule.
-- **À tester en priorité** : Otari (open source), Gemini 4 Live en preview (AI Studio), MAI Transcribe 2.5 (STT à bas prix), Spero TTS pendant la semaine gratuite, mattpocock/skills pour agents de code.
+- **Top 3 du jour** : 1) Déclaration conjointe Anthropic/OpenAI sur les failles crypto trouvées par IA ; 2) Qwen4-35B-A3B ouvert (1M contexte, Apache 2.0) ; 3) Mistral Vibe repositionné comme agent de code pour grosses bases de code (réserve : nouveauté réelle incertaine).
+- **À tester en priorité** : Qwen4-35B-A3B en local (Unsloth, ~18 Go) ; Molmo 3 (4B/8B) ; chrome-devtools-mcp ; Mistral Vibe ; arewepostquantum.com pour auditer son TLS.
