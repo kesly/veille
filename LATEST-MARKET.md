@@ -1,227 +1,190 @@
-# 🔥 Market Scan — 2026-12-06
+# 🔥 Market Scan — 2026-12-07
 
-> Collecte : treg 5/5 sources, 24 tests App Store (source apple, quelques-uns treg), 11 recherches extended, GitHub Trending ok, 0 page lue via `read`, 3 candidats creusés.
+> Collecte : treg 5/5 sources, 20 tests App Store (source apple, quelques-uns treg), 0 recherche WebSearch extended (outil non utilisé : la collecte treg + App Store + demande Google a suffi), GitHub Trending non consulté, 0 page lue en direct, 3 candidats creusés (fiches App Store lues : 3).
 
 ## 📊 Résumé Exécutif
 - Apps au radar : 15 · creusées : 3
-- Mon pari : Pari #1 — Préparation EPA 608 hors ligne (À CREUSER, 6,3/10)
-- Twist Lab : 16 twists testés, 0 BUILD, 9 À CREUSER, 7 ÉCARTÉS
-- Aucun twist n'obtient BUILD : le test « Argent » reste ❌ partout (aucune petite app des recherches visées dans le top grossing des 14 derniers jours). Les 3 paris sont donc À CREUSER, pas BUILD.
-- Points de collecte : Reddit est revenu vide (4 subreddits sans résultat), les revenus déclarés viennent de X.
+- Mon pari : Pari #1 — Suivi d'abonnements sans liaison bancaire (BUILD, 7,15/10)
+- Twist Lab : 17 twists testés, 9 BUILD, 4 À CREUSER, 4 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
 | Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Examens de métiers (éducation) | SkillCat 74→59 (7 j) | « epa 608 practice test » 6 600/mois, CPC 1,41 $, stable ; « cdl practice test » 33 100, en baisse | SkillCat 4,9★ sur 10 752 avis, MAJ il y a 166 j, 96 $/an ; vidéos qui gèlent | **à creuser** : 9 places prenables sur 10 sur la recherche EPA 608, mais pas de petite app visible au top grossing |
-| Scan de valeur de collections (référence) | Stamp Value 96→85 ; TCG Card Identifier 77→62 ; Toyzie AI nouveau→96 ; Curio 52→38 | « stamp value » 4 400/mois, CPC 2,30 $, +128 % sur 12 mois (2 900→6 600) ; « coin identifier app » 8 100, en baisse (14 800→4 400) | Stamp Value : 4,6★, 3 881 avis, 47 % de 1-2★ dans l'échantillon ; paywall après 2 scans | **à creuser** : 8 places prenables sur 10, leader qui déçoit |
-| Dettes et argent à récupérer (finance) | Collect 14, Settlemate 12, PayMe 46→35, Budget Bestie 68→50, Buddy 92→74 | « debt payoff app » 720/mois, CPC 13,02 $ ; « bill tracker app » 720, CPC 9,61 $ ; « budget planner app » 1 000, CPC 10,88 $, en baisse de 62 % ; « settlement claim app » 110, +189 % | Ditch 4,8★, 5 466 avis, frais cachés | **à creuser** : CPC élevé = annonceurs prêts à payer, mais aucune petite app du test n'est au top grossing |
-| Calories et GLP-1 (santé) | BitePal nouveau→21 ; MeAgain 65→35 ; Foodvisor nouveau→67 ; Numify 67→51 | « calorie counter app » 49 500/mois, CPC 3,54 $, en baisse ; « glp-1 tracker » 480, CPC 3,99 $, +51 % | MacroFactor 4,8★ ; marques de médicaments déposées | **non** pour calories (saturé) ; **à creuser** pour GLP-1 (risque règles Apple santé) |
-| Santé vétérinaire et pro (médical) | Vetcalculators 52→13 ; Vetpocket 61→44 ; MediSearch AI 57→31 | « vet dose calculator » 10/mois, CPC 9,02 $ | Vetpocket 3,9★ sur 30 avis | **non** : demande trop faible, avis réglementaires |
-| Suivi bébé (médical) | Baby Tracker 58→35 (230 577 avis) ; Glow 54→36 | non testé | Huckleberry #1, 4,9★ | **non** : leaders installés |
-| Histoires et courts dramas IA (divertissement) | StoReel nouveau→90 ; Elseway 90→69 ; Whispy AI #21 (2 285 avis) | non testé | VibeShort #17, Crushie #30 | **à creuser** mais besoin de contenu et de studio, hors scope solo |
-| Notes et assistants vocaux (productivité, voix) | Wave AI 83→68 ; Owll nouveau→95 ; Vincen nouveau→92 | non testé | Otter +110 notes/j, Plaud #32 | **non** : saturé |
-
-Vitesse des notes citée : Camtro (utilities #9) +237 notes/j, Learn to Read (éducation #26) +130 notes/j, Otter +110 notes/j.
+| Annulation / suivi d'abonnements (utilities, finance) | MonoBoost nouveau→#76 (9 j), Subpilot #20 finance, Cancel Subscriptions & Refund #53 | « cancel subscriptions » 22 200/mois, CPC 10,26 $, 14 800→60 500 sur 12 mois ; « subscription tracker » 1 900, CPC 12,22 $ | Rocket Money 4,5★/413k avis ; MonoBoost 4,4★, 73 % de 1★ ; Subscription Manager - Bills sans MAJ depuis 205 j | **oui** : 4 à 7/10 places prenables, demande qui monte |
+| Facturation (business, finance) | Invoice Maker・Billing nouveau→#98, Invoice Maker & Estimate nouveau→#99, FreshBooks 100→89 | « invoice maker » 12 100, CPC 28,90 $ ; « invoice app » 2 900, CPC 42,60 $ ; « receipt maker » 14 800, CPC 6,56 $ (en baisse) | Invoice Simple 122k avis, Invoice Fly 113k ; Invoice Maker・Billing 4,75★ mais 39 % de 1★ | **à creuser** : US saturé (1/10 prenable), FR 3 à 4/10 |
+| Numérologie / astrologie (lifestyle) | CUE nouveau→#82 ; Staia nouveau→#97 ; CHANI #15 | « numerology calculator » 33 100, CPC 1,48 $ ; « life path number » 60 500 ; « astrology app » 12 100, CPC 4,02 $ (22 200→5 400) | CUE 4,8★/7 751 avis, 15 % de 1-2★ sur 200 avis, facturation hebdomadaire | **à creuser** : 5 à 6/10 prenables mais CPC bas, astro en baisse |
+| Plan repas (food) | Whipp #3, TapCook #4, NeatEat #5, mise #7, Yuma →#40, Bunlo →#45 (jusqu'à 9 j) | « meal planner app » 2 400, CPC 5,38 $ ; « cheap meal plan » 1 000, CPC 11,22 $ | Beaucoup d'entrants avec peu d'avis (1,5k à 9,7k) | **à creuser** : déjà couvert, saturation en cours |
+| GLP-1 / macros (health_and_fitness) | BitePal 87→#16, MeAgain 48→#33, MacroFactor Workouts →#95 (7 j) | « glp-1 tracker » 480, CPC 3,44 $ (390→590) | BitePal +200 notes/j ; règles santé d'Apple | **à creuser** : demande petite |
+| Co-parentalité (productivity) | OurFamilyWizard 55→#33, TalkingParents #23 | « co-parenting app » 27 100, CPC 5,31 $ (49 500→8 100, en baisse) | OFW 4,6★/58k avis | **non** : demande qui baisse |
+| Vols et ferries (travel) | Flightsy 85→#53, AeroLOPA 76→#51, FerryFriend 63→#38 | « flight price tracker » 18 100, CPC 1,65 $ (stable) | apps à peu d'avis (38 à 47) | **à creuser** : CPC faible |
 
 ## 🧪 Twist Lab
-Les colonnes Demande, Classable, Argent et Verdict reprennent la sortie `keywords` (24 recherches). « Argent ❌ » = aucune petite app de la recherche dans le top grossing des 14 derniers jours. À noter : Stamp Value Stamp Identifier est #85 en référence aujourd'hui, mais la sortie `keywords` ne la compte pas ; un rang reste un rang, pas un revenu.
-
-**SkillCat (éducation)**
-
+**MonoBoost (utilities)**
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Quiz EPA 608 hors ligne, sans vidéo qui gèle | epa 608 practice test | ✅ 6 600/mois | ✅ 9/10 | ❌ | À CREUSER | Pas de petite app qui gagne visiblement ; leader 2 658 avis |
-| Niche plus étroite | Banque de questions EPA 608 seule | epa 608 | ✅ 3 apps à 1 000 avis+ | ✅ 8/10 | ❌ | À CREUSER | Aucune petite app au top grossing |
-| Nouveau public | Examen d'électricien | electrician exam | ❌ 0 app à 1 000 avis+ | ✅ 10/10 | ❌ | ÉCARTÉ | Demande trop faible |
-| Nouveau format | Quiz court HVAC | hvac exam | ❌ 0 app | ✅ 10/10 | ❌ | ÉCARTÉ | Demande trop faible |
-| Nouveau marché | Habilitation électrique en France | fr:habilitation électrique | ❌ 1 app | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible |
+| Plainte n°1 corrigée | Suivi sans liaison bancaire, prix annuel avant la liste | subscription tracker | ✅ 1 900/mois | ✅ 7/10 | ✅ Subpilot #20, MonoBoost #73 | BUILD | — |
+| Plainte n°1 corrigée | Annulation guidée, lien direct de désabonnement | cancel subscriptions | ✅ 22 200/mois | ✅ 4/10 | ✅ 4 apps | BUILD | — |
+| Nouveau format | Rappel de fin d'essai | free trial tracker | ✅ | ✅ 4/10 | ✅ MyNetDiary #49 (hors sujet) | BUILD | — |
+| Nouveau marché (fr) | Suivi d'abonnements en français | fr:abonnements | ❌ 1 app à 1 000 avis | ✅ 9/10 | ✅ Annuler #53 | À CREUSER | Demande faible, une seule app d'argent |
+| Niche plus étroite | Annulation sans compte bancaire | cancel subscription no bank | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | Leader installé |
+| Niche plus étroite | Rappel d'essai gratuit | trial reminder | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune app qui gagne |
 
-5 twists testés : 0 BUILD, 2 À CREUSER, 3 ÉCARTÉS. Testés en plus : cdl practice test (33 100/mois mais 2/10 prenables, ÉCARTÉ), forklift certification et plumbing license exam (demande ❌, ÉCARTÉS), fr:caces (❌).
-
-**Stamp Value Stamp Identifier (référence)**
-
+**Invoice Maker (business)**
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Fourchette de prix honnête, scans gratuits illimités | stamp value | ✅ 4 400/mois | ✅ 8/10 | ❌ | À CREUSER | Données de prix à trouver ; déjà vu 1 fois |
-| Nouveau format | Carnet de collection avec export | stamp collection tracker | ✅ 3 apps à 1 000 avis+ | ✅ 8/10 | ❌ | À CREUSER | hobbyDB et Brickify tiennent le haut |
-| Nouveau public | Pièces | coin value | ✅ 6 apps | ✅ 5/10 | ❌ | À CREUSER | CoinSnap 314 k avis, CoinIn 105 k |
-| Niche voisine | Disques vinyle | vinyl record value | ✅ 5 apps | ✅ 6/10 | ❌ | À CREUSER | Discogs 67 k avis |
-| Niche plus étroite | Billets de banque | banknote value | ❌ 30/mois | ✅ 7/10 | ❌ | ÉCARTÉ | Demande trop faible |
-| Nouveau marché | Timbres en français | fr:valeur timbre | ❌ 0 app | ✅ 10/10 | ❌ | ÉCARTÉ | Demande trop faible |
+| Nouveau marché (fr) | Facture pour auto-entrepreneurs | fr:facture | ✅ 7 apps | ✅ 4/10 | ✅ Facture facile #31 | BUILD | — |
+| Nouveau marché (fr) | Devis + facture FR | fr:devis facture | ✅ 8 apps | ✅ 3/10 | ✅ Invoice 2go #16 | BUILD | — |
+| Nouveau format | Reçu signé | receipt maker | ✅ 14 800/mois | ✅ 8/10 | ✅ #13 business | BUILD | — |
+| Nouveau public | Freelances | freelance invoice | ✅ | ✅ 5/10 | ✅ #98 | BUILD | — |
+| Niche plus étroite | Artisans | invoice maker contractor | ✅ | ❌ 2/10 | ✅ Joist #13 | À CREUSER | Leaders très installés |
+| Niche plus étroite | Plombiers | plumber invoice | ❌ 720/mois | ✅ 4/10 | ❌ gros acteurs | ÉCARTÉ | Demande trop faible |
 
-6 twists testés : 0 BUILD, 4 À CREUSER, 2 ÉCARTÉS. Testés en plus : stamp identifier (590/mois, ÉCARTÉ), antique identifier, book value scanner (ÉCARTÉS).
-
-**Ditch (finance)**
-
+**CUE (lifestyle)**
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Planificateur de dettes sans frais ni liaison bancaire | debt snowball | ✅ 5 apps | ✅ 6/10 | ❌ | À CREUSER | Aucune petite app au top grossing |
-| Nouveau format | Plan de remboursement visible avant achat | debt payoff planner | ✅ 7 apps | ✅ 4/10 | ❌ | À CREUSER | Le leader 7 456 avis est à jour |
-| Nouveau public | Cartes de crédit | credit card payoff | ✅ 7 apps | ✅ 3/10 | ❌ | À CREUSER | Gauss et Ditch installés |
-| Niche plus étroite | Dettes médicales | medical debt | ✅ 10 apps | ❌ 0/10 | ❌ | ÉCARTÉ | Que des gros acteurs |
-| Nouveau marché | Dettes en France | fr:rembourser dettes | ❌ 1 app | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible |
+| Plainte n°1 corrigée | Numérologie sans abonnement hebdo | numerology | ✅ | ✅ 5/10 | ✅ CUE #82 | BUILD | — |
+| Nouveau public | Couples | numerology compatibility | ✅ 1 300/mois | ✅ 6/10 | ✅ CUE #82 | BUILD | — |
+| Niche plus étroite | Chemin de vie | life path number | ✅ 60 500/mois | ✅ 6/10 | ❌ | À CREUSER | Aucune app du top grossing |
+| Nouveau format | Zodiaque chinois | chinese zodiac | ✅ 201 000/mois | ✅ 8/10 | ❌ | À CREUSER | Aucune petite app qui gagne ; demande en baisse |
+| Nouveau marché (fr) | Numérologie FR | fr:numerologie | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Demande faible, aucun argent |
 
-5 twists testés : 0 BUILD, 3 À CREUSER, 2 ÉCARTÉS.
-
-**Bilan : 16 twists testés : 0 BUILD, 9 À CREUSER, 7 ÉCARTÉS**
+17 twists testés : 9 BUILD, 4 À CREUSER, 4 ÉCARTÉS
 
 ## 🎯 Quoi builder
-Aucun twist n'est BUILD ce jour : le test « Argent » échoue partout. Les trois paris sont À CREUSER.
+### Pari #1 : Suivi d'abonnements sans liaison bancaire, prix annuel visible
+- **L'idée** : pour les gens qui se font prélever sans le voir, un carnet d'abonnements saisi ou importé depuis les e-mails de reçu, 19,99 $/an affiché avant la liste. Twist sur MonoBoost : plainte n°1 corrigée.
+- **Les 3 tests** : « subscription tracker » — Demande ✅ 1 900/mois, Classable ✅ 7/10, Argent ✅ (Subpilot #20, MonoBoost #73), BUILD. « cancel subscriptions » — ✅ 22 200/mois, ✅ 4/10, ✅, BUILD.
+- **Preuve d'argent** : [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) #20 finance ; [MonoBoost](https://apps.apple.com/us/app/monoboost-cancel-subscriptions/id6740202306) #76 utilities. Rang, pas revenu.
+- **Le trou** : 73 % de 1★ sur MonoBoost (142 sur 195 avis, source apple) : « It never even noticed four subscriptions I have » ; Subscription Manager - Bills sans MAJ depuis 205 j.
+- **Pièges** : marque « Rocket Money », « Netflix » : ne pas les mettre dans le nom, le sous-titre, l'icône ou les mots-clés. Règles Apple : abonnements clairs (3.1.2), finance sans conseil ; ne pas promettre d'annuler à la place de l'utilisateur. Pas de licence ni de données tierces si saisie manuelle ; l'import e-mail demande une revue de confidentialité.
+- **Fiche App Store** : nom « Subtrack: Abonnements » (23 car.) ; sous-titre « Sans compte bancaire » (21) ; mots-clés `cancel,trial,recurring,bills,renewal,budget,reminder,manage,spending,monthly,expenses`.
+- **Pourquoi Kyle** : app simple (SaaS + mobile), achat par la recherche, marché francophone libre côté « abonnements » (Subo, Orbit à moins de 100 avis).
+- **MVP** : saisie rapide avec 200 services préremplis ; rappels avant renouvellement ; total mensuel et annuel. 3 semaines.
+- **Argent** : paywall après la première liste visible (le total apparaît avant le paiement) ; 19,99 $/an, essai 3 jours.
+- **Acquisition** : SEO/ASO sur « cancel subscriptions » ; accroche : « Tu paies 217 $/an pour des abonnements oubliés. » (`estimation`)
+- **Test en 48 h** : landing avec calculateur de coût annuel ; go si 5 % laissent leur e-mail sur 200 visites.
 
-### Pari #1 : Préparation EPA 608 hors ligne, un seul achat
-- **L'idée** : apprentis et techniciens CVC américains, quiz et examens blancs EPA 608 hors ligne, 19,99 $ une fois. Twist sur SkillCat : plainte n°1 corrigée (vidéos qui gèlent, abonnement 96 $/an).
-- **Les 3 tests** : « epa 608 practice test » — Demande ✅ 6 600/mois (CPC 1,41 $, stable), Classable ✅ 9/10 prenables, Argent ❌, À CREUSER.
-- **Preuve d'argent** : SkillCat #59 éducation (74→59), 96 $/an ([fiche](https://apps.apple.com/us/app/skillcat-epa-608-hvac/id1588071312)) ; EPA 608 Practice Test 2026, 2 658 avis, 4,9★ ([fiche](https://apps.apple.com/us/app/epa-608-practice-test-2026/id1528925410)). Pas de revenu déclaré.
-- **Le trou** : 75 % des 1-2★ de SkillCat parlent de vidéos qui gèlent (100 avis, litescrape) ; 8 places prenables ; « epa 608 » : 3 apps seulement dépassent 1 000 avis.
-- **Pièges** : l'EPA n'est pas une marque à utiliser comme affiliation, écrire « non affilié à l'EPA » ; pas de marque d'autrui dans le nom ; aucune règle Apple spéciale hors précision sur la source des questions ; les questions doivent être originales, pas copiées des manuels payants.
-- **Fiche App Store** : nom « EPA 608 Test Prep Offline » (25) ; sous-titre « Core, Type I II III quizzes » (27) ; mots-clés `hvac,refrigerant,certification,technician,practice,exam,mock,study,flashcards,universal,license,core` (100).
-- **Pourquoi Kyle** : dev full-stack, produit simple (banque de questions), vendu par la recherche App Store et le SEO, sans voix.
-- **MVP** : 400 questions avec explications, examens blancs Core/I/II/III, suivi de score. 2 à 3 semaines.
-- **Argent** : 1 examen blanc gratuit complet, paywall sur le résultat détaillé, 19,99 $ une fois.
-- **Acquisition** : recherche App Store et page SEO ; accroche : « 1 achat, pas d'abonnement, ça marche sans réseau ».
-- **Test en 48 h** : landing + page « epa 608 practice test » ; seuil go : 3 % de clics vers la liste d'attente sur 300 visites.
+### Pari #2 : Facture et devis pour auto-entrepreneurs, en français
+- **L'idée** : pour micro-entrepreneurs français, facture et devis PDF en 1 minute, 29,99 €/an. Twist sur Invoice Maker・Billing : nouveau marché (fr) + envoi depuis son propre e-mail.
+- **Les 3 tests** : « facture » (FR) — ✅ 7 apps à 1 000+ avis, ✅ 4/10, ✅ Facture facile #31 finance, BUILD. « devis facture » (FR) — ✅ 8 apps, ✅ 3/10, ✅ Invoice 2go #16 business, BUILD.
+- **Preuve d'argent** : [Invoice Maker・Billing](https://apps.apple.com/us/app/invoice-maker-billing-app/id1447239633) #98 business US ; [Easy Invoice Maker](https://apps.apple.com/us/app/easy-invoice-maker-app/id1568511681) #31 finance US. Rangs US ; le rang FR n'a pas été relevé.
+- **Le trou** : 39 % de 1★ (63 sur 162) : « It never sends my invoices! », « Lost 3 months of invoices » ; pas de leader français local dans le top 3.
+- **Pièges** : mentions légales françaises et facturation électronique (réforme en cours, à vérifier avant le build) ; ne pas citer « Invoice Simple », « Billdu » ; la finance exige des mentions claires sur l'abonnement.
+- **Fiche App Store** : nom « Facture Express » (15) ; sous-titre « Devis et factures PDF » (21) ; mots-clés `auto-entrepreneur,micro,reçu,client,pdf,tva,artisan,freelance,paiement`.
+- **Pourquoi Kyle** : francophone, connaît le droit de facture de l'intérieur, SaaS web + mobile.
+- **MVP** : devis → facture en un tap ; envoi depuis son e-mail ; export comptable CSV. 5 semaines.
+- **Argent** : paywall à l'envoi de la 4e facture ; 29,99 €/an.
+- **Acquisition** : SEO « modèle de facture auto-entrepreneur » ; accroche : « Ta facture part. Pour de vrai. »
+- **Test en 48 h** : landing + post Reddit r/vosfinances ; go si 30 inscriptions.
 
-### Pari #2 : Planificateur de dettes sans liaison bancaire
-- **L'idée** : adultes endettés, snowball ou avalanche, calendrier visible, 14,99 $ une fois. Twist sur Ditch : plainte n°1 corrigée (frais cachés).
-- **Les 3 tests** : « debt snowball » — Demande ✅ (5 apps à 1 000 avis+), Classable ✅ 6/10, Argent ❌, À CREUSER. Variante « debt payoff planner » : 4/10, À CREUSER.
-- **Preuve d'argent** : Ditch #17 finance ([fiche](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208)), Copilot #3 ([fiche](https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651)) ; demande « debt payoff app » 720/mois, CPC 13,02 $.
-- **Le trou** : 44 % des 1-2★ de Ditch visent les frais et le prix (100 avis, apple) ; le 2e du test « debt snowball » n'a pas été mis à jour depuis 1 323 j.
-- **Pièges** : pas de marque (Dave Ramsey exclu du nom et des mots-clés) ; ne pas donner de conseil financier personnalisé ; pas de licence si aucune donnée bancaire.
-- **Fiche App Store** : nom « Snowball: Debt Payoff Plan » (26) ; sous-titre « No bank link. Pay once. » (23) ; mots-clés `avalanche,credit,card,loan,budget,tracker,interest,payment,calculator,planner,free,debt-free` (92).
-- **Pourquoi Kyle** : calculs simples côté client, vendable en anglais et en français ; aucun besoin de voix.
-- **MVP** : saisie des dettes, simulateur snowball/avalanche, date de liberté. 2 semaines.
-- **Argent** : plan complet visible avant le paywall, 14,99 $ une fois.
-- **Acquisition** : recherche App Store, Reddit ; accroche : « Voyez votre date sans dette avant de payer ».
-- **Test en 48 h** : post Reddit et page ; seuil go : 40 inscriptions.
+### Pari #3 : Compatibilité numérologique pour couples, achat unique
+- **L'idée** : pour les couples curieux, compatibilité par dates de naissance, 14,99 $ en achat unique. Twist sur CUE : plainte n°1 corrigée.
+- **Les 3 tests** : « numerology compatibility » — ✅ 1 300/mois, ✅ 6/10, ✅ CUE #82, BUILD. « numerology » — ✅, ✅ 5/10, ✅, BUILD.
+- **Preuve d'argent** : [CUE](https://apps.apple.com/us/app/cue-numerology-astrology/id6499107303) #82 lifestyle ; [CHANI](https://apps.apple.com/us/app/chani-your-astrology-guide/id1532791252) #15 lifestyle (61 100 avis).
+- **Le trou** : 30 avis sur 200 à 1-2★ (15 %), dont facturation hebdomadaire et déblocage raté : « Paid But Doesn't work ».
+- **Pièges** : nom de Gary Grinberg et « GG33 » à éviter ; pas de promesse de santé ; astro en baisse (22 200→5 400) ; CPC 1,78 $.
+- **Fiche App Store** : nom « Duo Numbers » (11) ; sous-titre « Compatibilité en couple » (23) ; mots-clés `numerology,love,birthday,life,path,match,zodiac,soulmate`.
+- **Pourquoi Kyle** : build en 2 semaines, mais il sait moins vendre ce public (`estimation`).
+- **MVP** : calcul des deux dates ; carte à partager ; rapport PDF. 2 semaines.
+- **Argent** : rapport gratuit court, détail à 14,99 $ ; sans abonnement.
+- **Acquisition** : TikTok couples ; accroche : « Entre toi et lui : 7 sur 10 ? »
+- **Test en 48 h** : 3 vidéos TikTok ; go si 1 000 vues et 20 clics.
 
-### Pari #3 : Valeur de timbres, fourchette honnête et carnet (déjà vu 1 fois)
-- **L'idée** : héritiers et collectionneurs, carnet de timbres avec fourchette de prix sourcée, export, 24,99 $/an. Twist sur Stamp Value : plainte n°1 corrigée. Déjà vu 1 fois en « valeur de timbres et disques » ; nouveau : avis analysés (47 % de 1-2★, paywall après 2 scans) et le test « stamp collection tracker ».
-- **Les 3 tests** : « stamp value » — Demande ✅ 4 400/mois (CPC 2,30 $, +128 %), Classable ✅ 8/10, Argent ❌, À CREUSER.
-- **Preuve d'argent** : Stamp Value #85 référence ([fiche](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156)), TCG Card Identifier #62 ([fiche](https://apps.apple.com/us/app/tcg-card-scanner-foilsnap/id6752642525), même famille de scan de valeur). Pas de revenu déclaré.
-- **Le trou** : 40 % des 1-2★ visent le paywall après 2 scans, 30 % les mauvais résultats (76 avis, litescrape).
-- **Pièges** : pas de marque de catalogue dans les mots-clés ; données de prix à obtenir sans licence ; prudence sur la promesse de valeur.
-- **Fiche App Store** : nom « Stamp Value & Collection Log » (28) ; sous-titre « Honest price range, export » (26) ; mots-clés `philately,collector,catalog,worth,album,scan,price,identify,rare,postage,sold,spreadsheet` (89).
-- **Pourquoi Kyle** : produit mobile avec peu de back-end ; moins évident côté données de prix.
-- **MVP** : carnet, scan, fourchette sourcée. 4 à 6 semaines.
-- **Argent** : 10 scans gratuits, paywall sur l'export, 24,99 $/an.
-- **Acquisition** : recherche App Store ; accroche : « Pas de surprise : gratuit jusqu'à 10 timbres ».
-- **Test en 48 h** : landing ciblant « stamp value » ; seuil go : 30 inscriptions.
-
-**Mon pari : #1 — Préparation EPA 608 hors ligne** : meilleur score et plus facile à construire seul, mais encore À CREUSER, pas BUILD.
+**Mon pari : #1 — Suivi d'abonnements sans liaison bancaire** : la demande monte (14 800→60 500 sur 12 mois), la preuve d'argent est la plus nette, et le leader déçoit (73 % de 1★).
 
 ## 🧮 Scorecard des paris
-| # | Pari | 📊 Marché 20 % | ⚙️ Complexité 15 % | ⏱️ Time-to-market 15 % | 🏟️ Concurrence 15 % | 💰 Revenu 20 % | 🧑‍💻 Fit 15 % | 3 traits | Score | Verdict |
+| # | Pari | 📊 20% | ⚙️ 15% | ⏱️ 15% | 🏟️ 15% | 💰 20% | 🧑‍💻 15% | Score | Verdict | 3 traits |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | EPA 608 hors ligne | 5 | 8 | 8 | 7 | 5 | 6 | 1/3 | **6,3** | À CREUSER |
-| 2 | Planificateur de dettes | 5 | 7 | 8 | 5 | 5 | 6 | 1/3 | 5,9 | À CREUSER |
-| 3 | Valeur de timbres | 4 | 6 | 6 | 6 | 5 | 5 | 2/3 | 5,2 | À CREUSER |
+| 1 | Suivi d'abonnements | 7 | 8 | 8 | 5 | 7 | 8 | 7,15 | BUILD | 1 |
+| 2 | Facture FR | 7 | 7 | 7 | 4 | 7 | 9 | 7,00 | BUILD | 3 |
+| 3 | Compatibilité numérologie | 6 | 9 | 9 | 6 | 5 | 7 | 6,85 | BUILD | 3 |
 
-Scores honnêtes : aucun pari ne dépasse 6,5. Les trois ont une demande Google réelle mais aucune preuve d'argent directe sur la recherche visée.
+Scores honnêtes : la compétition est dure sur #1 et #2 ; #3 a le plus faible potentiel de revenu.
 
-## 💰 Unit Economics — Pari #1 : Préparation EPA 608 hors ligne
-Tout est `estimation` : aucune source directe ne donne le revenu des apps comparables (SkillCat, EPA 608 Practice Test 2026).
-
-| Indicateur | Valeur |
-|---|---|
-| Prix | 19,99 $ une fois |
-| Payants par an | 1 500 (6 600 recherches/mois × part App Store et SEO, conversion 2 %) |
-| ARR (année 1) | ~30 000 $ |
-| ARPU | 20 $ par payant |
-| CAC | ~5 $ (ASO et SEO, sans pub) |
-| LTV | 20 $ (achat unique) |
-| LTV/CAC | 4 |
-| Payback | immédiat |
-| Burn | ~500 $/mois (Apple 99 $/an, hébergement, outils) |
-| Runway | long, projet solo |
-| Rev/employé | ~30 000 $ |
-| Rule of 40 | non pertinent (pas de croissance mesurée) |
-
-Verdict santé : 🟡 petit mais sain ; l'achat unique limite la récurrence, et la saisonnalité des examens est inconnue. Le risque principal est de ne jamais dépasser 1 000 $/mois.
+## 💰 Unit Economics — Pari #1 : Suivi d'abonnements sans liaison bancaire
+Toutes les valeurs sont des `estimation` à partir de Subpilot et MonoBoost (aucune source directe de revenu).
+- **ARR visé an 1** : 60 k$ (3 000 payants × 19,99 $). **ARPU** : 20 $/an. **Users** : 30 000 installs, conversion 10 %.
+- **CAC** : 4 $ (ASO, SEO). **LTV** : 35 $ (rétention 1,7 an). **LTV/CAC** : 8,8. **Payback** : 3 mois.
+- **Burn** : ~500 $/mois (serveur, outils, Apple). **Runway** : illimité en solo. **Rev/Employee** : 60 k$. **Rule of 40** : dépend de la croissance, non mesurable.
+- **Verdict santé** : 🟡 — bonne marge, mais la rétention d'un tracker est le point faible.
+- Sources : fiches App Store de Subpilot et MonoBoost, collecte treg ; Crunchbase, Tracxn et SimilarWeb non consultés.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) | finance #17 | 1 178 j | Arrondis vers vos dettes, essai 1 semaine, ~13 $/mois ou 80 $/an | Frais en plus de l'abonnement, 44 % des 1-2★ |
-| [SkillCat](https://apps.apple.com/us/app/skillcat-epa-608-hvac/id1588071312) | éducation #59 (74→59) | 1 880 j | Cours de métiers du bâtiment et EPA 608, 10 $/mois ou 96 $/an | Vidéos qui gèlent, 75 % des 1-2★ |
-| [Stamp Value Stamp Identifier](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156) | référence #85 (96→85) | 888 j | Scan de timbres, 2 scans gratuits puis abonnement | Faux résultats et paywall surprise |
-| [Collect – Settlement Finder](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187) | finance #14 | — | Trouve les recours collectifs à réclamer | Pas de numéro 2 de taille moyenne |
-| [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) | santé #35 (65→35) | — | Suivi GLP-1 | Piège : termes de médicaments déposés |
-| [Vetcalculators](https://apps.apple.com/us/search?term=vetcalculators) | médical #13 (52→13), 622 avis | récent | Calculs de doses pour vétos | Demande Google 10/mois, trop faible |
-| [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) | finance #20, 7 108 avis | — | Annule les abonnements à votre place | — |
-| [FoilSnap](https://apps.apple.com/us/app/tcg-card-scanner-foilsnap/id6752642525) | référence #10, 16 246 avis | — | Scan de cartes TCG avec prix | Marques déposées des éditeurs |
-| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | productivité #25 ; PH 200 votes (Canto-2) | — | Dictée vocale partout | Saturé, voix |
-| [Obi by Dr. Sterling](https://apps.apple.com/us/app/obi-by-dr-sterling/id6748208571) | médical #82 | 466 j | App santé d'un médecin, 38 avis à 4,82★ | `—` |
-| [Benefitry](https://apps.apple.com/us/app/military-benefits-benefitry/id6770810419) | finance #78 | 195 j | Aides et droits des militaires | Version non US possible |
-| [Simply Fluent](https://x.com/mvrsn_dev/status/2127511366932312134) | 625 $ en novembre (déclaré) | — | Apprentissage de langue par abonnement, 43 payants | Petit mais en croissance (189→248 $ MRR) |
-| [HabitKit](https://www.buildmvpfast.com/blog/602k-revenue-solo-indie-hacker-app-portfolio-breakdown-2026) | 28 k$ MRR (blog tiers) | — | Suivi d'habitudes à 1-2 $/mois | Prix bas, volume |
-| [Garden – Sober Tracker](https://x.com/lucasvribeiro_/status/2127188992911089665) | 28 $ MRR (déclaré) | — | Compteur de sobriété | Preuve faible |
-| [Camtro](https://apps.apple.com/us/app/camtro/id6745863842) | utilities #9, +237 notes/j | — | Vidéo et édition mobile (estimation) | Jeune et rapide, à surveiller |
+| [MonoBoost](https://apps.apple.com/us/app/monoboost-cancel-subscriptions/id6740202306) | #76 utilities, 6 730 avis | 682 j | Annuler des abonnements, ~9,99 $/semaine (avis) | 73 % de 1★ : ne trouve pas les abonnements |
+| [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) | #20 finance, 7 131 avis | 448 j | Annulation d'abonnements | à étudier (non creusée) |
+| [Invoice Maker・Billing](https://apps.apple.com/us/app/invoice-maker-billing-app/id1447239633) | #98 business, 7 270 avis | 2 886 j | Factures, abonnement | bugs d'envoi, perte de données |
+| [CUE](https://apps.apple.com/us/app/cue-numerology-astrology/id6499107303) | #82 lifestyle, 7 751 avis | 898 j | Numérologie + astro, hebdo/à vie | facturation floue, fonctions bloquées |
+| [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199) | #3 food, 1 559 avis | estimation : <1 an | Plan repas | déjà couvert aux runs précédents |
+| [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) | #4 food, 9 713 avis | estimation : <1 an | Plans repas petit budget | idem |
+| [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) | #33 health (48→33), 42 525 avis | estimation : ~1 an | Suivi GLP-1 | santé : règles Apple |
+| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479929917) | #16 health (87→16), +200 notes/j | estimation : ~2 ans | Calories par photo | leader en forte pousse |
+| [OurFamilyWizard](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393) | #33 productivity (55→33) | ancienne | Co-parentalité | déjà vu |
+| Numeo AI Dispatch | #59 business (94→59), 2 198 avis | estimation : <2 ans | Dispatch pour routiers | B2B niche, à regarder |
+| FerryFriend | #38 travel (63→38), 2 908 avis | n/d | Horaires de ferries | niche voyage |
+| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | #27 productivity, 21 113 avis | estimation : ~2 ans | Dictée vocale | voix : au plus 1 sur le radar |
+| App iOS de niche (non nommée) | 4 134 $ MRR déclaré, [post](https://x.com/brandonholt94/status/2128910394311778329) | 43 j | Niche iOS, clients via Google/ChatGPT | SEO/AEO plutôt que pubs |
+| App d'un fondateur de 17 ans | 5 k$ MRR déclaré, [post](https://x.com/therahulboro/status/2129082970929840515) | 2 mois | non précisé | — |
+| Postiz | 5,3 M$ ARR déclaré, [post](https://x.com/NosisTheGod/status/2127473328487342223) | n/d | Planification de posts | — |
 
-Voix : 1 app sur 15 (Wispr Flow). Catégories : finance, éducation, référence, santé, médical, productivité, utilities, lifestyle.
+Notes : Numeo et FerryFriend sont cités sans lien (ids non relevés) ; leur rang vient du bloc « Où l'argent bouge ».
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés (déclaré, non vérifié)**
-- Simply Fluent (apprentissage de langue) : 624,96 $ en novembre, MRR 248 $, 43 abonnés payants, 2026-11-30 — [post](https://x.com/mvrsn_dev/status/2127511366932312134)
-- Garden – Sober Tracker : 115 $ sur la semaine, MRR 28 $, 5 abonnés, 2026-11-29 — [post](https://x.com/lucasvribeiro_/status/2127188992911089665)
-- HabitKit (suivi d'habitudes) : 28 k$ MRR, 25 100 abonnés à 1-2 $/mois, fin 2025, source blog tiers — [article](https://www.buildmvpfast.com/blog/602k-revenue-solo-indie-hacker-app-portfolio-breakdown-2026)
-- Postiz : 5,3 M$ ARR, d'après un audit « solo score » cité sur X le 2026-11-30 — [post](https://x.com/NosisTheGod/status/2127473328487342223)
-- Écartés : posts « 5k MRR à 17 ans » et « 4 134 $ MRR en 43 jours » (app non nommée, produit non identifiable).
+**Revenus déclarés** (déclaré, non vérifié ; produits souvent non nommés)
+- App iOS de niche : 4 134 $ MRR, 599 abonnés actifs en 43 jours, clients venus de Google et ChatGPT (2026-12-04) — [post](https://x.com/brandonholt94/status/2128910394311778329)
+- App d'un fondateur de 17 ans : 5 k$ MRR en 2 mois (2026-12-05) — [post](https://x.com/therahulboro/status/2129082970929840515)
+- Postiz : 5,3 M$ ARR ; Slotbound : 1,33 M$ en 7 jours (audit « one-person company », 2026-11-30) — [post](https://x.com/NosisTheGod/status/2127473328487342223)
+- Contre-exemples utiles : appli fitness, 256 £ de pubs, 0 vente ([post](https://x.com/StefMichalak/status/2128087053304742104)) ; app d'alarme classique à 7 $ MRR ([post](https://x.com/charlie_whh/status/2128537878934192483)).
 
-**App Store US, top grossing, moins de 100k avis, hors jeux** (un rang n'est pas un revenu)
-- #3 finance Copilot (31 286 avis) : budget et suivi d'argent par abonnement — [fiche](https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651)
-- #12 finance Settlemate (76 219 avis) : repère les recours collectifs à réclamer — [fiche](https://apps.apple.com/us/app/settlemate-claim-savings/id6737785495)
-- #14 finance Collect – Settlement Finder (6 650 avis) : même besoin, plus petite app — [fiche](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187)
-- #17 finance Ditch (5 466 avis) : arrondis automatiques vers vos dettes — [fiche](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208)
-- #20 finance Subpilot (7 108 avis) : annulation d'abonnements — [fiche](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747)
-- #15 santé STNDRD Workout (4 861 avis) : programmes de musculation — [fiche](https://apps.apple.com/us/app/stndrd-workout-fitness-plans/id1573298047)
-- #35 santé MeAgain GLP-1 Tracker (42 439 avis, 65→35 en 7 j) : suivi de traitement GLP-1 — [fiche](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534)
-- #6 médical PMcardio (333 avis) : aide à la décision cardio pour pros — [fiche](https://apps.apple.com/us/app/pmcardio-for-individuals/id1640037895)
+**App Store US (top grossing, moins de 100k avis, hors jeux/grandes marques)** — un rang n'est pas un revenu
+- #20 finance Subpilot (7 131 avis) : annule des abonnements — [fiche](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747)
+- #76 utilities MonoBoost (6 730 avis) : idem, 9,99 $/semaine selon avis — [fiche](https://apps.apple.com/us/app/monoboost-cancel-subscriptions/id6740202306)
+- #98 business Invoice Maker・Billing (7 270 avis) : factures — [fiche](https://apps.apple.com/us/app/invoice-maker-billing-app/id1447239633)
+- #82 lifestyle CUE (7 751 avis) : numérologie/astrologie — [fiche](https://apps.apple.com/us/app/cue-numerology-astrology/id6499107303)
+- #3 food Whipp (1 559 avis) : plan repas — [fiche](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199)
+- #59 business Numeo AI Dispatch (2 198 avis, 94→59) : dispatch camions- #33 health MeAgain GLP-1 (42 525 avis, 48→33) : suivi GLP-1
+- #38 travel FerryFriend (2 908 avis, 63→38) : horaires de ferries
 
-**Jeunes apps (moins de 365 jours) qui classent déjà**
-- #98 référence Ordo 2027 (4 j, Paulist Press) : calendrier liturgique catholique, 1 avis
-- #78 finance Military Benefits – Benefitry (195 j, 65 avis, 4,45★) : guide des aides pour militaires — [fiche](https://apps.apple.com/us/app/military-benefits-benefitry/id6770810419)
-- #92 finance Hammer Elite (187 j, 77 avis, 3,39★) — [fiche](https://apps.apple.com/us/app/hammer-elite/id6763444186)
-- #27 finance Breakout: Prop Firm & Trading (255 j, 15 avis, 3,2★, 73→27 en 9 j) : accès à des comptes de trading financés — [fiche](https://apps.apple.com/us/app/breakout-prop-firm-trading/id6757760188)
-- #82 médical Obi by Dr. Sterling (466 j, 38 avis, 4,82★) — [fiche](https://apps.apple.com/us/app/obi-by-dr-sterling/id6748208571)
+**Jeunes apps qui gagnent déjà** (rang, sans revenu connu)
+- #71 Dishif (11 j, food, 1 avis) ; #53 Keep It Sweet Kitchen Studio (5 j, 7 avis) ; #79 Yosei Remote Mac (3 j, 6 avis, productivity) ; #39 Travel Memento (32 j, travel) ; #78 Reel Craft Pass (91 j, 3 avis) ; #90 Movas (138 j, 1★).
+- Leaders sans mise à jour >180 j : aucun dans la liste treg. Dans les tests : Subscription Manager - Bills (MAJ il y a 205 j), Bobby (362 j) — places à prendre côté suivi d'abonnements.
 
-**Places à prendre (leaders sans mise à jour > 180 j)** : VidEffect (#90 utilities, dernière MAJ il y a 453 j, 22 avis) ; Debt Snowball – Payoff Planner (1 408 avis, MAJ il y a 1 323 j, 2e du test « debt snowball ») ; PCGS CoinFacts (67 853 avis, MAJ il y a 942 j).
+## 🔬 App creusée #1 : MonoBoost Cancel Subscriptions
+1. **Identification** : [MonoBoost](https://apps.apple.com/us/app/monoboost-cancel-subscriptions/id6740202306), Mnboost Corp, sortie App Store 2025-01-23 (682 j), MAJ 2026-11-27, utilities, gratuit avec abonnement. #76 utilities aujourd'hui (6 718 notes, 4,38★), vitesse des notes non listée. Fondateurs : non trouvés.
+2. **Valeur** : retrouver et annuler ses abonnements sans fouiller ses relevés. Cible : grand public US. Prix relevé dans les avis : 9,99 $/semaine (`estimation`, cité par un avis) ; aucun prix lu sur la fiche.
+3. **3 décisions** : onboarding qui demande une connexion bancaire ou Google/email (avis) ; paywall avant d'afficher la liste trouvée, donc avant le résultat ; retour : peu de raisons de revenir (`estimation`).
+4. **3 traits** : émotion ✅ (peur du prélèvement) ; résultat en secondes ❌ (installation longue, avis : « setup endless ») ; distribution intégrée ❌ (rien de partageable).
+5. **Ce qui manque** (195 avis US, source apple) : 142 sont à 1★ (73 %). Thèmes des 1-2★ : (1) ne trouve pas les abonnements ou ne gère pas Apple/Visa, env. 35 % — « It never even noticed four subscriptions I have » ; (2) facturation hebdomadaire, annulation impossible, env. 30 % — « Impossible to cancel MonoBoost! » ; (3) paywall avant résultat / demande de login bancaire, env. 20 % — « went directly for my bank login ». MAJ il y a 9 j : pas de leader abandonné ici. Parts : estimation sur échantillon de 30 pires avis affichés.
+6. **Acquisition** : pubs Meta non trouvées (aucune page d'app sûre). Autres canaux : non constatés ; les recherches « cancel subscriptions » (22 200/mois) et « subscription tracker » portent le trafic.
+7. **Stack** : `estimation` : iOS natif, agrégation bancaire type Plaid côté serveur, pas d'annulation automatisée (renvoie vers l'utilisateur).
+8. **Réplication** : 5/10 ; adjacents : essais gratuits, abonnements familiaux, abonnements pro ; niche : « suivi sans liaison bancaire, prix annuel affiché avant la liste » (Subscription Manager - Bills sans MAJ depuis 205 j, Bobby 362 j) ; temps de dev 3 à 4 semaines.
 
-## 🔬 App creusée #1 : SkillCat: EPA 608 & HVAC
-1. **Identification** : [SkillCat](https://apps.apple.com/us/app/skillcat-epa-608-hvac/id1588071312) (SkillCat Inc), sortie App Store 2021-10-12, éducation, #59 (74→59 en 7 j), 4,89★ sur 10 752 avis, MAJ 2026-06-22. « 500 000+ techniciens » : revendication de l'éditeur. Fondateurs : non trouvés.
-2. **Proposition de valeur** : former aux métiers du bâtiment depuis le téléphone (EPA 608, OSHA-10, HVAC). Cible : apprentis et techniciens. Prix : gratuit au téléchargement, 10 $/mois ou 96 $/an, essai 3 jours ([source](https://apps.apple.com/us/app/skillcat-epa-608-hvac/id1588071312)). Concurrents du passage d'examen à 25-150 $ ([source](https://www.skillcatapp.com/epa-608-certification-online)).
-3. **Les 3 décisions qui font l'argent** : onboarding par objectif de certification (estimation) ; paywall à la fin de l'essai de 3 jours, au moment où l'utilisateur a fini une première leçon (avis : « I had to pay for a subscription to continue ») ; retour par la progression de cours et le passage d'examen inclus dans l'abonnement.
-4. **Test des 3 traits** : émotion pour une action ✅ (obtenir le diplôme qui débloque un emploi) ; résultat visible en quelques secondes ❌ (cours de plusieurs heures) ; distribution intégrée ❌ (aucun partage visible, le trafic vient du SEO du blog).
-5. **Ce qui manque** : 100 avis lus (source litescrape). 8 sont à 1★, aucun à 2★, 9 à 3★. Thèmes des 1-2★ : 75 % lecture vidéo et chargement (« Videos are having difficulty playing »), 25 % compte et facturation (« I'm paying for the app but I don't have an account »). Les 3★ ajoutent : l'app éjecte l'utilisateur en plein examen blanc et réaffiche le paywall malgré un abonnement actif. MAJ il y a 166 j, sous le seuil de 180 j.
-6. **Acquisition** : pubs Meta non trouvées. Canaux relevés : SEO (articles « SkillCat reviews », « EPA 608 for $10 ») et tests comparatifs tiers.
-7. **Stack technique** (estimation) : app mobile native ou React Native, vidéo en streaming (cause probable des gels), backend de comptes et d'abonnements, paiement in-app.
-8. **Réplication** : complexité 4/10 pour un quiz EPA 608 seul, 6/10 avec vidéos. Verticaux adjacents : CDL, électricien, plomberie (demande Google faible hors CDL). Niche à prendre : « epa 608 practice test », 6 600 recherches/mois, 9 places prenables sur 10, leader à 96 $/an qui ne corrige pas ses bugs. Angle Kyle : quiz et banque de questions hors ligne, un seul achat, sans vidéo. Dev : 2 à 3 semaines.
+## 🔬 App creusée #2 : Invoice Maker・Billing App
+1. **Identification** : [Invoice Maker・Billing App](https://apps.apple.com/us/app/invoice-maker-billing-app/id1447239633), Saldo Apps Inc., sortie 2019-01-11 (2 886 j), MAJ 2026-10-15 (52 j), business. #98 business, 7 270 notes, 4,75★. Fondateurs non trouvés.
+2. **Valeur** : créer et envoyer des factures et devis depuis le téléphone. Cible : indépendants et artisans. Prix : 9,99 $/mois cité par un avis (2022), gratuit à l'installation.
+3. **3 décisions** : onboarding vers la première facture (`estimation`) ; paywall à l'envoi ou à l'export (avis : « charged after free trial », `estimation` sur le moment exact) ; retour : chaque nouveau client ou chantier.
+4. **3 traits** : émotion ✅ (être payé) ; résultat en secondes ✅ (un PDF) ; distribution intégrée ✅ (la facture part chez le client, mais envoyée comme lien).
+5. **Ce qui manque** (162 avis US, source apple, 63 à 1★ soit 39 %) : (1) bugs et envoi qui échoue, env. 35 % des 1-2★ — « It never sends my invoices! » ; (2) perte de données et synchro, env. 25 % — « Lost 3 months of invoices » ; (3) facturation et essai gratuit flou, env. 20 % — « Offered a FREE TRIAL and then charged me ». Plaintes : 75 sur 162. Parts : estimation sur les 30 avis affichés. MAJ il y a 52 j.
+6. **Acquisition** : pubs Meta non trouvées. SEO : « invoice maker » 12 100/mois, CPC 28,90 $ (concurrence HIGH).
+7. **Stack** : `estimation` : iOS natif, génération PDF, envoi par lien, backend de synchro.
+8. **Réplication** : 4/10 ; adjacents : devis, reçus, bons de commande ; niche : facture et devis en français (« facture » : Facture facile 3 869 avis #31 finance, Invoice 2go FR #16 business) ; plainte n°1 corrigée = envoi en pièce jointe depuis son propre e-mail ; temps de dev 4 à 6 semaines.
 
-## 🔬 App creusée #2 : Stamp Value Stamp Identifier
-1. **Identification** : [Stamp Value Stamp Identifier](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156) (Ngoc Anh Pham Thi), sortie 2024-06-30, référence, #85 (96→85), 4,61★ sur 3 881 avis, MAJ 2026-11-19. Gratuit au téléchargement.
-2. **Proposition de valeur** : photographier un timbre, obtenir pays, année, valeur estimée, puis classer sa collection. Cible : retraités et héritiers de collections. Prix : abonnement hebdomadaire autour de 5 $ et annuel autour de 25-30 $ pour les apps concurrentes du même genre ([source](https://apps.apple.com/us/app/stamp-identifier-value-scan/id6760250842)) ; le prix exact de celle-ci n'a pas été confirmé, `estimation`.
-3. **Les 3 décisions qui font l'argent** : onboarding direct vers le scan ; paywall après 2 scans gratuits, au moment où l'utilisateur veut la valeur de son timbre (avis : « Got ONLY 2 scanned before it REQUIRED membership fee ») ; retour par le carnet de collection et un lien de vente.
-4. **Test des 3 traits** : émotion pour une action ✅ (« combien vaut mon héritage ? ») ; résultat visible en quelques secondes ✅ (scan et prix) ; distribution intégrée ❌ (aucun partage visible).
-5. **Ce qui manque** : 76 avis lus (litescrape), 45 à 1-2★ (36 à 1★, 9 à 2★). Sur les 30 pires affichés : 40 % paywall après 2 scans, perçu comme « pas gratuit » ; 30 % mauvaise identification ou fourchette trop large (« AI identification is wrong about 30% of the time ») ; 30 % annulation impossible, adresse de support invalide, serveur en panne. Pas de MAJ ancienne : il y a 16 j.
-6. **Acquisition** : pubs Meta non trouvées. Canaux : recherche App Store (« stamp value » 4 400/mois, en hausse de 128 % en 12 mois) ; peu de contenu social relevé.
-7. **Stack technique** (estimation) : app native, modèle de vision par ordinateur et recherche d'images, base de prix probablement agrégée depuis des ventes en ligne, abonnement in-app.
-8. **Réplication** : complexité 6/10 (la qualité du prix demande des données de ventes réelles). Verticaux adjacents : pièces, billets, disques vinyle. Niche à prendre : le leader déçoit mais 8 places sur 10 sont prenables et plusieurs clones à moins de 50 avis sont sortis en 2026. Angle Kyle : carnet de collection d'abord, fourchette honnête avec source, export. Déjà exploré dans un rapport précédent sous la forme « valeur de timbres et disques ». Dev : 4 à 6 semaines.
-
-## 🔬 App creusée #3 : Ditch: Pay Off Debt Faster
-1. **Identification** : [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) (Ditch Technologies), sortie 2023-09-14, finance, #17, 4,83★ sur 5 466 avis, MAJ 2026-12-01 (notes de version : « Bug fixes, and other UI changes »). Site : [ditch.io](https://www.ditch.io/). Fondateurs : non trouvés.
-2. **Proposition de valeur** : chaque achat arrondi finance un remboursement automatique de dette. Cible : adultes endettés (cartes, prêts) qui ne veulent pas gérer un tableur. Prix : site à 3,99 / 9,99 / 15,99 $ par mois ; App Store à 79,99 $/an ; essai de 7 jours ; frais d'1 $ par paiement sur la formule de base ([source](https://www.ditch.io/)).
-3. **Les 3 décisions qui font l'argent** : onboarding avec liaison bancaire par Plaid avant tout aperçu ; paywall immédiat à l'entrée (« No trial, immediate subscription », plaintes) ; l'app exige une note 5★ avant de continuer, ce qui contourne les règles d'Apple selon plusieurs avis.
-4. **Test des 3 traits** : émotion pour une action ✅ (« je me libère de ma dette ») ; résultat visible en quelques secondes ❌ (le paiement est reporté de plusieurs jours, 20 $ de seuil) ; distribution intégrée ❌.
-5. **Ce qui manque** : 100 avis lus (apple) + 30 pires affichés. 32 sont à 1-2★. Sur ces 32 (comptage manuel, `estimation`) : 44 % frais cachés et prix (« $13/mo just to move money around »), 31 % ne fonctionne pas (paiements annulés, banque non compatible, support par robot), 17 % note obligatoire avant d'accéder à l'app. MAJ il y a 4 j.
-6. **Acquisition** : pubs Meta non trouvées. Aucun autre canal relevé dans la collecte.
-7. **Stack technique** (estimation) : app native, Plaid, API de paiement de factures (Method), abonnement in-app.
-8. **Réplication** : complexité 7/10 pour l'automatisation bancaire, 3/10 pour un simple planificateur. Verticaux adjacents : épargne, factures. Niche à prendre : « debt snowball » (6 places prenables sur 10, leader sans MAJ depuis 1 323 j), CPC 8,98 $. Angle Kyle : planificateur sans liaison bancaire, achat unique. Dev : 2 semaines.
+## 🔬 App creusée #3 : CUE: Numerology & Astrology
+1. **Identification** : [CUE](https://apps.apple.com/us/app/cue-numerology-astrology/id6499107303), Astrumerology LLC, sortie 2024-06-21 (898 j), MAJ 2026-11-29 (7 j), lifestyle, gratuit avec achats. #82 lifestyle, 7 751 notes, 4,79★, « 330 000 membres » (dit la fiche). Fait avec Gary Grinberg (GG33).
+2. **Valeur** : chemin de vie, compatibilité par date de naissance, énergie du jour. Cible : amateurs d'ésotérisme, surtout femmes (`estimation`). Prix : 8,99 $/semaine, Cue+ jusqu'à 280 $ en achat unique (avis).
+3. **3 décisions** : onboarding par date de naissance, résultat immédiat ; paywall sur les rapports et l'IA (crédits payants) ; retour : prévision quotidienne.
+4. **3 traits** : émotion ✅ (relation, destin) ; résultat en secondes ✅ ; distribution ✅ (compatibilité à comparer avec quelqu'un). Les captures d'écran sont bloquées (avis).
+5. **Ce qui manque** (200 avis US, source apple, 22 à 1★, 8 à 2★) : (1) facturation hebdomadaire et annulation introuvable, env. 35 % des 1-2★ — « They charge you weekly » ; (2) fonctions retirées ou bloquées, crédits payants en plus, env. 30 % — « money hungry » ; (3) payé mais non débloqué, env. 20 % — « Paid But Doesn't work ». 15 % des avis sont à 1-2★. MAJ il y a 7 j.
+6. **Acquisition** : pubs Meta non trouvées (pages écartées : homonymes). Autre canal : fondateur-influenceur de la numérologie.
+7. **Stack** : `estimation` : iOS natif, calculs déterministes, IA conversationnelle payante.
+8. **Réplication** : 3/10 ; adjacents : zodiaque chinois (201 000 recherches/mois), noms de bébé, couples ; niche : compatibilité sans abonnement hebdo (« numerology compatibility » 1 300/mois, 6/10 prenables) ; temps de dev 2 à 3 semaines. Risque : demande modeste en FR (1 app à 1 000 avis sur « numerologie »).
 
 ## 📈 Tendances Émergentes
-- **Accroches publicitaires** : aucune pub Meta n'a pu être rattachée à une app sûre ce jour (3 fiches, 0 page trouvée). Les accroches qui reviennent viennent des avis : « not free as advertised » (Stamp Value, Ditch) et « costs $80/year + fees » : les utilisateurs punissent le paywall caché, donc « prix affiché avant paiement » est une accroche réutilisable.
-- **Paywall caché = plainte n°1** : Ditch (44 % des 1-2★) et Stamp Value (40 %) ; SkillCat s'en sort mieux sur ce point.
-- **Clones à foison** : « stamp value » compte 4 clones de moins de 50 avis sortis en 2026, « debt snowball » 4 clones à 1-2 avis. Une fiche App Store soignée suffit à passer devant, mais la barre d'entrée est basse pour tous.
-- **Distribution par l'IA** : deux posts X (brandonholt94) attribuent l'essentiel des nouveaux utilisateurs d'une app iOS de niche à Google et ChatGPT plutôt qu'à l'App Store, 4 134 $ MRR en 43 jours, déclaré, non vérifié.
-- **Pubs payantes qui échouent** : un fondateur fitness dit avoir dépensé 256 £ sans vente (1 877 likes) ; confirme qu'un canal organique et la recherche pèsent plus que la pub pour un solo.
-- **GitHub Trending** : agents de code et compétences d'agents dominent (obra/superpowers, stablyai/orca) ; `mjmirza/app-store-compliance` (3 008 étoiles/semaine) montre que le rejet App Store est un sujet chaud.
-- **Product Hunt** : Clipjack (224 votes), Wispr Flow Canto-2 (200), Notion Notetaker (183) ; surtout des outils d'agents, aucun pari n'en vient.
-- **Reddit** : 4 subreddits vides dans la collecte du jour.
+**Accroches publicitaires** : aucune pub Meta trouvée pour les 3 apps (aucune page sûre). Rien à relever ce jour.
+
+**Autres signaux**
+- Le trafic vient des moteurs et des assistants IA : une app iOS de niche à 4 134 $ MRR en 43 jours dit que ses clients arrivent de Google et ChatGPT, pas de l'App Store ([post](https://x.com/brandonholt94/status/2128910394311778329)). Les pubs payantes échouent chez d'autres (256 £, 0 vente).
+- Les apps d'abonnements « traîtres » payent : MonoBoost et CUE gagnent un rang malgré 73 % et 15 % d'avis négatifs sur la facturation. La transparence est le trou.
+- Les recherches « cancel subscriptions » ont triplé en 12 mois (14 800→60 500) pendant que « astrology app » s'effondre (22 200→5 400).
+- HN : modèles locaux « assez bons » (551 pts), mémoire d'agent, outils de développeurs ; peu de signal grand public ce jour.
