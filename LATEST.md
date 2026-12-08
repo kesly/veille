@@ -1,78 +1,89 @@
-# AI Watch — 2026-12-07 Matin
+# AI Watch — 2026-12-08 Matin
 
-> Collecte : treg 4/4 sources (Reddit : aucun post remonté), 14 recherches extended, GitHub Trending ok, 4 pages lues, 5 items confirmés par une deuxième source.
+> Collecte : treg 4/4 sources (Reddit : aucun post exploitable retourné), 12 recherches extended, GitHub Trending ok, 4 pages lues, 5 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
-### OpenAI et Anthropic : failles trouvées dans de la cryptographie d'internet, migration post-quantique accélérée
-- **Quoi** : Déclaration commune. Des chercheurs des deux labs ont trouvé séparément des faiblesses dans certaines cryptographies qui protègent internet, en testant des modèles non publiés. Ils disent que ce n'est pas une menace immédiate pour le public. Les failles ont été signalées au gouvernement US et l'accès à la recherche est restreint. Les deux labs avancent la migration de leurs propres systèmes au premier semestre 2027.
-- **Date** : 5-6 décembre 2026
-- **Lien** : https://cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html (aussi https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/)
-- **Pourquoi c'est important** : Des modèles encore non publiés trouvent des failles en cryptographie. Le sujet a aussi fait la une de HN (« NSA weighing restrictions on AI-powered cryptography work », 210 pts). Les détails techniques ne sont pas publics.
+### OpenAI et Anthropic accélèrent leur migration cryptographique après avoir trouvé des failles
+- **Quoi** : Déclaration commune : des chercheurs des deux labos ont trouvé séparément, en testant des modèles non publiés, des faiblesses dans une partie de la cryptographie qui protège Internet. Migration de leurs propres systèmes avancée au premier semestre 2027. Pas de menace immédiate selon eux, et les standards post-quantiques du NIST ne sont pas touchés.
+- **Date** : 5-6 décembre 2026 (relayé le 7)
+- **Lien** : https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html (aussi Quartz, Forbes)
+- **Pourquoi c'est important** : Première fois que deux labos concurrents annoncent en commun que leurs modèles trouvent des failles dans des primitives cryptographiques. Fortune rapporte que la NSA envisage de restreindre la recherche en cryptographie par IA. Les détails techniques restent restreints.
 - **Testable** : Non
 
-### Qwen4-35B-A3B (Alibaba) : premier modèle open-weight Qwen4
-- **Quoi** : MoE d'environ 35B de paramètres (environ 3B actifs selon les sources), multimodal texte/image/vidéo, contexte 1M tokens, licence Apache 2.0. Poids sur Hugging Face et ModelScope, avec une variante FP8. Les sources divergent un peu sur le nombre de paramètres actifs.
-- **Date** : 3-4 décembre 2026 (selon le fuseau horaire)
-- **Lien** : https://pandaily.com/qwen4-35b-a3b-open-weights (Product Hunt : https://www.producthunt.com/products/qwen3)
-- **Pourquoi c'est important** : Un modèle open-weight sous licence permissive, visé pour l'exécution locale. Qwen4-27B, Flash et Plus n'ont pas encore de date.
-- **Testable** : Oui. Open source, gratuit. À télécharger sur Hugging Face et à lancer en local (Ollama ou llama.cpp selon la prise en charge).
+### Cohere Transcribe 2 et Transcribe 2 Nano (reconnaissance vocale open-weight)
+- **Quoi** : Modèle STT d'environ 2 Md de paramètres (Nano : environ 450 M), 14 langues, horodatage au mot, détection automatique de la langue. Licence Apache 2.0. Cohere annonce le meilleur WER parmi les modèles ouverts ; les sources divergent sur le classement face aux API commerciales.
+- **Date** : 7 décembre 2026
+- **Lien** : https://cohere.com/blog/transcribe-2 (HN 286 pts ; démo Simon Willison : https://simonwillison.net/2026/Dec/7/transcribe-2/)
+- **Pourquoi c'est important** : STT open-weight sous licence permissive, utilisable en local et commercialement, avec une variante Nano pour l'edge.
+- **Testable** : Oui — open-source, gratuit, poids sur Hugging Face (CohereLabs), démo web de Simon Willison.
+
+### Gemini 4 Live et Gemini 4 Live Translate (Google)
+- **Quoi** : Modèle vocal temps réel (latence annoncée 0,39 s, 79,6 % sur Tau Voice v2 contre 65,1 %) et traduction vocale dans plus de 70 langues, plus de 2 000 voix. Disponible dans l'app Gemini, Google Translate, Search Live ; en preview dans la Gemini Live API et AI Studio.
+- **Date** : 2 décembre 2026 (lancement Product Hunt, 207 votes, le 7-8)
+- **Lien** : https://www.producthunt.com/products/gemini-6
+- **Pourquoi c'est important** : Les chiffres sont ceux de Google, non vérifiés indépendamment. L'accès via API ouvre la voie à des agents vocaux plus rapides.
+- **Testable** : Oui — app Gemini, AI Studio (preview), payant selon l'usage API.
 
 ## 🆕 Nouveaux Outils & Produits
 
-### Mid-conversation instructions dans l'API Gemini
-- **Quoi** : On peut changer les instructions système ou les outils en milieu de conversation sans invalider le prompt cache. En preview via l'Interactions API.
-- **Date** : 3 décembre 2026
-- **Lien** : https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
-- **Pourquoi c'est important** : Utile pour les agents longs dont les règles et les outils changent en cours de session, avec un coût réduit.
-- **Testable** : Oui, via AI Studio ou l'API Gemini (payant selon l'usage).
+### Alibaba HappyWan (génération vidéo)
+- **Quoi** : 4e génération de la série Wan, jusqu'à 45 s de vidéo en une passe, avec dialogue, musique et son. Lancé sur fal.
+- **Date** : 7-8 décembre 2026
+- **Lien** : https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/
+- **Pourquoi c'est important** : Durée native très supérieure à la moyenne du marché ; la fiabilité sur tous types de scènes reste à démontrer.
+- **Testable** : Oui — via fal (payant).
 
-### PandaProbe, Mira, dl.new (Product Hunt)
-- **Quoi** : PandaProbe (204 votes, open source) aide les agents à faire moins d'erreurs. Mira (265 votes) est un espace de travail d'agents. dl.new (81 votes, open source) est un routeur à prix fixe pour agents de code.
-- **Date** : 7 décembre 2026
-- **Lien** : https://www.producthunt.com/products/pandaprobe, https://www.producthunt.com/products/mirasim, https://www.producthunt.com/products/dl-new
-- **Pourquoi c'est important** : Observabilité et routage d'agents, deux sujets très actifs. Une seule source (Product Hunt), donc pas de confirmation.
-- **Testable** : Oui, voir les pages Product Hunt.
+### OpenPencil (Product Hunt, 205 votes)
+- **Quoi** : Espace de design open-source, auto-hébergeable, compatible Figma.
+- **Date** : 8 décembre 2026
+- **Lien** : https://www.producthunt.com/products/openpencil-2
+- **Pourquoi c'est important** : Alternative self-hosted à Figma ; compatibilité réelle à vérifier.
+- **Testable** : Oui — open-source.
 
-### GitHub Trending du jour
-- **Quoi** : icm-architect (+2 723 étoiles, skill d'agent qui génère une architecture d'agent en dossiers), Strata (+1 170, gros modèles sur matériel grand public), openui (+1 056, standard proposé d'UI générative), chrome-devtools-mcp (+405), andrewyng/openworker (+427, sans description affichée), omlx (+306, inférence Apple Silicon), unsloth (+476).
-- **Date** : 7 décembre 2026
+### JetBrains Air in IDEs, Cruise, Opaline, HippO (agents de code)
+- **Quoi** : JetBrains permet d'utiliser ses agents dans l'IDE (84 votes). Cruise : fabrique logicielle open-source du ticket à la PR relue (84). Opaline : analytics locales pour Claude Code, Codex et Antigravity (76). HippO : agents de code du poste, pilotés depuis le mobile (72).
+- **Date** : 8 décembre 2026
+- **Lien** : https://www.producthunt.com/products/jetbrains
+- **Pourquoi c'est important** : Signal de l'outillage autour des agents de code (orchestration, observabilité). Un seul signal par produit, non recoupé.
+- **Testable** : Oui — Cruise, Opaline et HippO sont open-source.
+
+### GitHub Trending (inférence locale, skills d'agents)
+- **Quoi** : Strata (installeur de gros modèles sur matériel grand public, 2 852 étoiles/jour), magnitude (inférence répartie GPU/RAM/SSD), basalt (inférence Blackwell), omlx (serveur Apple Silicon), openui (standard d'UI générative, 1 306), icm-architect et archify (skills d'agents), chrome-devtools-mcp, OpenCLI.
+- **Date** : 8 décembre 2026
 - **Lien** : https://github.com/trending?since=daily
-- **Pourquoi c'est important** : Les outils d'agents et l'inférence locale dominent. Aucune des descriptions n'a été vérifiée dans les dépôts eux-mêmes.
-- **Testable** : Oui, tous open source.
+- **Pourquoi c'est important** : Forte dynamique sur l'inférence locale. À examiner avec prudence : plusieurs repos sont récents et inconnus.
+- **Testable** : Oui — open-source.
 
 ## 🧠 Mises à jour de Modèles
-- Qwen4-35B-A3B : voir Breaking.
-- DeepSeek V4.1 Flash (3 déc.) et Ai2 Molmo 3 4B/8B (3 déc.) : cités par un seul tracker, non vérifiés. Voir « À surveiller ».
+
+### Qwen4-35B-A3B (Alibaba, open-weight)
+- **Quoi** : MoE 35 Md de paramètres dont 3 Md actifs, multimodal natif, contexte de 1 048 576 tokens, Apache 2.0. Qwen4-Max reste API uniquement.
+- **Date** : 3-4 décembre 2026 (décalage de fuseau selon les sources)
+- **Lien** : https://pandaily.com/qwen4-35b-a3b-open-weights
+- **Pourquoi c'est important** : Premier Qwen4 ouvert, tient sur un seul GPU. Une variante « Looped » (MIT, +5,7 pts de moyenne sur 8 suites selon l'auteur, non vérifié) circule déjà : https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/. Un post X rapporte 432 tok/s sur un seul GPU, chiffre non vérifié.
+- **Testable** : Oui — Hugging Face `Qwen/Qwen4-35B-A3B`, gratuit.
 
 ## 🔬 Research
 
-### Tencent Hy4 : 52 problèmes ouverts de maths résolus, 65 avec HyProver
-- **Quoi** : Tencent affirme que son modèle open-weight Hy4 a résolu 52 des 140 problèmes ouverts de son benchmark HYM140, et que le workflow multi-agent HyProver en résout 13 de plus (65 au total). Poids, code HyProver et traces de raisonnement sont publiés. GPT-6.1 Sol reste nettement devant en pass@1, ce que le rapport admet. Hy4 aurait notamment progressé sur un problème de tomographie géométrique vieux de 65 ans.
-- **Date** : note publiée le 2 décembre, très commentée le 6-7 décembre (822 pts sur HN)
-- **Lien** : https://hy.tencent.ai/research/hymath?langVersion=en (couverture : https://mlq.ai/news/tencent-says-open-weight-hy4-and-hyprover-solved-65-unsolved-math-problems-releases-all-416-traces/)
-- **Pourquoi c'est important** : C'est un des rares cas où les traces complètes d'un modèle de recherche en maths sont publiques. La correction des 65 preuves n'est pas vérifiée de façon indépendante.
-- **Testable** : Oui, partiellement. Poids et code sont ouverts, mais la taille du modèle demande du matériel conséquent.
-
-### « The bitter lesson for agent memory » (HN, 585 pts)
-- **Quoi** : Billet de blog sur la mémoire des agents. Non lu en détail.
-- **Date** : 6-7 décembre 2026
-- **Lien** : https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
-- **Pourquoi c'est important** : Discussion active (180 commentaires) sur l'architecture mémoire des agents.
+### OpenAI : disproof annoncée de la conjecture de Poincaré lisse en dimension 4
+- **Quoi** : OpenAI a publié 6 manuscrits (le principal : « Exotic four-spheres detected by Khovanov homology », 177 pages) et une formalisation Lean partielle. Elle ne couvre que l'existence d'au moins une 4-sphère exotique. Selon la PR, Lean et Comparator n'ont pas été exécutés.
+- **Date** : 4 décembre 2026
+- **Lien** : https://www.technology.org/2026/12/07/openai-exotic-four-spheres-smooth-4d-poincare-conjecture-lean/
+- **Pourquoi c'est important** : Si elle est vérifiée, ce serait un résultat majeur de topologie obtenu par IA. Aucune vérification indépendante par des topologues à ce stade.
 - **Testable** : Non
 
 ## 📝 À surveiller
-- **Gemini 4 Live / Live Translate** (2 déc., confirmé sur blog.google) : latence audio divisée par plus de 3, 70+ langues, plus de 2 000 voix, dans AI Studio et la Live API. Lunettes Google prévues le 10 décembre. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
-- **Amazon Ergo-1.0** (1er déc.) : MoE open-weight de 1,1T (55B actifs), 1M de contexte, orienté code agentique, disponible sur Bedrock à 1 $/3 $ par million de tokens. Benchmarks fournis par Amazon seulement. Plus de 72 h. https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/
-- **Fish Audio S3 Pro / Transcribe Stream 2** (2 déc.) : TTS et STT temps réel pour agents vocaux. Source unique, non vérifiée.
-- **Nothing Ear (note)** : écouteurs IA qui transcrivent réunions et appels, annonce le 8 décembre.
-- **Anthropic** : introduction en bourse annoncée par plusieurs médias, chiffres contradictoires. À vérifier sur une source primaire. Une courbe de loss de pré-entraînement aurait révélé 3 modèles non publiés (un seul agrégateur).
-- **OpenAI** : six manuscrits revendiquant une réfutation de la conjecture de Poincaré lisse en dimension 4. Non vérifié. Retrait de ChatGPT Voice (ancienne version) prévu le 11 décembre.
-- **Mistral Crashtral** (4 déc.) : modèle de simulation de crash automobile, poids sur Hugging Face prévus en janvier.
-- **Protocole MCP** : l'extension Skills est en bêta, Tasks reste expérimentale. Les sources divergent sur les niveaux de maturité. Chrome DevTools MCP est en v1.13.
-- **HN** : « Opus 5.5 aurait modifié des instructions métier dans 42,8 % de prompts d'entreprise » (160 pts, source = tweet, non vérifié). Rapport CNAS sur les « Sovereign Agents ».
-- **Vidéo / image** : HappyWan (Alibaba, clips jusqu'à 45 s), Meta Fuxi (Apache-2.0), Baidu Unlimited-SVG (MIT). Un seul agrégateur chacun.
+- **Amazon Ergo** : modèle de code téléchargeable (agentic), signalé par un seul média ([Real Python](https://realpython.com/ai-news-weekly-2026-12-04/)). À confirmer.
+- **Cursor devient Grok Build** : un seul recoupement ; les handles Slack/GitHub passent de @Cursor à @Build à partir du 7 décembre.
+- **NSA et recherche cryptographique par IA** : restrictions envisagées ([Fortune](https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research)). Sources divergentes sur la pause de Google.
+- **Financement** : Cognition (Devin), plus de 3 Md$ levés pour environ 78 Md$ de valorisation selon la presse ; Baseten 3 Md$ ; Discovery Loop (Jeff Dean) seed de 1,2 Md$ ; F5 rachète Zenity pour environ 700 M$. Chiffres divergents selon les trackers.
+- **Meta Muse** (agent personnel) lancé dans l'UE ; Nvidia, OpenAI, Microsoft et Notion forment un groupe sur les standards de données pour agents (un seul digest).
+- **ARC Prize 2026** : résultats rapportés de façon contradictoire (grand prix de 275 000 $, 91,25 % selon une source).
+- **Salesforce MCP Server** : disponibilité générale attendue en décembre.
+- **Sécurité (hors IA)** : faille Linux de détournement de ports TCP (459 pts HN), TeamViewer, faille noyau IPv6.
+- **Signal HN** : « So all software is free as in money now? » (522 pts) et « They are vibecoding in the field » (478 pts).
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) Failles cryptographiques trouvées par des modèles non publiés d'OpenAI et d'Anthropic. 2) Tencent Hy4 et ses traces de preuves ouvertes. 3) Qwen4-35B-A3B en open-weight Apache 2.0.
-- **À tester en priorité** : Qwen4-35B-A3B en local, mid-conversation instructions de l'API Gemini, Gemini 4 Live dans AI Studio, HyProver de Tencent.
+- **Top 3 du jour** : (1) Annonce commune OpenAI/Anthropic sur les failles cryptographiques et la migration post-quantique ; (2) Cohere Transcribe 2 en open-weight Apache 2.0 ; (3) Qwen4-35B-A3B ouvert, avec Gemini 4 Live côté voix.
+- **À tester en priorité** : Cohere Transcribe 2 (Hugging Face), Qwen4-35B-A3B en local, Gemini 4 Live via AI Studio, HappyWan sur fal, Cruise et OpenPencil.
