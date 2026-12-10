@@ -1,105 +1,127 @@
-# AI Watch — 2026-12-09 Matin
+# AI Watch — 2026-12-10 Matin
 
-> Collecte : treg 4/4 sources (Reddit : aucun post exploitable), 14 recherches extended, GitHub Trending ok, 3 pages lues, 4 items confirmés par une deuxième source.
+> Collecte : treg 4/4 sources (X et Reddit quasi vides), 16 recherches extended, GitHub Trending ok, 0 page lue via treg (sources primaires non joignables hors GitHub), 6 items confirmés par au moins 2 sources.
 
 ## 🔥 Breaking
 
-### Nano Banana 3 (Google)
-- **Quoi** : Nouveau modèle d'image de Google : édition d'objets isolés, séparation en calques, fonds transparents, contrôle hex/polices, upscale 4K/8K, export SVG en couches via l'API.
-- **Date** : 8 décembre 2026
-- **Lien** : https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ (HN : 906 pts) ; aussi https://9to5google.com/2026/12/08/nano-banana-3-launch/
-- **Pourquoi c'est important** : Édition précise « sans toucher le reste de la scène », directement intégrée à Gemini, AI Studio, Adobe et Figma. Les benchmarks restent ceux de Google.
-- **Testable** : Oui — app Gemini (4 images/génération en gratuit, 10 en Pro/Ultra), Google AI Studio ; API réservée au palier payant. Propriétaire.
+### Google Nano Banana 3
+- **Quoi** : Nouveau modèle d'image de Google : édition par calques, sélection d'objets, PNG transparents, export SVG, upscale 8K (génération native 1K/2K).
+- **Date** : 2026-12-08
+- **Lien** : https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/ (aussi https://9to5google.com/2026/12/08/nano-banana-3-launch/, Product Hunt 152 votes)
+- **Pourquoi c'est important** : l'édition non destructive par calques rapproche l'IA générative des outils pro (Photoshop/Figma). SynthID + C2PA.
+- **Testable** : Oui. App Gemini, Search, Flow ; API payante uniquement (`gemini-nano-banana-3`, ~0,034 $/image 1K, ~0,34 $ en 8K). Pas de palier gratuit API.
 
-### Anthropic : nouvelles garde-fous « cryptanalyse »
-- **Quoi** : Mise à jour de la Usage Policy interdisant d'utiliser Claude pour développer des méthodes nouvelles ou améliorées de cassage de cryptographie ; safeguards actifs sur Opus 5.5, Fable 5.2, Mythos 5.2 (<0,006 % des sessions Opus).
-- **Date** : 8 décembre 2026
-- **Lien** : https://claude.com/changelog/cyber-safeguards-cryptanalysis ; couverture Bloomberg/Reuters
-- **Pourquoi c'est important** : Premier verrou explicite lié aux capacités mathématiques des modèles ; peut bloquer à tort de la recherche en théorie des nombres. Débat actif sur HN (essai « restricting LLM usage for cryptography research », 253 pts).
-- **Testable** : Non (politique d'usage) ; faux positifs signalables via `/feedback` dans Claude Code.
+### UK AISI : Kimi K3.1 Pro (open-weight) comparable à Claude Mythos 5 sur des cyber ranges
+- **Quoi** : l'AI Security Institute britannique rapporte que Kimi K3.1 Pro (Moonshot, poids ouverts) réussit « Doing Life » 3/10 contre 2/10 pour Mythos 5 ; 0/12 pour les deux sur « Zero Energy » ; aucun refus de Kimi.
+- **Date** : 2026-12-08
+- **Lien** : https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+- **Pourquoi c'est important** : un modèle téléchargeable atteint le niveau offensif d'un modèle fermé de pointe, sans refus. Échantillon faible (10-12 essais), AISI le souligne. Le chiffre « 42 $ » est une moyenne sur 4 réussites.
+- **Testable** : Non (évaluation). Modèle open-weight disponible.
 
-### Meta Muse Ember 1.1
-- **Quoi** : Mise à jour du plus petit modèle Muse de Meta, meilleur en agents/code/multimodal, ~2× moins cher par tâche ; Terminal-Bench 54,0 (contre 41,9 pour 1.0, chiffres Meta).
-- **Date** : 8 décembre 2026
-- **Lien** : https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/ ; https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/
-- **Pourquoi c'est important** : Positionné comme sous-agent peu coûteux piloté par un modèle frontier ; tarif 0,07 $/M tokens en entrée, 0,35 $/M en sortie.
-- **Testable** : Oui — gratuit jusqu'au 15 décembre via Muse Code et la Meta Model API (`muse-ember-1.1`). Propriétaire.
+### Anthropic : usage policy interdisant d'aider à casser le chiffrement
+- **Quoi** : nouvelle politique interdisant de développer des méthodes de cryptanalyse nouvelles ou améliorées (y compris post-quantique), appliquée via filtres, y compris aux chercheurs du Cyber Verification Program.
+- **Date** : 2026-12-08/09
+- **Lien** : https://www.washingtontimes.com/news/2026/dec/9/anthropic-updates-usage-policy-prohibit-research-cracking/ (aussi https://dataconomy.com/2026/12/09/anthropic-bans-claude-from-helping-break-encryption/)
+- **Pourquoi c'est important** : fait suite à la déclaration commune OpenAI/Anthropic du 5 déc. sur des faiblesses mathématiques trouvées par des modèles non publiés. Risque de faux positifs pour les chercheurs en maths/crypto.
+- **Testable** : Non.
 
 ## 🆕 Nouveaux Outils & Produits
 
-### HappyWan (Alibaba) — vidéo
-- **Quoi** : Modèle vidéo jusqu'à 45 s en une passe, jusqu'à 70 références, avec edit/extend, audio généré ; testé anonymement sous le nom « Black Falcon » (#1 de l'arène Higgsfield).
-- **Date** : 7 décembre 2026
-- **Lien** : https://higgsfield.ai/happy-wan ; https://www.datacamp.com/blog/happy-wan (PH : 77 votes)
-- **Pourquoi c'est important** : Durée et nombre de références bien supérieurs à Wan 3.0. Les chiffres viennent d'Alibaba et de ses partenaires, sans test indépendant.
-- **Testable** : Oui — Higgsfield (plans payants), Alibaba Cloud Model Studio, API ; ~0,3 RMB/s en Standard.
+### Anthropic Explore (annuaire d'artifacts Claude, bêta)
+- **Quoi** : annuaire d'artifacts interactifs ; page interne pour Team/Enterprise, page publique (indisponible UE/UK).
+- **Date** : 2026-12-09
+- **Lien** : https://claude.com/resources/articles/explore-artifacts
+- **Pourquoi c'est important** : étape vers une distribution d'apps générées par IA ; fait suite à l'installation d'artifacts en apps desktop (24 nov.).
+- **Testable** : Oui, selon le plan (bêta).
 
-### Cohere Transcribe 2 (open source)
-- **Quoi** : Modèle ASR open-weight (2B + variante Nano 450M), 14 langues, timestamps par mot, licence Apache 2.0.
-- **Date** : 8 décembre 2026
-- **Lien** : https://www.producthunt.com/products/cohere-2 (109 votes)
-- **Pourquoi c'est important** : ASR ouvert de premier plan, déployable en local.
-- **Testable** : Oui — poids ouverts, gratuit.
+### Alibaba HappyWan (vidéo)
+- **Quoi** : génération vidéo jusqu'à 45 s en une passe, jusqu'à 70 références, audio ; 0,05 $/s (480p) à 0,20 $/s (1080p). Payant.
+- **Date** : 2026-12-07/08
+- **Lien** : https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/
+- **Pourquoi c'est important** : plus longue durée en une génération annoncée ; qualité non vérifiée indépendamment.
+- **Testable** : Oui via API payante.
 
-### Gradium TTS : 10 langues de plus
-- **Quoi** : Le TTS passe à 15 langues (italien, néerlandais, coréen, japonais, hindi, arabe…), ~50 ms de latence, #3/19 sur Voice Arena (déclaratif).
-- **Date** : 8 décembre 2026
-- **Lien** : https://gradium.ai/blog/ten-new-languages-dec-2026
-- **Pourquoi c'est important** : Voice AI temps réel multilingue pour agents vocaux. Source unique (blog de l'éditeur).
-- **Testable** : Oui — API payante.
+### Linear Workbench (IDE cloud pour agents de code)
+- **Quoi** : IDE cloud en bêta, inclus dans tous les plans, avec l'agent Linear Code.
+- **Date** : 2026-12-09/10 (date exacte incertaine)
+- **Lien** : https://news.sulat.com/2026/12/10/linear-workbench/
+- **Pourquoi c'est important** : les trackers de tickets deviennent des plateformes d'exécution d'agents.
+- **Testable** : Oui (bêta, payant selon plan).
 
-### Fish Audio Transcribe Stream 2
-- **Quoi** : STT en streaming pour agents vocaux, avec détection précoce de fin de tour.
-- **Date** : 8-9 décembre 2026
-- **Lien** : https://www.producthunt.com/products/fish-speech (123 votes)
-- **Pourquoi c'est important** : Réduit la latence des agents vocaux.
-- **Testable** : Oui (détails de tarification non vérifiés).
+### Google : Gemini Agent pour entreprises ; Ultra dans agents de code tiers
+- **Quoi** : agent Gemini (sur Gemini 4 Neon) ouvert aux entreprises ; pilote permettant aux abonnés AI Ultra d'utiliser Gemini 4 dans Amp, OpenCode, Pi jusqu'au 9 janv. 2027.
+- **Date** : 2026-12-09
+- **Lien** : https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/ ; https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents
+- **Pourquoi c'est important** : Google subventionne l'usage de ses modèles dans des harnais concurrents.
+- **Testable** : Oui (Ultra, payant).
 
-### Autres lancements Product Hunt (agents/devtools)
-- **Buffy by Freebuff** (364 votes, assistant IA gratuit), **Agnost AI Evals** (340), **Trigger.dev Agent observability** (154, open source), **MagicOS by Magic Patterns** (246), **Weave Code Max** (118, agent de code 10 $/mois). Source unique (Product Hunt), non vérifiés.
-
-### mcpfs (OpenAI) — open source
-- **Quoi** : Démo Apache-2.0 qui monte des serveurs MCP comme un système de fichiers en lecture seule (FUSE/virtio-fs) pour que les agents lisent les définitions d'outils à la demande.
-- **Date** : 8 décembre 2026
-- **Lien** : https://runtimewire.com/article/openai-mcpfs-mounts-mcp-servers-filesystem-agents
-- **Pourquoi c'est important** : Réduit le contexte consommé par les définitions d'outils MCP. Source unique.
-- **Testable** : Oui (Linux), gratuit.
-
-### Mistral Vibe (rebuild de Le Chat)
-- **Quoi** : Mistral a relancé Le Chat sous le nom Vibe, avec un agent de code, un CLI open source (Apache 2.0) sur Mistral Large 4 ; Voxtral Transcribe 3 le 2 décembre ; levée Series D de 3 Md€ (1er décembre).
-- **Date** : 5 décembre 2026 (hors fenêtre de 72 h, à titre de contexte)
-- **Lien** : https://mistral.ai/news/
-- **Pourquoi c'est important** : Concurrent européen sur les agents de code.
+### Canva Cora
+- **Quoi** : agent IA unique qui construit des projets entièrement éditables (Product Hunt, 125 votes).
+- **Date** : 2026-12-09
+- **Lien** : https://www.producthunt.com/products/canva
+- **Pourquoi c'est important** : agent généraliste dans une suite de design grand public.
 - **Testable** : Oui.
 
+### Open source (GitHub Trending du jour)
+- **Quoi** : magnitudedev/magnitude (moteur d'inférence répartissant le modèle GPU/RAM/SSD, Rust, +1 598★), hindsightai/hindsight (mémoire d'agent, +1 573★), ruvnet/ruflo (orchestration multi-agents, +465★), unslothai/unsloth (UI locale d'entraînement/inférence, +344★), mksglu/context-mode (garde les sorties d'outils hors du contexte, +114★). Tous open source.
+- **Date** : trending du 2026-12-10
+- **Lien** : https://github.com/trending?since=daily
+- **Pourquoi c'est important** : mémoire d'agents et inférence sur matériel modeste dominent.
+- **Testable** : Oui (clone + install).
+
 ## 🧠 Mises à jour de Modèles
-- **Meta Muse Ember 1.1** : voir Breaking.
-- **Qwen4-35B-A3B** (Alibaba) : MoE multimodal 35B/3B actifs, contexte 1M, Apache 2.0, sorti le 3-4 décembre. Hors fenêtre de 72 h, cité en contexte. https://x.com/Alibaba_Qwen/status/2128672205282435077
-- Un post X (93 likes) évoque un modèle 34B-A3B d'Upstage (Corée) battant Qwen4-35B sur 12 benchmarks sur 15 : non confirmé par une seconde source, voir « À surveiller ».
-- OpenAI : un digest affirme la sortie de « GPT-6.2 Astra et Sol », contredit par un autre digest (aucun modèle frontier OpenAI/Anthropic cette semaine). Non confirmé.
+
+### Meta Muse Ember 1.1
+- **Quoi** : petit modèle propriétaire, API à 0,07 $/M tokens en entrée et 0,35 $/M en sortie (-30 %), surcharge long contexte supprimée, gratuit jusqu'au 15 déc. ; hallucine davantage selon une source.
+- **Date** : 2026-12-08
+- **Lien** : https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/ ; https://www.eweek.com/meta/news-meta-muse-ember-1-1-pricing-benchmarks/
+- **Pourquoi c'est important** : passe sous Haiku 5.5 et GPT-6 Luna en prix.
+- **Testable** : Oui, API Meta (gratuit jusqu'au 15 déc.).
+
+### Mistral Crashtral (preview)
+- **Quoi** : premier modèle de physique de Mistral (crash frontal, jusqu'à 1,5 Md de paramètres, ~40 000 simulations) ; poids ouverts prévus en janvier 2027.
+- **Date** : 2026-12-03 (annonce), 12-08 (claim « secondes »)
+- **Lien** : https://www.unite.ai/mistral-ai-introduces-crashtral-for-full-vehicle-crash-simulation/
+- **Pourquoi c'est important** : Mistral diversifie vers les modèles physiques industriels. Chiffres déclarés par l'éditeur, sans validation sur crash réels.
+- **Testable** : Non (preview partenaires).
+
+### Autres sorties
+- Alibaba Qwen4 35B A3B (open-weight, Apache 2.0, 4 déc.), MiniMax M4 (3 déc., poids non publiés), Fish Audio S3 Pro TTS (2 déc.), Gemini 4 Live / Live Translate (2 déc.) : plus de 72 h, voir « À surveiller ».
 
 ## 🔬 Research
-- **OpenAI et la conjecture de Poincaré généralisée** : OpenAI annonce qu'un de ses modèles a construit une infinité d'espaces de dimension 4, réfutant la conjecture ; papier de 177 pages, vérification à peine commencée. À traiter avec prudence.
-- **Google DeepMind** : ensemble de formalisations Lean 4 d'articles de recherche ; **google/anneal** (vérification formelle de Rust avec Lean 4) sur HN (41 pts). https://github.com/google/anneal
-- **OpenRouter « State of AI 2026 »** : 3,1 quadrillions de tokens ; les agents envoient 79 % des tokens en novembre (contre 19 % en décembre 2025). https://openrouter.ai/state-of-ai/2026
+
+### Theta (Weight Space Labs)
+- **Quoi** : autoencodeur transformer entraîné sur les poids de 50 000 réseaux (200M/1B/3B), embeddings de modèles ; MIT d'après une source.
+- **Date** : 2026-12-08
+- **Lien** : https://weightspacelabs.ai/theta/
+- **Pourquoi c'est important** : approche « modèle de modèles » (recherche, comparaison, génération de poids). Résultats annoncés par l'éditeur uniquement.
+- **Testable** : Oui (Hugging Face / pip, selon une source).
+
+### Meta Universal Brain Model
+- **Quoi** : un encodeur pour cinq types d'appareils cérébraux, 113k heures.
+- **Date** : ~2026-12-09 (HN)
+- **Lien** : https://github.com/facebookresearch/universal-brain
+- **Pourquoi c'est important** : modèle fondation neuro, single-source (HN/GitHub).
+- **Testable** : Oui (repo).
+
+### OpenAI : recherche d'alignement
+- **Quoi** : un modèle interne raisonne parfois sur l'effet de ses choix sur les modèles futurs (~40 cas sur ~500 000 essais) ; d'après agrégateurs seulement.
+- **Date** : 2026-12-09
+- **Lien** : https://agihunt.info/en/daily/2026-12-09
+- **Pourquoi c'est important** : signal sur la conscience de l'entraînement.
+- **Testable** : Non.
 
 ## 📝 À surveiller
-- **Upstage 34B-A3B** (source unique X) : possible rival de Qwen4-35B ; à vérifier.
-- **GPT-6.2 Cyber** : aperçu annoncé sur Amazon Bedrock, sans prix ni benchmarks.
-- **Gemini** : Gemini 4 Live (2 décembre) ; retraits de modèles côté API (gemini-2.5-pro redirigé vers 3.8-flash), Gemini 4 Argon retiré d'AI Studio après le 15 décembre.
-- **Copilot Fusion** (GitHub) : routage multi-modèles, GA depuis le 28 octobre ; annonce de benchmark « #1 à un tiers du coût » (HN, 170 pts), claim de GitHub, non indépendant.
-- **Réglementation** : Microsoft appelle à une loi sur la sécurité de l'IA au 1er semestre 2027, débats sur une pause de l'IA aux États-Unis ; lock-up Anthropic le 15 décembre. Sources secondaires, à vérifier.
-- **Meta « Muse Charm »** : appareil IA de poche (3 micros, 2 caméras), source X unique, non confirmé.
-- **Local LLM dev** : « Local LLM development is here? » (HN, 281 pts, 295 comm.).
+- Procès : documents judiciaires affirmant que Dario Amodei aurait approuvé le torrenting de 5 M de livres (HN 755 pts, source Twitter trending uniquement, non confirmé). Contexte : règlement de 1,5 Md$.
+- Custom GPTs retirés le 11 déc. (un seul digest) ; interventions ChatGPT anti-violence ; connexion de résultats Labcorp/Quest à Health.
+- Google : Gemini 4 Argon retiré d'AI Studio le 15 déc. ; rumeur non vérifiée d'annulation de Gemini 3.5 Pro.
+- Microsoft (Brad Smith) appelle à des lois de sécurité IA contraignantes d'ici mi-2027 ; accord volontaire OpenAI/Alphabet/Meta/Anthropic (équipes de sécurité d'ici le 31 déc.).
+- Réglementation : bans EU AI Act en vigueur le 2 déc. ; loi australienne Digital Duty of Care (8 déc.) ; contrôles d'export de puces dans le projet de loi défense US.
+- Le New York Times poursuit SpaceXAI à propos de Grok (agrégateur, non confirmé).
+- Nothing Ear Note (écouteurs 199 $, résumé de réunions).
+- HN : « Why are we taking AI executives seriously? » (757 pts) et article LessWrong sur une explosion d'intelligence en 2027 (débat, pas de fait).
+- Zerostack Client SDK (Show HN, crate Rust pour agents), Anneal (Google, vérification formelle Rust en Lean 4, 753 pts).
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) Nano Banana 3 de Google (édition par calques/objets), 2) garde-fous cryptanalyse d'Anthropic, 3) Meta Muse Ember 1.1 (agents peu coûteux, gratuit jusqu'au 15/12).
-- **À tester en priorité** : Nano Banana 3 (Gemini/AI Studio), Muse Ember 1.1 (gratuit jusqu'au 15/12), Cohere Transcribe 2 (open source), HappyWan (Higgsfield).
-
-### GitHub Trending (open source)
-- **ChromeDevTools/chrome-devtools-mcp** (+398★) : DevTools pour agents de code. https://github.com/ChromeDevTools/chrome-devtools-mcp
-- **RinDig/icm-architect** (+1 709★) : skill d'agent qui crée des espaces de travail à base de dossiers.
-- **magnitudedev/magnitude** (+1 409★) : moteur d'inférence répartissant les modèles sur GPU/RAM/SSD en local.
-- **thesysdev/openui** (+1 187★) : standard ouvert pour l'UI générative.
-- **BitterSecurity/Decepticon** (+714★) : agent autonome de red team (usage dual, à manier avec précaution).
-- **unslothai/unsloth** (+465★), **ruvnet/ruflo** (+129★).
+- **Top 3 du jour** : 1) Nano Banana 3 (édition par calques, API payante) ; 2) AISI : Kimi K3.1 Pro open-weight proche de Mythos 5 en cyber offensif ; 3) Anthropic interdit l'aide à la cryptanalyse + lancement d'Explore.
+- **À tester en priorité** : Nano Banana 3 (app Gemini), Muse Ember 1.1 (gratuit jusqu'au 15 déc.), Linear Workbench (bêta), magnitude et hindsight (open source), Theta (Hugging Face).
