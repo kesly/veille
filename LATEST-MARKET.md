@@ -1,215 +1,215 @@
-# 🔥 Market Scan — 2026-12-09
+# 🔥 Market Scan — 2026-12-10
 
-> Collecte : treg 5/5 sources, 19 tests App Store (source apple ou treg ; 3 recherches en erreur Apple 403), 6 recherches extended, GitHub Trending ok, 0 page lue (read non lancé), 3 candidats creusés.
+> Collecte : treg 5/5 sources, 18 tests App Store (source apple, 2 via treg), 4 recherches extended (+ 2 premières recherches pondérées par treg), GitHub Trending ok, 0 page lue, 3 candidats creusés (fiches App Store). Reddit : flux vide ce jour.
 
 ## 📊 Résumé Exécutif
-- Apps au radar : 15 · creusées : 3 (Ditch, AntiqSnap, BitePal)
-- Mon pari : Pari #1 Planificateur de dettes sans frais par paiement (BUILD, 7.1/10)
-- Twist Lab : 17 twists testés, 10 BUILD, 4 À CREUSER, 3 ÉCARTÉS
+- Apps au radar : 15 · creusées : 3 (Whipp, CruiseSignal, Genius Fax)
+- Mon pari : Pari #1 Planificateur batch cooking sous budget (BUILD, 7.1/10)
+- Twist Lab : 15 twists testés, 7 BUILD, 7 À CREUSER, 1 ÉCARTÉ (+3 variantes de recherche)
 
 ## 🧭 Où l'argent se déplace
-| Niche (catégorie) | Mouvement | Demande Google US | Leaders et faiblesse | Part à prendre |
+| Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Remboursement de dettes (finance) | Ditch #15 ; Debt Payoff Planner & Tracker #74 ; Blaire nouveau→37 ; Fleur 75→53 ; Goodbudget 88→77 (9 j) | « pay off debt app » 720/mois, CPC 13,02 $ ; « debt payoff app » 590, 11,36 $ ; tendance stable | Ditch 4,8★ mais 1★ sur les frais ; Debt Snowball Planner sans MAJ depuis 1 326 j | **oui** : frais et leader abandonné |
-| Identification d'objets par photo (référence) | AntiqSnap #15 ; Curio #36 ; Relic 90→74 ; MyDex nouveau→86 ; Evo nouveau→87 (9 j) | « antique identifier app » 1 600, 3,21 $ ; tendance baissière sur 12 mois ; « coin identifier app » 8 100, 3,02 $ en baisse | AntiqSnap : 50 % de 1★ sur 100 avis, plaintes de facturation | **oui** : verre et poterie (5-7/10 places prenables) |
-| Calories par photo (santé) | BitePal 75→16 ; Noom 55→40 ; Foodvisor 77→62 ; Lifesum nouveau→98 (7 j) | « calorie counter app » 49 500, 3,27 $ ; « ai calorie tracker » 1 000, 4,41 $ en baisse | BitePal 4,7★, 30 pubs Meta ; marché US saturé (1/10 prenable) | **à creuser** : version française |
-| Scribe médical (médical) | Freed 29→16 ; Chartnote 74→23 ; EpiWatch 32→17 (9 j) | « hearing aid app » 2 900, 2,99 $ ; « seizure tracker app » 260 | Public clinicien, régulation | **non** : régulation médicale |
-| Scanners de cartes TCG (référence) | MyDex nouveau→86 ; Evo nouveau→87 ; PokeNotify 75→55 | « tcg card scanner » 4 400, 1,91 $, concurrence HIGH | Recherches portées par des marques déposées | **non** : marques |
-| Annulation et réclamations (finance) | Subpilot #21 ; Collect #17 ; Payout 60→45 | « subscription cancel app » 1 600, 11,19 $ | Déjà proposé 2 fois dans les rapports | **à creuser** : rien de nouveau |
-| Langues et accent (éducation, voix) | Parrot 96→66 (+131 notes/j) ; Talko 90→75 ; BoldVoice 99→81 | « learn spanish app » 27 100, 6,84 $ en forte baisse | Leaders installés (Speak, Pimsleur) | **non** : leaders solides |
+| Planification de repas sous budget (food) | 27 apps bougent en 9 j : Yuma nouveau→#33, Chow 76→#37, Zest 58→#40, Dishly 71→#34 ; Whipp #3, TapCook #3, NeatEat #4 | meal planner app 2 400/mois, CPC 5,38 $ ; budget meal planner 1 000, 2,84 $, tendance en hausse (dernier mois 2 400) ; meal prep planner CPC 13,37 $ | Whipp 4.72★ : 47 % des plaintes visibles sur l'essai facturé ; prix du panier faux | **oui** : 5/10 places prenables sur « budget meal planner », leaders jeunes et mal notés sur le prix |
+| Fax mobile (business/utilities) | 9 apps entrent ou montent en 9 j : Genius Fax 92→#74, ScanNow 96→#76, Send Faxes nouveau→#77, uFAX nouveau→#88 | fax app 4 400/mois, CPC 7,75 $ ; fax from phone 3 600, 8,87 $, en hausse (6 600 le dernier mois) ; free fax app 6 600 | Genius Fax 4.86★, 44 641 avis ; plaintes envois qui échouent et prix par page | **oui** : « fax no subscription » 8/10 prenables ; leaders sans MAJ (MetroFax 315 j) |
+| Prix croisière et vols (travel) | CruiseSignal nouveau→#61 ; Aoocat 42→#23 ; FlyBud 87→#67 ; Airclub #4, Going #12 | cruise price tracker 1 000/mois, 3,59 $, stable ; cheap flights app 2 400, 3,14 $ | CruiseSignal 4.36★ sur 58 avis, prix d'abonnement caché | **à creuser** : demande réelle mais petite, scraping des compagnies fragile |
+| Camping et RV (travel) | Harvest Hosts nouveau→#78, Campsite Tonight nouveau→#79, RV Parky nouveau→#81 | non testé (aucun mot-clé dans `demand`) | RV LIFE #13, 45 522 avis, 4.6★ | **à creuser** : saison creuse en hiver, demande non mesurée |
+| Prise de notes IA (productivity/utilities, vocal) | Owll nouveau→#84, Fieldy 56→#40, Minutes 76→#62 | ai note taker 22 200/mois, CPC 12,44 $, stable | Otter #17 (91 935 avis), Summary #19 | **non** : marché déjà plein de petites apps qui encaissent |
+| Calories et nutrition (health) | BitePal 39→#15 (+328 notes/j), Slim nouveau→#72, Noom 68→#37 | non testé | BitePal 4.7★, 61 562 avis | **à creuser** : déjà vu 2 fois dans les rapports précédents, voir Pari #3 de l'ancien scan |
+| Scanner, QR et nettoyage (utilities) | 6 apps nouvelles dans le top 100 : QR scanner #99, Cleaner #92, AllConvert #100 | fax scanner 140/mois seulement | leaders génériques | **non** : demande faible, apps jetables |
 
-Vitesse des notes citée : BitePal +282/j, Parrot +131/j, Gizmo +112/j.
+Bloc « Vitesse des notes » : BitePal +328 notes/j, Grok Bot +396, Cloaked +394, Knowunity +346 ; aucune app de planning de repas n'y figure (Whipp, TapCook trop récentes ou hors seuil).
+
 
 ## 🧪 Twist Lab
-**Ditch (finance)**
+**Whipp (food)**
 
-| Twist (type) | Idée | Recherche | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Aucun frais par paiement | no fee debt payoff | ✅ | 3/10 | ✅ Ditch #15 | BUILD | — |
-| Niche plus étroite | Méthode boule de neige | debt snowball | ✅ | 6/10 | ✅ #74 | BUILD | — |
-| Nouveau public | Couples | debt payoff couples | ✅ | 3/10 | ✅ Ditch #15 | BUILD | — |
-| Nouveau format | Planificateur seul | debt payoff planner | ✅ | 4/10 | ✅ #74 | BUILD | — |
-| Nouveau marché | Version française | rembourser dettes (FR) | ❌ | 9/10 | ❌ | ÉCARTÉ | Une seule app à 1 000 avis, aucune qui gagne |
+| Plainte n°1 corrigée | Plan sous budget avec essai honnête et prix affichés | budget meal planner (variante : grocery budget planner, À CREUSER) | ✅ 1 000/mois | ✅ 5/10 | ✅ Whipp #3, TapCook #3, NeatEat #4 | BUILD | — |
+| Niche plus étroite | Planificateur batch cooking (cuire 2 jours par semaine) | batch cooking planner | ✅ 6 apps ≥1 000 avis | ✅ 5/10 | ✅ NeatEat #4, Mob #37, Stashcook #35 | BUILD | — |
+| Nouveau format | Liste de courses d'abord, plan ensuite | meal plan grocery list | ✅ 8 apps ≥1 000 avis | ✅ 3/10 | ✅ NeatEat #4, Plan to Eat #13 | BUILD | — |
+| Nouveau marché (français) | Menus de la semaine petit budget en FR | fr: menu semaine budget | ❌ 2 apps ≥1 000 avis | ✅ 8/10 | ✅ Yuma FR #19 | À CREUSER | Yuma en FR et Jow (49 852 avis) tiennent la demande ; peu de volume |
+| Nouveau public | Étudiants | student meal planner | ✅ 10 apps ≥1 000 avis | ❌ 2/10 | ✅ mise #4, Potto #15 | À CREUSER | Leaders installés, 2 places prenables |
 
-**AntiqSnap (référence)**
+**CruiseSignal (travel)**
 
-| Twist (type) | Idée | Recherche | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Niche plus étroite | Verre ancien | glassware identifier | ✅ | 5/10 | ✅ Relic #65 | BUILD | — |
-| Niche plus étroite | Poterie et marques | pottery identifier | ✅ | 7/10 | ✅ Curio #36 | BUILD | — |
-| Plainte n°1 corrigée | Essai honnête, prix affiché | antique value scanner | ✅ | 6/10 | ✅ AntiqSnap #15 | BUILD | — |
-| Nouveau marché | Antiquités en français | antiquités identifier (FR) | ❌ | 9/10 | ✅ | À CREUSER | Demande trop faible (1 app à 1 000 avis) |
-| Nouveau public | Revendeurs | thrift store scanner | ❌ | 8/10 | ✅ ThriftAI #12 | À CREUSER | Volume Google nul, gros acteur en place |
-| Nouveau format | Valeur de porcelaine | vintage china value | ✅ | 3/10 | ❌ | À CREUSER | Seul Curio gagne, places prenables rares |
+| Plainte n°1 corrigée | Alerte baisse de prix, prix de l'abonnement visible avant | cruise price drop (variante : cruise price tracker, BUILD) | ✅ 7 apps ≥1 000 avis | ✅ 3/10 | ✅ CruiseSignal #61 | BUILD | — |
+| Nouveau public | Premiers croisiéristes : compte à rebours | cruise countdown | ✅ 6 apps ≥1 000 avis | ✅ 4/10 | ❌ aucune | À CREUSER | Aucune app qui gagne dans le top grossing |
+| Nouveau marché (français) | Croisières en France | fr: croisière prix | ❌ 0 app ≥1 000 avis | ✅ 10/10 | ❌ aucune | ÉCARTÉ | Aucune demande ni app qui gagne |
+| Niche plus étroite | Liste de valise croisière | cruise packing list | ✅ 14 800/mois | ✅ 3/10 | ❌ aucune | À CREUSER | Aucune app qui encaisse ; gratuit chez Virgin/Royal |
+| Nouveau format | Planificateur d'escales | shore excursion planner | ✅ 6 apps ≥1 000 avis | ✅ 4/10 | ❌ aucune | À CREUSER | Aucune app qui gagne ; données d'excursions à licencier |
 
-**BitePal (santé)**
+**Genius Fax (business)**
 
-| Twist (type) | Idée | Recherche | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau marché | Compteur de calories en français | compteur calories (FR) | ✅ | 3/10 | ✅ BitePal FR #15 | BUILD | — |
-| Nouveau marché | Scanner de repas en français | scanner repas photo (FR) | ✅ | 5/10 | ✅ Cal AI #9 | BUILD | — |
-| Plainte n°1 corrigée | Toutes les macros gratuites | photo calorie counter | ✅ | 5/10 | ✅ Cal AI #9 | BUILD | — |
-| Niche plus étroite | Journal IBS | ibs food diary | ✅ | 7/10 | ❌ | À CREUSER | Aucune app du top grossing |
-| Nouveau format | Macros sans abonnement | macro tracker no subscription | ✅ | 1/10 | ❌ | ÉCARTÉ | Leaders installés, une seule place prenable |
-| Niche large | Compteur de calories US | calorie counter | ✅ | 1/10 | ❌ | ÉCARTÉ | MyFitnessPal et Cal AI tiennent la recherche |
+| Plainte n°1 corrigée | Fax sans abonnement | fax no subscription | ✅ 8 apps ≥1 000 avis | ✅ 8/10 | ✅ Send Faxes #77 (319 avis) | BUILD | — |
+| Nouveau format | Paiement par fax, prix avant envoi | pay per fax (variante : send fax from iphone, BUILD) | ✅ 8 apps ≥1 000 avis | ✅ 7/10 | ✅ FAX from iPhone: Fax App #81, Genius #74 | BUILD | — |
+| Nouveau public | Preuve d'envoi lisible (médical, juridique) | fax receipt confirmation | ✅ 8 apps ≥1 000 avis | ✅ 6/10 | ✅ FaxFlow #33, Fax from iPhone - Send Docs #92 | BUILD | — |
+| Nouveau marché (français) | Envoyer un fax depuis l'iPhone en FR | fr: envoyer fax | ❌ 0 app ≥1 000 avis | ✅ 10/10 | ✅ 5 petites apps classées | À CREUSER | Demande FR faible |
+| Niche plus étroite | Fax + signature PDF | fax and sign pdf | ✅ 8 apps ≥1 000 avis | ✅ 3/10 | ❌ SignNow, gros acteurs seulement | À CREUSER | Signature déjà tenue par les gros |
 
-Trois recherches (protein tracker, fodmap tracker, pcos meal tracker) ont échoué (Apple 403) et sont hors tableau.
+15 twists testés : 7 BUILD, 7 À CREUSER, 1 ÉCARTÉ (18 recherches avec 3 variantes ; la variante « grocery budget planner » ne passe pas : 110 recherches Google/mois).
 
-**17 twists testés : 10 BUILD, 4 À CREUSER, 3 ÉCARTÉS**
 
 ## 🎯 Quoi builder
-### Pari #1 : Planificateur de dettes sans frais par paiement (déjà vu 1 fois : « sans liaison bancaire » ; nouveau : Ditch #15 lu avec avis, 4 recherches testées BUILD)
-- **L'idée** : pour les gens endettés par carte, un plan boule de neige ou avalanche à 29,99 $/an, sans frais par paiement, sans liaison bancaire. Twist sur Ditch : plainte n°1 corrigée (frais).
-- **Les 3 tests** : « no fee debt payoff » (Demande ✅, Classable 3/10, Argent Ditch #15) BUILD ; « debt snowball » (✅, 6/10, #74) BUILD ; « debt payoff couples » (✅, 3/10, Ditch #15) BUILD.
-- **Preuve d'argent** : [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) #15 finance ; [Debt Payoff Planner & Tracker](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715) #74 finance (7 456 avis, petite app).
-- **Le trou** : frais, 47 % des 1-2★ affichés de Ditch (« $1 service fee every time you make a payment ») ; Debt Snowball Planner sans MAJ depuis 1 326 j (fiche App Store). Demande : « pay off debt app » 720/mois, CPC 13,02 $, stable.
-- **Pièges** : aucune marque dans le nom ; finance : ne pas manipuler d'argent (sinon licence de transmetteur), donc planificateur seul ; abonnement clair (règles Apple) ; pas de données ni licence.
-- **Fiche App Store** : nom « Debt Snowball Planner » ; sous-titre « Pay off debt, no fees » ; mots-clés : `debt payoff,avalanche,credit card,payoff planner,budget,loan,interest,calculator,free`.
-- **Pourquoi Kyle** : dev full-stack, calculs simples, SaaS à prix plat, vendable seul.
-- **MVP** : saisie des dettes, plan boule de neige ou avalanche avec date de fin, rappels. 3 semaines.
-- **Argent** : paywall après l'affichage de la date libre de dettes (le moment d'espoir), 29,99 $/an.
-- **Acquisition** : TikTok « ma date de fin de dette » ; accroche à tester : « Ton plan de dette, zéro frais par paiement ».
-- **Test en 48 h** : landing + 100 $ de pubs ; go si 5 % laissent un email.
+### Pari #1 : Planificateur batch cooking sous budget (déjà vu : « menu à petit budget » 1 fois ; nouveau : twist batch cooking testé BUILD, plainte Whipp lue)
+- **L'idée** : pour les foyers qui cuisinent 1 à 2 jours par semaine, un plan de la semaine sous budget avec liste de courses et portions, 39,99 $/an, essai de 7 jours avec rappel. Twist sur Whipp : niche plus étroite (batch cooking) + essai honnête.
+- **Les 3 tests** : « batch cooking planner » : Demande ✅ (6 apps ≥1 000 avis), Classable ✅ (5/10 prenables), Argent ✅ (NeatEat #4, Mob #37, Stashcook #35), BUILD. Recherche voisine « budget meal planner » : ✅ 1 000/mois, 5/10, Whipp/TapCook/NeatEat, BUILD.
+- **Preuve d'argent** : [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) #3 food (9 913 avis ; $50K MRR selon un blog, estimation) ; [NeatEat](https://apps.apple.com/us/app/neateat-recipes-meal-planner/id6783742855) #4 food ($20K MRR, même source). Demande : meal prep planner 2 400/mois, CPC 13,37 $ ; budget meal planner en hausse (2 400 le dernier mois).
+- **Le trou** : sur Whipp, 17 % des 1-2★ visibles réclament de la variété et du batch cooking (« it only plans two meals for 3 people »), 47 % l'essai facturé, 23 % le prix du panier faux (litescrape, 84 avis, comptage manuel).
+- **Pièges** : aucune marque d'autrui dans le nom, ni « Whipp », ni « Mealime ». Apple : pas de conseils médicaux ni de régime ; abonnement : rappel d'essai exigé. Données : prix d'enseigne demandent une source (partir de fourchettes de panier, pas de scraping en MVP).
+- **Fiche App Store** : nom « Batch Cook Planner: Budget » ; sous-titre « Cook twice, eat all week » ; mots-clés `meal prep,weekly,grocery,list,freezer,leftovers,cheap,family,recipes,portion,dinner,lunch`.
+- **Pourquoi Kyle** : dev full-stack, il livre le backend de plan et le paywall seul, et vend aussi en français (« cuisine en lot », non testé en FR).
+- **MVP** : 1) plan de la semaine selon budget et jours de cuisine ; 2) liste de courses avec fourchette de prix ; 3) rappel d'essai par notification. 3 semaines.
+- **Argent** : paywall après le premier plan affiché (résultat visible avant l'essai), 39,99 $/an.
+- **Acquisition** : TikTok « 40 $ pour toute la semaine, 2 heures de cuisine ». Accroche : « Cuisine le dimanche, mange toute la semaine pour 45 $ ».
+- **Test en 48 h** : landing + vidéo TikTok ; go si 100 inscriptions à la liste d'attente, stop sous 30.
 
-### Pari #2 : Identifier de verre et poterie anciens, essai honnête
-- **L'idée** : pour héritiers et brocanteurs, identifier verre, poterie et porcelaine par photo, fourchette de ventes conclues, 24,99 $/an avec prix affiché avant la photo. Twist sur AntiqSnap : niche plus étroite et plainte n°1 corrigée.
-- **Les 3 tests** : « glassware identifier » (✅, 5/10, Relic #65) BUILD ; « pottery identifier » (✅, 7/10, Curio #36) BUILD ; « antique value scanner » (✅, 6/10, AntiqSnap #15) BUILD.
-- **Preuve d'argent** : [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) #15 référence ; [Relic](https://apps.apple.com/us/app/antique-identifier-relic/id6747602157) #65 référence (8 595 avis).
-- **Le trou** : essai piège, environ 73 % des 1★ affichés d'AntiqSnap (« Charged 39.99 plus tax immediately ») ; estimations fausses, 17 % (estimation de comptage). Demande « antique identifier app » 1 600/mois, CPC 3,21 $, en baisse.
-- **Pièges** : pas de marque (éviter noms de manufactures déposées dans les mots-clés) ; prix de ventes conclues exigent une source de données avec licence (eBay) : à vérifier ; pas de règle santé.
-- **Fiche App Store** : nom « Glass & Pottery ID » ; sous-titre « Identify marks and values » ; mots-clés : `glassware,pottery,porcelain,vintage,marks,thrift,antique,china,value,scanner`.
-- **Pourquoi Kyle** : vision par API, abonnement simple ; marché US vendu seul, sans voix.
-- **MVP** : photo, identification et fourchette, collection. 6 semaines.
-- **Argent** : paywall après la première identification gratuite, 24,99 $/an, prix affiché avant.
-- **Acquisition** : TikTok de trouvailles en brocante ; accroche : « Combien vaut ce verre ? Prix annoncé avant ta photo ».
-- **Test en 48 h** : vidéo TikTok + landing ; go si 3 % laissent un email.
+### Pari #2 : Fax à crédits, prix par page affiché avant l'envoi (déjà vu 3 fois ; nouveau : avis Genius Fax lus, 4 recherches BUILD dont « fax receipt confirmation »)
+- **L'idée** : pour qui doit faxer quelques fois par an (santé, immobilier, administration), envoi sans abonnement, prix affiché avant d'envoyer, preuve d'envoi lisible, packs de crédits à 4,99 $ (estimation). Twist sur Genius Fax : plainte n°1 corrigée.
+- **Les 3 tests** : « fax no subscription » : ✅ 8 apps ≥1 000 avis, ✅ 8/10, ✅ Send Faxes #77 (319 avis), BUILD ; « pay per fax » : ✅, ✅ 7/10, ✅ FAX from iPhone: Fax App #81, BUILD ; « fax receipt confirmation » : ✅, ✅ 6/10, ✅ FaxFlow #33, BUILD.
+- **Preuve d'argent** : [Genius Fax](https://apps.apple.com/us/app/genius-fax-faxing-app/id566504821) #74 business ; [Send Faxes](https://apps.apple.com/us/app/send-faxes-receive-doc-pdf/id6773997073) #77 utilities (319 avis) ; demande fax app 4 400/mois, CPC 7,75 $, fax from phone 3 600 en hausse.
+- **Le trou** : sur Genius Fax, 37 % des 1-2★ visibles : prix et crédits trompeurs (« $.99 per page after purchase of # ») ; 33 % l'envoi échoue après paiement.
+- **Pièges** : pas de marque dans le nom ; le coût par page de l'API fax doit laisser de la marge (à vérifier) ; Apple : achats in-app pour les crédits ; données médicales : rester un simple transport, ne pas stocker (HIPAA hors périmètre, à vérifier).
+- **Fiche App Store** : nom « Fax No Sub: Pay Per Page » ; sous-titre « Price shown before you send » ; mots-clés `send,receive,pdf,scan,document,proof,confirmation,medical,legal,number,credits,email`.
+- **Pourquoi Kyle** : API + paiements + SaaS, seul en 3 semaines.
+- **MVP** : 1) envoi PDF/photo avec total affiché ; 2) preuve d'envoi PDF lisible ; 3) crédits sans expiration. 3 semaines.
+- **Argent** : paywall au moment de l'envoi, avec le prix exact avant ; packs de crédits.
+- **Acquisition** : recherche App Store + SEO « fax from phone ». Accroche : « Le prix de ton fax, avant de l'envoyer. »
+- **Test en 48 h** : landing + pub Apple Search Ads à petit budget sur « fax no subscription » ; go si coût par installation sous 2 $, stop au-dessus de 5 $.
 
-### Pari #3 : Scanner de repas en français, toutes les macros gratuites
-- **L'idée** : pour francophones, compter les calories par photo avec macros gratuites, plan à 29,99 $/an. Twist sur BitePal : nouveau marché (FR) et plainte n°1 corrigée.
-- **Les 3 tests** : « compteur calories » FR (✅, 3/10, BitePal FR #15) BUILD ; « scanner repas photo » FR (✅, 5/10, Cal AI #9) BUILD ; « photo calorie counter » US (✅, 5/10, Cal AI #9) BUILD.
-- **Preuve d'argent** : [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) #16 santé ; [Foodvisor](https://apps.apple.com/us/app/foodvisor-ai-calorie-counter/id1064020872) #54 santé.
-- **Le trou** : macros derrière paywall (2 des 4 avis 1-2★, échantillon trop faible : estimation) ; BitePal a déjà une version FR, le trou est faible. Demande « calorie counter app » 49 500/mois, CPC 3,27 $.
-- **Pièges** : pas de marque ; Apple : pas de conseil médical ni de promesse de perte de poids ; base nutritionnelle à licencier (à vérifier).
-- **Fiche App Store** : nom « Calories Photo » ; sous-titre « Scanner de repas, macros » ; mots-clés : `compteur,calories,macros,repas,regime,nutrition,proteines,photo,minceur`.
-- **Pourquoi Kyle** : marché francophone, SaaS ; pas de voix.
-- **MVP** : photo, macros, journal. 8 semaines.
-- **Argent** : paywall après trois repas scannés, 29,99 $/an.
-- **Acquisition** : TikTok FR ; accroche : « Tes macros en photo, tout gratuit ».
-- **Test en 48 h** : landing FR + pub à 100 $ ; go si 5 % laissent un email.
+### Pari #3 : Alerte baisse de prix croisière, prix affiché d'abord
+- **L'idée** : pour les croisiéristes qui ont déjà réservé, alerte quand le tarif baisse, avec le prix de l'abonnement montré avant, 29,99 $/an (estimation). Twist sur CruiseSignal : plainte n°1 corrigée.
+- **Les 3 tests** : « cruise price drop » : ✅ 7 apps ≥1 000 avis, ✅ 3/10, ✅ CruiseSignal #61, BUILD ; « cruise price tracker » : ✅ 1 000/mois, ✅ 4/10, ✅ CruiseSignal #61, BUILD.
+- **Preuve d'argent** : une seule app classée : [CruiseSignal](https://apps.apple.com/us/app/cruisesignal-price-tracker/id6761544101) #61 travel (58 avis). Deuxième preuve : Airclub #4 travel ([lien](https://apps.apple.com/us/app/airclub-flight-deals/id6740247064), alertes de vols par abonnement, 19 311 avis). Preuve faible : une seule app de la niche exacte encaisse.
+- **Le trou** : prix caché avant l'abonnement et écran blanc : 2 avis sur 7 à 1★ (échantillon trop petit pour des parts).
+- **Pièges** : marques de compagnies interdites dans nom/mots-clés ; scraping contraire aux CGU possible ; prix par cabine non publics sans compte.
+- **Fiche App Store** : nom « Cruise Fare Watch » ; sous-titre « Price drops, cost shown first » ; mots-clés `booking,cabin,upgrade,refund,onboard,credit,sailing,deal,reprice,vacation,ship`.
+- **Pourquoi Kyle** : scraping/notifications, un seul développeur ; marché FR non testé (0 demande).
+- **MVP** : 1) saisie de la réservation ; 2) suivi quotidien et alerte ; 3) texte prêt à envoyer à l'agence. 5 semaines.
+- **Argent** : paywall avant le suivi, 29,99 $/an.
+- **Acquisition** : forums de croisière, Reddit. Accroche : « Ta croisière a baissé de 300 $ ? Réclame la différence. »
+- **Test en 48 h** : post Reddit + landing ; go si 50 inscriptions, stop sous 15.
 
-**Mon pari : #1 — Planificateur de dettes sans frais par paiement**, car il combine le meilleur verdict BUILD, le meilleur score (7,1) et un CPC de 13 $ qui prouve que des annonceurs paient ce client.
+**Mon pari : #1 — Planificateur batch cooking sous budget** : seul pari BUILD avec preuve d'argent forte (TapCook #3, NeatEat #4) et demande qui monte. Kyle décide.
+
 
 ## 🧮 Scorecard des paris
-| # | Pari | 📊 Marché (20 %) | ⚙️ Complexité (15 %) | ⏱️ Mise en marché (15 %) | 🏟️ Concurrence (15 %) | 💰 Revenu (20 %) | 🧑‍💻 Fit Kyle (15 %) | Score | 3 traits | Verdict |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Planificateur de dettes | 7 | 8 | 8 | 6 | 6 | 8 | **7,1** | 1 | BUILD |
-| 2 | Verre et poterie | 6 | 7 | 7 | 5 | 7 | 7 | **6,5** | 2 | BUILD |
-| 3 | Calories FR | 8 | 5 | 6 | 4 | 6 | 6 | **5,95** | 2 | BUILD |
+| Pari | Verdict | 📊 Marché (20) | ⚙️ Complexité (15) | ⏱️ TTM (15) | 🏟️ Concurrence (15) | 💰 Revenu (20) | 🧑‍💻 Fit Kyle (15) | Score | 3 traits |
+|---|---|---|---|---|---|---|---|---|---|
+| #1 Batch cooking sous budget | BUILD | 8 | 7 | 7 | 5 | 8 | 7 | **7.1** | 1 |
+| #2 Fax prix affiché | BUILD | 7 | 6 | 7 | 4 | 6 | 7 | **6.2** | 1 |
+| #3 Prix croisière | BUILD | 5 | 5 | 6 | 7 | 5 | 6 | **5.6** | 1 |
 
-Concurrence appuyée sur les places prenables : dettes 3 à 6/10, verre 5/10, calories FR 3 à 5/10.
+Scores honnêtes : #3 repose sur une seule app classée avec 58 avis. Les trois paris passent les 3 tests mais sont classés par score, qui ne donne pas de second verdict. Les scores sont des estimations.
 
-## 💰 Unit Economics — Pari #1 : Planificateur de dettes sans frais par paiement
-Comparables : Ditch (79,99 $/an), Debt Payoff Planner & Tracker. Tous les chiffres sont des **estimations**, sans source directe.
 
-| Indicateur | Estimation |
-|---|---|
-| Users payants en année 2 | 3 000 |
-| ARPU | 29,99 $/an |
-| ARR | environ 90 K$ |
-| CAC | 25 $ (CPC 11-13 $, 2 clics par essai) |
-| LTV | environ 45 $ (rétention 18 mois) |
-| LTV/CAC | 1,8 |
-| Payback | 10 mois |
-| Burn | environ 1 K$/mois (outils, pubs) |
-| Runway | illimité si Kyle travaille seul |
-| Rev/employé | 90 K$ (1 personne) |
-| Rule of 40 | non applicable (croissance non mesurée) |
+## 💰 Unit Economics — Pari #1 : Planificateur batch cooking sous budget
+Toutes les valeurs sont des estimations à partir de TapCook et NeatEat (blog d'agence, non vérifié) ; non sourcées par Crunchbase/Tracxn/SimilarWeb (non consultés).
 
-**Verdict 🟡** : LTV/CAC faible via pubs payantes ; viable seulement avec acquisition organique (TikTok, SEO). Sources non consultées (Crunchbase, Tracxn, SimilarWeb).
+- ARR visé à 12 mois : 120 K$ (estimation, 10K$ MRR) ; ARPU : 30 $/an après remboursements ; users payants : 4 000
+- CAC : 6 $ (TikTok organique + Apple Search Ads) ; LTV : 55 $ (rétention 1,8 an) ; LTV/CAC : 9 ; payback : 3 mois
+- Burn : 500 $/mois (hébergement, LLM) ; runway : illimité si autofinancé ; Rev/employee : 120 K$ (1 personne) ; Rule of 40 : non applicable à ce stade
+- Verdict santé : 🟡 (marge saine, mais trial et rétention hebdo non prouvés)
+
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) | #15 finance, 5 527 avis | 1 181 j | Paiements de dette automatiques, 79,99 $/an ou 12,99 $/mois (fiche) | Frais de 1 $ par paiement en plus de l'abonnement |
-| [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) | #15 référence, 31 565 avis | 419 j | Identification d'antiquités, essai puis abonnement | Piège de l'essai, estimations fausses |
-| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | #16 santé (75→16), 30 pubs Meta | 911 j | Calories par photo, mascotte, 23,99 $/an | Macros derrière paywall |
-| [Curio](https://apps.apple.com/us/app/curio-antique-identifier/id6520380757) | #36 référence, 18 046 avis | 869 j | Identification d'antiquités | Même trou qu'AntiqSnap |
-| [Collectr](https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248) | #7 référence, 71 891 avis | n/d | Collection et prix de cartes TCG | Marques déposées : écarté |
-| [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) | #21 finance, 7 180 avis | n/d | Annulation d'abonnements | Déjà proposé 2 fois |
-| [Settlemate](https://apps.apple.com/us/app/settlemate-claim-savings/id6737785495) | #12 finance, 76 230 avis | n/d | Recours collectifs à réclamer | Déjà proposé 2 fois |
-| Blaire: Budget & Savings Goals | nouveau→#37 finance, 220 avis (treg) | n/d | Budget et objectifs d'épargne | Jeune, peu d'avis |
-| [Ascension: Catholic Bible](https://apps.apple.com/us/app/ascension-catholic-bible/id1660909501) | #1 référence, 93 496 avis | n/d | Bible catholique guidée | Marché fort, déjà vu (neuvaines) |
-| [Huckleberry](https://apps.apple.com/us/app/huckleberry-baby-tracker/id1169136078) | #1 médical, 80 315 avis | n/d | Suivi du sommeil du bébé | Grand acteur |
-| Knowunity: AI Study & Homework | +337 notes/j, éducation #89 (treg) | n/d | Aide aux devoirs par IA | Piste non testée |
-| SoundBoost | 37,1 K$ MRR déclaré | n/d | Mastering de musique par IA | Abonnement annuel, pubs Google |
-| Livity | « 1 M$+ » déclaré | n/d | Suivi d'entraînement | Trop vague |
-| Portefeuille de tsuzuki817 | 3 527 $ en novembre déclaré | n/d | Apps indie multiples | Preuve que le petit revenu existe |
-| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | #26 productivité | n/d | Dictée vocale | Voix : marché occupé |
+| [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) | #3 food, 9 913 avis ; $50K MRR (blog, estimation) | 145 j | Plans repas petit budget, abonnement (prix non lu) | Pivot recettes → budget : le pivot a payé |
+| [NeatEat](https://apps.apple.com/us/app/neateat-recipes-meal-planner/id6783742855) | #4 food, 1 849 avis ; $20K MRR (blog, estimation) | 145 j | Recettes + planner, abonnement | Créateurs TikTok comme canal |
+| [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199) | #3 food, 1 641 avis | 180 j | Plan hebdo sous budget + liste chiffrée | Essai mal compris, prix faux |
+| [mise](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) | #4 food, 6 609 avis | 182 j | Planificateur de repas | Même niche, à surveiller |
+| [Genius Fax](https://apps.apple.com/us/app/genius-fax-faxing-app/id566504821) | #74 business, 44 641 avis | 13 ans | Fax par crédits ou abonnement dès 3,49 $/mois | Envois qui échouent, prix caché |
+| [Send Faxes](https://apps.apple.com/us/app/send-faxes-receive-doc-pdf/id6773997073) | #77 utilities, 319 avis, nouveau | 170 j | Fax envoi/réception | Petite app qui entre au classement |
+| [CruiseSignal](https://apps.apple.com/us/app/cruisesignal-price-tracker/id6761544101) | #61 travel, 58 avis | 197 j | Alertes de baisse de prix après réservation | Prix de l'abonnement caché |
+| [Airclub](https://apps.apple.com/us/app/airclub-flight-deals/id6740247064) | #4 travel, 19 311 avis | — | Offres de vols par abonnement | Concurrent direct de Going (#12) |
+| FlyBud | #67 travel, 48 avis, 87→67 | — | Vols et turbulences (offre non lue) | — |
+| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | #15 health, 39→15, +328 notes/j | — | Suivi de calories par photo | Vitesse de notes forte |
+| [STNDRD Workout](https://apps.apple.com/us/app/stndrd-workout-fitness-plans/id1573298047) | #11 health, 26→11, 5 111 avis | — | Plans d'entraînement | — |
+| Knowunity | #89 education, +346 notes/j | — | Aide aux devoirs IA | Quiz/flashcards saturé |
+| Parrot: Learn Spanish | #66 education, 91→66 | — | Cours d'espagnol (vocal) | — |
+| Cloaked | #79 productivity, +394 notes/j | — | Identité jetable (email, numéro) | Hors portée : marque déjà solide |
+| SoundBoost | $37.1K MRR déclaré, 3 078 abonnés | 2026 | Masterisation audio IA, 48 pubs Google | Pas iOS d'abord ; déclaré non vérifié |
 
-Revenus déclarés : 3 (SoundBoost, Livity, tsuzuki817). Top grossing : 11 apps. Catégories : finance, référence, santé, médical, éducation, musique, productivité. Voix : 1 app.
+Variété : 7 catégories (food, business, utilities, travel, health, education, productivity, musique) ; 1 app vocale (Parrot) ; 4 revenus déclarés ou estimés (TapCook, NeatEat, SoundBoost + blog).
+
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (déclaré, non vérifié)
-- Portefeuille d'apps indie de tsuzuki817 : 3 527 $ en novembre 2026 (App Store 2 500 $, Google Play 259 $, AdMob 767 $), 2026-12-08, [post](https://x.com/tsuzuki817/status/2130094617475658005).
-- SoundBoost (musique IA) : 37,1 K$ de MRR, 3 078 abonnés, 2026-12-07, [post](https://x.com/alphaw0ng/status/2129795345576333737).
-- Livity (suivi d'entraînement) : « 1 M$+ de revenu » cumulé, 2026-12-07, [post](https://x.com/mmartynasn/status/2129836808502755575).
-- Écartés : posts sans produit nommé (4 134 $ de MRR en 43 jours, 50 K$/mois, 5 K$ de MRR).
+**Revenus déclarés (déclaré, non vérifié)**
+- SoundBoost (masterisation audio IA) : $37.1K MRR, 3 078 abonnés, 7 déc. 2026 — [post X](https://x.com/alphaw0ng/status/2129795345576333737)
+- App iOS de niche sans audience : $4 134 MRR, 599 abonnés en 43 jours, 4 déc. 2026 (acquisition via Google et ChatGPT) — [post X](https://x.com/brandonholt94/status/2128910394311778329)
+- App « plus de 50K$ par mois » : Facebook, paywall dur, 8 déc. 2026 (produit non nommé, preuve faible) — [post X](https://x.com/simon_turkovic/status/2130332563155640470)
+- Portfolio indie de tsuzukit : $3 527 en novembre 2026 (App Store $2 500, AdMob $767) — [post X](https://x.com/tsuzuki817/status/2130094617475658005)
+- App d'un ado de 17 ans : 5K MRR après 2 mois, 5 déc. 2026 (produit non nommé) — [post X](https://x.com/therahulboro/status/2129082970929840515)
+- TapCook : $50K MRR, 100K téléchargements, sorti en juillet 2026 (source : blog d'agence, estimation) — [article](https://www.socialgrowthengineers.com/budget-meal-planner-app-hits-50k-mrr-in-3-months)
+- NeatEat : $20K MRR, 10K téléchargements/mois (même source, estimation) — [App Store](https://apps.apple.com/us/app/neateat-recipes-meal-planner/id6783742855)
 
-**App Store US** (un rang n'est pas un revenu)
-- #4 finance Copilot (31 302 avis) : suivi de budget, [lien](https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651).
-- #15 finance [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) (5 527 avis) : remboursement de dettes automatique.
-- #17 finance [Collect](https://apps.apple.com/us/app/collect-settlement-finder/id6752940187) (6 725 avis) : recherche de recours collectifs.
-- #21 finance [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) (7 180 avis) : annulation d'abonnements.
-- #15 référence [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) (31 565 avis) : identifie et estime des antiquités par photo.
-- #18 référence [WoodSense](https://apps.apple.com/us/app/woodsense-wood-plans-guides/id6754165620) (26 691 avis) : plans et identification du bois.
-- #16 santé [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) (61 172 avis) : comptage de calories par photo, mascotte.
-- #12 shopping ThriftAI (20 952 avis, classement du 2026-11-26) : valeur de revente par photo.
-- Mouvements : BitePal 75→16, Freed (scribe médical) 29→16, Chartnote 74→23, Blaire nouveau→37.
+**App Store US (rang ≠ revenu, hors jeux et grandes marques)**
+- #3 food_and_drink [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199), 1 641 avis : plan de repas du budget hebdo + liste de courses chiffrée.
+- #4 food_and_drink [NeatEat](https://apps.apple.com/us/app/neateat-recipes-meal-planner/id6783742855), 1 849 avis : recettes et planning.
+- #3 food_and_drink [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354), 9 913 avis : plans repas petit budget.
+- #61 travel [CruiseSignal](https://apps.apple.com/us/app/cruisesignal-price-tracker/id6761544101), 58 avis : surveille le prix d'une croisière déjà réservée.
+- #77 utilities [Send Faxes](https://apps.apple.com/us/app/send-faxes-receive-doc-pdf/id6773997073), 319 avis : fax envoi/réception.
+- #42 business Swoopa, 565 avis, 60→42 en 9 j : offre non vérifiée (à lire).
+- #23 travel Aoocat, 119 avis, 42→23 en 9 j, 3.3★ : offre non vérifiée.
+- #26 food_and_drink Farm To Table: Farmers Market, 149 avis, 41→26.
 
-**Jeunes apps qui gagnent déjà** (< 365 jours)
-- AntiqSnap, 419 j (limite), #15 référence : abonnement après essai.
-- MSK Sono: Ultrasound Guide, 182 j, #36 médical : guide d'échographie.
-- Hammer Elite, 190 j, #66 finance (3,36★ sur 78) : outil de trading.
-- Eko Vet+, 224 j, #32 médical : stéthoscope vétérinaire (matériel, à éviter).
-- PennyGuard, 40 j, #98 finance (1 avis) : trop tôt pour conclure.
-- **Places à prendre** (sans mise à jour > 180 j) : Debt Snowball - Payoff Planner (1 409 avis, MAJ il y a 1 326 j), Clerkie (2 838 avis, 1 118 j), VidEffect #94 utilities (456 j).
+**Jeunes apps qui gagnent déjà (< 365 j)**
+- Whipp (sortie 2026-06-12, 180 j) #3 food : planificateur sous budget.
+- mise (sortie 2026-06-10) #4 food : planificateur de repas.
+- Henry - Family Meal Planner (40 j) #81 food, 1 avis : planificateur famille.
+- Send Faxes: Receive Doc & PDF (170 j) #77 utilities.
+- CruiseSignal (197 j) #61 travel.
+- Pinora. (18 j) #85 travel, 1 avis : voyage (offre non vérifiée).
+- BakeryFlow (93 j) #97 food, 11 avis : commandes de pâtisserie maison.
+- Leaders sans MAJ > 180 j parmi les tests : Samsung Food (212 j, #62 food), Real Plans (260 j, #84 food), MetroFax (315 j), #FAX from iPhone: free sending (989 j).
 
-## 🔬 App creusée #1 : Ditch (finance)
-1. **Identification** : [Ditch Technologies](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208), sortie App Store 2023-09-14, MAJ 2026-12-01, finance, #15 top grossing, 5 527 avis 4,83★. Fondateurs : non trouvés. Propose un essai gratuit d'une semaine.
-2. **Proposition** : l'utilisateur paie sa dette avec l'arrondi de ses achats, sans y penser. Cible : Américains endettés par carte. Prix (fiche et avis) : 79,99 $/an ou 12,99 $/mois, plus 1 $ par paiement. Le site affiche aussi 3,99 $ et 9,99 $/mois (conflit entre sources).
-3. **Les 3 décisions** : onboarding long, bloqué par une demande de note avant d'accéder à l'app (avis) ; paywall avant la home, sans voir le résultat (avis) ; retour par les paiements automatiques quotidiens (estimation).
-4. **3 traits** : émotion pour une action ❌ (le soulagement vient tard) ; résultat visible en secondes ❌ (liaison de comptes d'abord) ; distribution intégrée ❌ (aucun partage relevé).
-5. **Ce qui manque** (100 avis US, source litescrape ; 32 en 1-2★, dont 30 affichés) : frais et prix, 47 % des 1-2★ affichés (« $1 service fee every time you make a payment ») ; paiements annulés ou support absent, 23 % (« Every payoff was reversed ») ; note obligatoire avant usage, 17 %. MAJ il y a 7 j.
-6. **Acquisition** : pubs Meta non trouvées. Autres canaux : non relevés.
-7. **Stack** (estimation) : mobile natif ou React Native, API de paiement Method (étude de cas [Method](https://methodfi.com/customers/ditch)), Plaid pour la liaison.
-8. **Réplication** : complexité 6/10 si paiements automatiques, 3/10 en simple planificateur. Niche : leader qui déçoit (frais), Debt Snowball Planner abandonné depuis 1 326 j. Angle Kyle : prix annuel plat, aucun frais par paiement, pas de liaison bancaire. Temps : 4 semaines.
 
-## 🔬 App creusée #2 : AntiqSnap (référence)
-1. **Identification** : [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) (Next Vision Limited), sortie 2025-10-15, MAJ 2026-12-01, référence, #15 top grossing référence, 31 565 avis 4,67★. Trackers tiers : 1 M de téléchargements en mars 2026, revenu mensuel 250-400 K$ (estimation, non vérifié).
-2. **Proposition** : photo d'un objet, identification, valeur et rareté, collection. Cible : héritiers, brocanteurs. Prix : essai gratuit puis abonnement annuel ou mensuel (39,99 $ cités dans les avis).
-3. **Les 3 décisions** : onboarding vers un essai obligatoire (avis : « no functionality unless you sign up ») ; paywall avant la première photo, au pic de curiosité ; retour par la collection et les rappels (estimation).
-4. **3 traits** : émotion ✅ (curiosité de la valeur) ; résultat en secondes ✅ (photo puis fiche) ; distribution ❌ (aucun partage relevé).
-5. **Ce qui manque** (100 avis US, source litescrape ; 58 en 1-2★, 30 affichés) : essai piège, prélèvement, non gratuit, environ 73 % des 1-2★ affichés (« Charged 39.99 plus tax immediately ») ; estimations fausses, 17 % (« Misidentifies 4 out of 5 pieces ») ; vie privée, 7 %. MAJ il y a 8 j. Comptage sur les 30 avis affichés, estimation.
-6. **Acquisition** : pubs Meta non trouvées. Concurrents : Curio, Relic, Zophi, plus de 10 clones en 12 mois.
-7. **Stack** (estimation) : mobile natif, modèle de vision, base de ventes réelles ; les avis disent que les prix viennent d'annonces eBay et Etsy, non de ventes conclues.
-8. **Réplication** : complexité 5/10, 6 semaines. Niche : verre et poterie (5 et 7 places prenables sur 10). Angle Kyle : essai honnête avec prix affiché avant la photo, fourchettes de ventes réelles.
+## 🔬 App creusée #1 : Whipp: Meal Planner & Recipes
+1. **Identification** : [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199), éditeur EVOY LTD, sortie App Store 2026-06-12 (180 j), dernière MAJ 2026-11-17 (22 j), food_and_drink, #3 top grossing le 2026-12-07, 1 641 avis, 4.72★. Fondateurs non trouvés. Gratuit à l'installation, abonnement derrière un essai.
+2. **Valeur** : « plus de "qu'est-ce qu'on mange à 18 h" » : tu donnes ton budget et tes goûts, elle planifie la semaine et sort une liste de courses par rayon avec le total. Cible : foyers qui veulent tenir un budget courses. Prix : abonnement, essai de 3 à 7 jours selon les avis ; le montant exact n'est pas dans la fiche lue (un avis cite 40 $ prélevés).
+3. **3 décisions qui font l'argent** (avis, sinon estimation) : onboarding par préférences et budget, impossible d'aller plus loin sans lancer l'essai (avis : « can't get beyond the paywall ») ; paywall juste après le questionnaire, au pic de promesse, avant tout résultat ; retour hebdomadaire par le plan de la semaine et la liste de courses.
+4. **3 traits** : émotion pour une action ✅ (soulagement du dîner du soir) ; résultat visible en quelques secondes ❌ (le plan est derrière le paywall) ; distribution intégrée ❌ (aucun partage trouvé, estimation).
+5. **Ce qui manque** : 84 avis lus (litescrape, flux Apple vide), 43 à 1-2★, comptage manuel sur les 30 pires affichés : 47 % l'essai « gratuit » facturé quand même (« Signed up… cancelled five minutes after… still charged ») ; 23 % les prix qui ne correspondent pas au magasin (« $65 week was actually $436 ») ; 17 % recettes répétitives ou « AI slop » ; 13 % bugs et batch cooking absent. MAJ il y a 22 jours : pas de leader endormi.
+6. **Acquisition** : 0 pub Meta active (page trouvée : « Whipp: Meal Planner & Recipes », 6 likes, Instagram @whipp.app, à vérifier). Les concurrents TapCook et NeatEat montent par créateurs TikTok/Instagram selon un blog d'agence (estimation).
+7. **Stack** : non communiquée ; estimation : SwiftUI, backend léger, LLM pour les recettes, base de prix par enseigne (la source des prix est la faiblesse).
+8. **Réplication** : complexité 5/10 (les prix par magasin demandent des données) ; verticaux adjacents : batch cooking, étudiants, famille ; niche à prendre : le leader déçoit sur l'essai et le prix, 5/10 places prenables sur « budget meal planner » ; angle Kyle : prix affichés avant l'essai, marché FR ; 3 à 4 semaines.
 
-## 🔬 App creusée #3 : BitePal (santé et forme)
-1. **Identification** : [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) (Reface Lithuania UAB), sortie 2024-06-10, MAJ 2026-12-07, santé, #16 top grossing santé (75→16), 60 731 avis 4,67★. Revenu tracker : 480 K$/mois (estimation, [App Store Tracker](https://www.appstoretracker.com/app/bitepal-ai-calorie-tracker-6479529917)).
-2. **Proposition** : photo du repas, score nutritionnel, mascotte raton laveur qui gamifie le déficit calorique. Cible : femmes jeunes, perte de poids. Prix : 23,99 $/an (tracker), offre à −50 % citée dans un avis.
-3. **Les 3 décisions** : onboarding ludique avec mascotte (source : [analyse](https://thegrowthhackinglab.com/case-studies/bitepal-400k-revenue-12-months/)) ; paywall sur protéines, lipides, fibres (avis) ; retour par la mascotte et les rappels (avis : « raccoon doesn't make me feel bad »).
-4. **3 traits** : émotion ✅ (culpabilité douce) ; résultat en secondes ✅ (photo, score) ; distribution ✅ (créateurs TikTok et pubs vidéo, mascotte partageable).
-5. **Ce qui manque** (100 avis US, source litescrape ; 4 en 1-2★, trop peu) : macros derrière paywall, 2 sur 4 ; achat non crédité, 1 ; pubs jugées nuisibles, 1 (« ads show only skinny women are acceptable »). Échantillon trop petit pour des parts : estimation faible. MAJ il y a 1 j.
-6. **Acquisition** : 30 pubs Meta actives (plafond), 30 lancées depuis 7 j ; formats vidéo 21, DCO 7, image 2. Accroches : « Feeling stuck with your weight loss? » (×19) ; « BitePal controla tu ventana de ayuno » (×6, espagnol) ; « Your personalized balanced eating companion ». Autres canaux : TikTok.
-7. **Stack** (estimation) : mobile natif, modèle de vision pour les aliments, base nutritionnelle.
-8. **Réplication** : complexité 6/10, 8 semaines. Version française : BitePal a déjà « Compteur de Calories » #15 en France ; trou faible. Angle Kyle : toutes les macros gratuites, abonnement pour le plan.
+
+## 🔬 App creusée #2 : CruiseSignal - Price Tracker
+1. **Identification** : [CruiseSignal](https://apps.apple.com/us/app/cruisesignal-price-tracker/id6761544101), éditeur Akinyemi & Co Ltd. (Apptopia cite Christo Todorov : sources contradictoires), sortie 2026-05-26 (197 j), MAJ 2026-12-07, travel, #61 top grossing, 58 avis, 4.36★. Site : [cruisesignal.app](https://cruisesignal.app/).
+2. **Valeur** : tu as réservé une croisière, elle surveille le tarif chaque jour jusqu'au départ, alerte quand il baisse sous ton prix et dit quoi demander à la compagnie (remise ou crédit à bord) ; alertes de cabine supérieure. Cible : croisiéristes qui réservent en direct. Prix : abonnement, montant non visible dans la fiche ; un avis cite 54 $.
+3. **3 décisions** : onboarding par numéro de réservation et cabine (estimation) ; paywall au moment de brancher la réservation, avant la première alerte (un avis : « they didn't tell you pricing until you sign up ») ; retour par les alertes de baisse chaque jour.
+4. **3 traits** : émotion pour une action ✅ (peur d'avoir trop payé, réclamer de l'argent) ; résultat en secondes ❌ (il faut attendre une baisse) ; distribution intégrée ❌ (aucun partage trouvé).
+5. **Ce qui manque** : seulement 7 avis lus (litescrape), 2 à 1★ : 1 sur 2 l'écran blanc après achat, 1 sur 2 le prix caché (« $54 for a blank screen? »). Échantillon trop petit pour des parts : preuve faible. MAJ récente (2 j).
+6. **Acquisition** : pubs Meta non trouvées (pages écartées : TushCruise, CruiseSignal catégorie transport). Pas de canal documenté ; le site a une page « Is CruiseSignal legit? », signe d'un public méfiant.
+7. **Stack** : estimation : suivi par scraping des sites des compagnies (Royal Caribbean, Celebrity, NCL, Princess, Virgin, Carnival cités dans les notes de version), notifications push.
+8. **Réplication** : complexité 6/10 (scraping fragile, 6 compagnies) ; niche : « cruise price tracker » 4/10 places prenables, 1 000 recherches/mois, CPC 3,59 $ ; angle Kyle : prix affiché avant l'abonnement, compagnies européennes (non testé) ; 5 semaines. Preuve d'argent faible : un seul rang, 58 avis.
+
+
+## 🔬 App creusée #3 : Genius Fax
+*Déjà vu : les fax ont été creusés dans 3 rapports précédents ; ce qui est nouveau ici : avis lus de Genius Fax, 8 tests de recherche dont 4 BUILD.*
+
+1. **Identification** : [Genius Fax](https://apps.apple.com/us/app/genius-fax-faxing-app/id566504821), The Grizzly Labs, sortie 2013-02-06, MAJ 2026-11-14 (25 j), business, #74 top grossing (92→74 en 9 j), 44 641 avis, 4.86★.
+2. **Valeur** : envoyer et recevoir un fax depuis l'iPhone sans aller à la boutique. Cible : particuliers et pros qui faxent rarement (dossiers médicaux). Prix : crédits (dès 19 cents la page selon un tiers) ou abonnement dès 3,49 $/mois ; 6,99 $ les 10 pages, d'après un avis.
+3. **3 décisions** : onboarding par envoi direct depuis un fichier ; paywall au moment d'envoyer, quand l'urgence est la plus forte (un avis : « only when u send the fax u realize it's expensive ») ; retour : numéro de réception payant.
+4. **3 traits** : émotion ✅ (documents urgents) ; résultat en secondes ❌ (confirmation parfois corrompue) ; distribution ❌.
+5. **Ce qui manque** : 100 avis lus (litescrape), 27 à 1-2★ ; thèmes (comptage manuel) : 37 % prix et crédits trompeurs (« $.99 per page after purchase of # ») ; 33 % l'envoi échoue après paiement (« Fax won't send and I paid for it ») ; 30 % support lent, spam, confirmation illisible, mot de passe. Pas d'inactivité : MAJ 25 jours.
+6. **Acquisition** : pubs Meta non trouvées (page écartée : Fax-Genius Og). Canal estimé : recherche App Store ; « fax from phone » 3 600/mois, CPC 8,87 $, en hausse.
+7. **Stack** : estimation : app iOS native, fournisseur d'API fax (type Telnyx/Documo), crédits via achats in-app.
+8. **Réplication** : complexité 5/10 ; niche : 8/10 prenables sur « fax no subscription », 7/10 sur « pay per fax » ; angle Kyle : prix par page affiché avant l'envoi, preuve d'envoi lisible, version française ; 3 semaines. Piège : coût par page réel de l'API et fraude.
+
 
 ## 📈 Tendances Émergentes
-**Accroches publicitaires** : seul BitePal a des pubs Meta relevées (30 actives). L'accroche qui revient : « bloqué dans ta perte de poids » (×19) et le jeu avec la mascotte (×9). Pour Ditch et AntiqSnap, pubs Meta non trouvées.
+- **Accroches publicitaires** : aucune pub Meta trouvée pour les 3 apps creusées (pages absentes ou non sûres) ; je n'invente donc pas d'accroche. Sources d'accroches indirectes : « budget meal planner hits $50K MRR with grocery store hooks » (blog d'agence, 19M de vues en 3 mois selon lui, estimation).
+- **Les pivots vers le budget paient** : TapCook est passé de recettes à plans petit budget le 22 août et ressort #3 food ; Whipp, NeatEat, mise, Potto occupent les rangs 3 à 15 de food avec moins de 10 000 avis.
+- **Trial trompeur = plainte n°1** sur Whipp (47 %) et sur les fax (prix caché) : un essai honnête avec rappel est un avantage vendable.
+- **Découverte par ChatGPT/Google** : un post déclare $4 134 MRR en 43 jours venu de Google et ChatGPT (déclaré, non vérifié).
+- **Europe se détourne des outils US** : LibreOffice downloads en hausse ([The Register](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394), 470 pts HN) : argument pour des apps en français.
+- Anthropic lance « Explore », un store d'artifacts (99 pts HN) ; GitHub Trending : openui, orca, moteurs d'inférence locale : bruit développeur, pas de pari.
 
-**Autres signaux**
-- Les plaintes de facturation dominent chez les apps qui encaissent : essai piège (AntiqSnap, environ 73 % des 1★ affichés) et frais cachés (Ditch, 47 %). Prix affiché avant l'effort = angle libre.
-- Les clones d'identification par photo se multiplient (plus de 10 « antique identifier » en 12 mois) : le leader tient la recherche large, les niches verre et poterie restent ouvertes.
-- Canaux relevés sur X : recherche IA (ChatGPT, Gemini) citée comme source d'utilisateurs pour une app niche à 4 134 $ de MRR en 43 jours ([post](https://x.com/brandonholt94/status/2128910394311778329), déclaré, non vérifié) ; un fondateur rapporte 0 vente après 256 £ de pubs ChatGPT ([post](https://x.com/StefMichalak/status/2128087053304742104)).
-- GitHub Trending : outils d'agents de code (orca, last30days-skill, autoclip) ; rien de grand public.
-- Product Hunt : dominé par des outils d'agents IA pour développeurs ; aucun pari grand public.
