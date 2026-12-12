@@ -1,205 +1,208 @@
-# 🔥 Market Scan — 2026-12-11
+# 🔥 Market Scan — 2026-12-12
 
-> Collecte : treg 5/5 sources, 12 tests App Store valides sur 24 demandés (source apple ou treg ; 12 en erreur « Apple HTTP 403 », non relancés), 7 recherches extended, GitHub Trending ok, 0 page lue (aucune lecture de site faite), 3 candidats creusés.
+> Collecte : treg 5/5 sources, 18 tests App Store (source apple et treg ; 6 recherches en échec Apple 403, non comptées), 10 recherches extended, GitHub Trending ok, 0 page lue (`read` non lancé), 3 candidats creusés. `demand` : HTTP 402, volumes Google/CPC indisponibles. Reddit : 0 post collecté.
 
 ## 📊 Résumé Exécutif
 - Apps au radar : 15 · creusées : 3
-- Mon pari : Pari #1 Suivi de colis, tracking gratuit et alertes payantes (À CREUSER, 6,4/10)
-- Twist Lab : 12 twists testés, 0 BUILD, 6 À CREUSER, 6 ÉCARTÉS
-- Limite : seulement 2 paris qualifiés (aucun 3e twist hors shopping et santé n'a passé), voir « Quoi builder »
+- Mon pari : Pari #1 Remboursement de carte de crédit sans frais par paiement (BUILD, 7,1/10)
+- Twist Lab : 14 twists testés, 9 BUILD, 3 À CREUSER, 2 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
-| Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
-|---|---|---|---|---|
-| Suivi de colis (shopping) | Package Tracker: Parcel & Mail 69→42, Tracko 96→37 (9 j), TrackPack #5, My Package Delivery Tracker #3 | « parcel tracker » 49 500/mois, CPC 0,36 $, plat ; « package tracker app » 210, CPC 3,21 $, 320→210 | Parcel 4,8★ 22 875 avis, MAJ il y a 24 j ; My Package 4,41★, 113 des 200 derniers avis à 1★ (paywall) | **oui** : leader gratuit mal noté, 7/10 prenables sur « no subscription » |
-| Liste penny, soldes en magasin (shopping) | Hidden Clearances nouveau→#15, Scavenger #8 | « dollar general penny list » 18 100, CPC 2,41 $, 22 200→27 100 | Penny app 14,99 $/mois, avis « arnaque » (source web) ; marque Dollar General | à creuser : demande réelle, piège marque |
-| Alertes enchères et réassort (shopping) | Auction Bid Sniper nouveau→31, Sniper eBay 61→41 | « restock alerts app » 70, CPC 1,37 $, 30→170 | Peu d'avis (60 à 4 346) | à creuser : demande faible |
-| Calories et macros (santé) | Slim nouveau→65, MacrosFirst nouveau→81, Bevel 69→23 | « calorie counter app » 40 500, CPC 3,67 $, 74 000→18 100 ; « macro tracker app » 1 000, CPC 5 $ | Cal AI 379 145 avis, Lose It 787 608 ; 1/10 prenable | non, sauf niche GLP-1 (320, CPC 5,01 $, stable) |
-| Coparentalité (productivité) | AppClose 47→23, OurFamilyWizard #24, TalkingParents #27 | « co-parenting app » 22 200, CPC 5,46 $, 49 500→9 900 | AppClose 4,74★ mais 151 des 200 avis à 1★, MAJ il y a 70 j ; OFW 110 à 300 $/an/parent (source web) | à creuser : risque juridique, calendriers déjà inondés de micro-apps |
-| Langues (éducation) | Parrot 84→58, Speak City 98→60, SakuraSpeak nouveau→82 | « spanish learning app » 27 100, CPC 8,31 $, 49 500→5 400 | Speak 68 930 avis, Pimsleur #11 | non : demande qui s'effondre |
-| Sons binauraux (musique) | Anima 70→54, Moongate 32→22 | « binaural beats app » 1 300, CPC 3,03 $, plat | Moongate 62 058 avis, 4,7★ | à creuser : petit mais stable |
-| Musique IA (musique) | AI Song 79→62, Song AI 95→76, Soniva nouveau→90 | « ai song generator » 60 500, CPC 4,22 $, 90 500→60 500 | Muvio 1,3★ ; coût d'API de génération | à creuser : demande large en baisse |
+Demande (volume Google, CPC, tendance) : **indisponible, `demand` a renvoyé HTTP 402**. La colonne Demande s'appuie sur le nombre d'apps à plus de 1 000 avis dans le top 10 App Store (test `keywords`).
 
-Vitesse des notes : BitePal +320 notes/j, Gizmo +125/j, Parrot +118/j (vs 2026-12-04). Aucune app de colis n'y figure.
+| Niche (catégorie) | Mouvement | Demande | Leaders et faiblesse | Part à prendre |
+|---|---|---|---|---|
+| Remboursement de dettes (finance) | Ditch #13 ; Kiwipop #80 ; Debt Payoff Planner #74 ; Buddy Budget 92→70 (9 j) | « credit card payoff » : 7 apps > 1 000 avis ; CPC non dispo | Ditch 4,8★, frais + abonnement, 29 % de 1★ ; Debt Snowball sans MAJ depuis 1 329 j | **oui** : 3/10 prenables sur « credit card payoff », 6/10 sur « debt snowball » |
+| Suivi bébé et allaitement (medical) | Baby Tracker - Newborn Log 94→46 ; Glow 95→47 ; Cubtale 83→38 (9 j) | « baby feeding log » : 6 apps > 1 000 avis | Huckleberry #1 (24 des 143 avis 1-3★ parlent de facturation, source tierce) ; Glow : synchro | **à creuser** : marché dense, mais 5-6/10 prenables et pas de partage chez Amila |
+| Valeur d'objets par photo (reference) | AntiqSnap #13 ; Curio #36 ; Toyzie entre #98 ; ThriftAI #13 shopping | « antique value » : 5 apps > 1 000 avis | AntiqSnap 4,67★, 50 % de 1★ (prix caché) | **oui** si prix visible et ventes réelles ; données de prix : piège |
+| Réclamations de class actions (finance) | Collect #16 ; Settlemate #15 | non testé | Settlemate 76 235 avis | **à creuser** : pas de test lancé |
+| Formation infirmière et clinique (medical) | NurseMind #85 (210 j) ; Johns Hopkins Antibiotic Guide 57→32 ; NYSORA 74→48 | non testé | Contenu à licence | **non** : licences et règles Apple santé |
+| Dramas courts IA (entertainment) | BlinkDrama nouveau→17 ; VibeShort #16 ; zeta nouveau→54 | non testé | Contenu et studio | **non** : besoin de contenu, hors portée seul |
+| Utilitaires de nettoyage (utilities) | Content Manager 47→13 ; CleanNova, Cleaner entrent | non testé | Saturé, VPN et cleaners | **non** : peu de différenciation |
+| Apprentissage par IA (education) | Praktika 56→30 ; Knowunity +357 notes/j ; Gizmo +132 notes/j | non testé | Praktika 172 330 avis | **à creuser** : vitesse des notes forte, tuteur vocal à éviter |
 
 ## 🧪 Twist Lab
-**App 1 : My Package Delivery Tracker**
+**Ditch (finance)**
 
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Suivi gratuit, alertes payantes | « package tracker no subscription » | ✅ (4 apps ≥ 1 000 notes) | ✅ 7/10 | ❌ | À CREUSER | — (aucune petite app du top grossing dans ce top 10) |
-| Nouveau marché (FR) | Suivi de colis en français | « suivi colis » (FR) | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | La Poste, Mondial Relay, Parcel, 17TRACK tiennent le top |
-| Niche plus étroite | Colis AliExpress | « aliexpress order tracker » | ✅ | ✅ 5/10 | ❌ | À CREUSER | — |
-| Nouveau public | Vendeurs Etsy | « etsy order tracker » | ✅ | ✅ 6/10 | ❌ | À CREUSER | — |
-| Nouveau format | Import des e-mails de commande | « package tracker email scan » | ✅ | ✅ 6/10 | ❌ | À CREUSER | — |
+| Plainte n°1 corrigée | Planificateur sans frais par paiement | debt payoff planner | ✅ | ✅ 5/10 | ✅ #74 | BUILD | — |
+| Niche plus étroite | Cartes de crédit seulement | credit card payoff | ✅ | ✅ 3/10 | ✅ Kiwipop #80 | BUILD | — |
+| Nouveau format | Boule de neige visuelle | debt snowball | ✅ | ✅ 6/10 | ✅ #74 | BUILD | — |
+| Nouvelle saison | Dettes après les fêtes | holiday debt payoff | ✅ | ✅ 3/10 | ✅ Ditch #13 | BUILD | — |
+| Nouveau public | Prêts étudiants | student loan payoff | ✅ | ✅ 6/10 | ❌ | À CREUSER | Aucune app qui gagne dans le top grossing |
+| Nouveau marché (FR) | Remboursement de dettes en français | fr:rembourser dettes | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible, aucune app qui gagne |
 
-Hors tableau (échec Apple) : « kids package tracker ». Référence : « package tracker » seul = ÉCARTÉ (1/10 prenable, 9 gros leaders). Note : TrackPack (2 149 avis, #5 shopping) et Tracko (#37) figurent dans ces tops mais le test Argent affiche ❌ ; l'historique de top grossing utilisé par l'outil ne les a sans doute pas vues.
+**Baby Tracker (medical)**
 
-**App 2 : BitePal**
-
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau format | Photo calorie, version simple | « calorie counter photo » | ✅ | ❌ 1/10 | ❌ | ÉCARTÉ | Cal AI, Lose It, MyNetDiary installés |
-| Nouveau marché (FR) | Compteur de calories en français | « compteur calories » (FR) | ✅ | ✅ 3/10 | ❌ | À CREUSER | — (Yazio, Foodvisor gros) |
-| Niche plus étroite | Protéines pour GLP-1 | « glp-1 protein tracker » | ✅ | ✅ 3/10 | ❌ | À CREUSER | — |
-| Plainte n°1 corrigée | Calcul de recettes | « recipe calorie calculator » | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | ReciMe, MyFitnessPal, Cronometer en tête |
+| Plainte n°1 corrigée | Partage entre deux parents | baby tracker share | ✅ | ✅ 6/10 | ✅ Nara #4 | BUILD | — |
+| Niche plus étroite | Jumeaux | twin baby tracker | ✅ | ✅ 6/10 | ✅ Huckleberry #1 | BUILD | — |
+| Niche plus étroite | Tirage de lait | pumping tracker | ✅ | ✅ 6/10 | ✅ Pump Log #68 | BUILD | — |
+| Nouveau format | Journal de tétées | baby feeding log | ✅ | ✅ 5/10 | ✅ #1, #35, #59 | BUILD | — |
 
-Hors tableau (échec Apple) : « fasting tracker », « macro tracker free », « calorie counter no subscription ».
+(« nanny baby log » et « suivi bebe » : test en échec Apple 403, non comptés.)
 
-**App 3 : AppClose**
+**AntiqSnap (reference)**
 
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Niche plus étroite | Calendrier de garde seul | « custody calendar » | ❌ (2 apps ≥ 1 000 notes) | ✅ 8/10 | ❌ | ÉCARTÉ | Demande trop faible, micro-apps à 0 avis |
-| Nouveau marché (FR) | Garde alternée en français | « calendrier garde alternée » | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | 1 seule app ≥ 1 000 notes, aucune qui gagne |
-| Nouveau format | Journal du temps parental | « parenting time log » | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune app visible, demande nulle |
+| Plainte n°1 corrigée | Prix visible, ventes réelles | antique value | ✅ | ✅ 5/10 | ✅ AntiqSnap #13, Curio #36 | BUILD | — |
+| Nouveau public | Revendeurs de brocante | thrift flip | ❌ | ✅ 8/10 | ✅ ThriftAI #13 shopping | À CREUSER | Demande faible |
+| Niche plus étroite | Disques vinyles | vinyl record value | ✅ 1 600/mois Google | ✅ 7/10 | ❌ | À CREUSER | Aucune app qui gagne |
+| Nouveau marché (FR) | Estimation de brocante | fr:estimation brocante | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune demande, aucune app qui gagne |
 
-Hors tableau (échec Apple) : « co-parenting app free », « child support expense tracker », « co-parenting expenses », « shared custody schedule », « coparentalité ». App 3 n'atteint donc que 3 twists testés, sous le minimum de 4.
+(« silver hallmark », « pottery marks », « vintage clothing », « estate sale scanner » : échec Apple 403, non comptés.)
 
-12 twists testés : 0 BUILD, 6 À CREUSER, 6 ÉCARTÉS
+14 twists testés : 9 BUILD, 3 À CREUSER, 2 ÉCARTÉS
 
 ## 🎯 Quoi builder
-Seulement 2 paris tiennent : aucun twist n'est BUILD (le test Argent est ❌ partout) et AppClose n'a produit que des ÉCARTÉS. Pas de 3e pari pour ne pas remplir.
+### Pari #1 : Remboursement de carte de crédit, un prix annuel, sans frais par paiement (déjà vu 3 fois : planificateur de dettes ; nouveau : Ditch #13 relu avec 100 avis, Kiwipop #80 découvert, 4 recherches BUILD)
+- **L'idée** : pour les gens qui remboursent leurs cartes, un planificateur sans liaison bancaire, 29,99 $/an, aucun frais par paiement. Twist sur Ditch : plainte n°1 corrigée (frais) + niche cartes.
+- **Les 3 tests** : « credit card payoff » : Demande ✅ (7 apps > 1 000 avis), Classable ✅ (3/10), Argent ✅ (Kiwipop #80, Debt Payoff Planner #74, Ditch #13), BUILD. « debt snowball » : ✅ · 6/10 · ✅, BUILD.
+- **Preuve d'argent** : [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) finance #13 ; [Kiwipop](https://apps.apple.com/us/app/kiwipop-payoff-credit-cards/id6484501975) #80 (642 avis) ; [Debt Payoff Planner & Tracker](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715) #74.
+- **Le trou** : 44 % des 1-2★ de Ditch parlent de frais (« $1 service fee every time you make a payment », source : avis lus) ; Debt Snowball sans MAJ depuis 1 329 j.
+- **Pièges** : aucune marque d'autrui à utiliser ; finance : pas de conseil financier personnalisé, ne jamais toucher les paiements (réglementé) ; abonnements : prix et essai visibles (règle Apple). Aucune licence.
+- **Fiche App Store** : nom « Card Payoff Planner » ; sous-titre « Debt snowball, no fees » ; mots-clés : `credit,debt,snowball,avalanche,interest,calculator,tracker,loan,budget,free,holiday,balance,plan`.
+- **Pourquoi Kyle** : un SaaS de calcul sans backend lourd, vendu en anglais puis traduit.
+- **MVP** : saisie des cartes, plan boule de neige/avalanche avec date de fin, rappels de paiement. 3 semaines.
+- **Argent** : paywall après le premier plan affiché ; 29,99 $/an, essai 7 jours.
+- **Acquisition** : TikTok/Reddit « finir mes cartes avant la date X » ; accroche : « Zéro frais par paiement, jamais. »
+- **Test en 48 h** : landing + post r/personalfinance ; go si 100 inscrits sur liste d'attente, stop sous 30.
 
-### Pari #1 : Suivi de colis, tracking gratuit et alertes payantes (déjà vu 1 fois : « sans paywall à l'ajout », vendeurs ; nouveau : avis de My Package Delivery Tracker lus, 3 recherches À CREUSER)
-- **L'idée** : suivre ses colis sans abonnement, import automatique depuis les e-mails de commande, alertes push à 19,99 $/an. Twist sur My Package Delivery Tracker : plainte n°1 corrigée.
-- **Les 3 tests** : « package tracker no subscription » : Demande ✅ (4 apps ≥ 1 000 notes), Classable ✅ 7/10, Argent ❌ → À CREUSER. « package tracker email scan » : ✅, ✅ 6/10, ❌ → À CREUSER.
-- **Preuve d'argent** : [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226) #3 shopping ; [Tracko](https://apps.apple.com/us/app/tracko-package-tracking-app/id6741073278) 96→#37 avec 61 avis ; [Package Tracker: Parcel & Mail](https://apps.apple.com/us/app/package-tracker-parcel-mail/id6829070076) #42 en 13 jours. Rang, pas revenu.
-- **Le trou** : ~60 % des 1-2★ de My Package Delivery Tracker : paiement exigé pour suivre (« Why do i need to pay to track a package »), source avis Apple, 200 avis. Leaders OneTracker et ParcelTrack sans MAJ depuis plus de 1 900 j.
-- **Pièges** : aucune marque de transporteur ni boutique dans le nom ni les mots-clés (UPS, FedEx, Etsy, AliExpress exclus ; les tests « etsy » et « aliexpress » sont des marques, non retenus comme recherche cible). Apple : abonnements, l'essai doit être clair (les avis se plaignent de facturation). Données : API de suivi payante (estimation 0,01 à 0,05 $ par colis suivi). Pic saisonnier de décembre déjà passé en partie.
-- **Fiche App Store** : nom « Package Tracker: No Paywall » (27) ; sous-titre « Free parcel alerts from email » (29) ; mots-clés « delivery,order,shipping,parcels,mail,notify,inbox,import,orders,trace,courier,tracking » (86).
-- **Pourquoi Kyle** : SaaS et API sont son métier, pas de licence, vente par la recherche App Store sans budget.
-- **MVP** : ajout de colis par numéro ou e-mail, liste des statuts sans limite, alertes push payantes. 4 à 6 semaines.
-- **Argent** : paywall sur les alertes push et l'import e-mail seulement, jamais sur le suivi ; 19,99 $/an (Parcel serait à 6,99 $/an, source web).
-- **Acquisition** : recherche App Store ; accroche : « Suivez vos colis sans payer un abonnement ».
-- **Test en 48 h** : landing + 3 vidéos TikTok « l'app qui te force à payer pour suivre ton colis » ; go si 100 inscrits à la liste d'attente, stop sinon.
+### Pari #2 : Suivi du tirage de lait partagé entre parents (nouveau)
+- **L'idée** : pour les mères qui tirent leur lait et leur partenaire, un journal partagé en temps réel, 4,99 $/mois ou 29,99 $/an. Twist sur Baby Tracker (Amila) : plainte « pas de partage » corrigée + niche tirage.
+- **Les 3 tests** : « pumping tracker » : ✅ (4 apps > 1 000 avis), 6/10, ✅ Pump Log #68 ; BUILD. « baby tracker share » : ✅ · 6/10 · ✅ Nara #4, BUILD.
+- **Preuve d'argent** : [Nara](https://apps.apple.com/us/app/nara-baby-pregnancy-tracker/id1444639029) medical #4 ; Pump Log #68 (5 872 avis) ; Huckleberry #1.
+- **Le trou** : 8 avis sur 14 en 3-4★ de Baby Tracker! réclament le partage ; Feed Baby sans MAJ depuis 2 046 j (source : fiches).
+- **Pièges** : santé : aucun conseil médical, pas de dosage ; enfants : données de bébé, pas d'enfant utilisateur ; aucune marque à utiliser (pas de marque de tire-lait). Écart : app gratuite sans rang, donc preuve d'argent par proxy.
+- **Fiche App Store** : nom « Pump & Feed Log » ; sous-titre « Shared with your partner » ; mots-clés : `pumping,breastfeeding,newborn,baby,tracker,milk,sync,diaper,sleep,log,parents,share`.
+- **Pourquoi Kyle** : synchro multi-appareils = son terrain de SaaS full-stack.
+- **MVP** : journal tétée/tirage, partage par code, graphes. 4 semaines.
+- **Argent** : paywall au moment d'inviter le partenaire.
+- **Acquisition** : TikTok de mères, groupes Facebook ; accroche : « Il voit enfin ce que j'ai tiré. »
+- **Test en 48 h** : vidéo TikTok + landing ; go si 3 % de clic vers la liste d'attente.
 
-### Pari #2 : Protéines pour GLP-1, un tier gratuit qui marche (déjà vu 1 fois ; nouveau : avis de BitePal lus, 3/10 prenables confirmés)
-- **L'idée** : suivi de protéines pour utilisateurs de médicaments GLP-1, 39,99 $/an. Twist sur BitePal : niche plus étroite.
-- **Les 3 tests** : « glp-1 protein tracker » : Demande ✅ (7 apps ≥ 1 000 notes), Classable ✅ 3/10, Argent ❌ → À CREUSER.
-- **Preuve d'argent** : [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) #14 santé, [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471) #11. Preuve faible : aucune app GLP-1 n'est vue au top grossing ; Shotsy (35 906 avis) et MeAgain (42 840 avis) ne prouvent que l'usage.
-- **Le trou** : BitePal verrouille les macros (20 % des 10 avis à 1-2★ lus) ; demande « glp-1 tracker app » 320/mois, CPC 5,01 $, stable.
-- **Pièges** : Apple santé : pas de conseil médical ni de dosage. Aucune marque de médicament (Ozempic, Wegovy exclus). Pas de données ou licence nécessaires hors base nutritionnelle.
-- **Fiche App Store** : nom « Protein Tracker for GLP-1 » (25) ; sous-titre « Hit daily protein, simply » (24) ; mots-clés « weight loss,meal,macro,nutrition,diet,food,log,injection,appetite,muscle,goal,photo,scan » (88).
-- **Pourquoi Kyle** : produit simple, abonnement standard, mais hors de son marché francophone : fit moyen.
-- **MVP** : objectif de protéines, saisie rapide, rappels. 5 à 8 semaines.
-- **Argent** : paywall après 3 jours d'essai, 39,99 $/an.
-- **Acquisition** : TikTok santé ; accroche inspirée de BitePal : « Atteins ta cible de protéines sans compter chaque calorie ».
-- **Test en 48 h** : post Reddit et landing ; go si 150 inscrits, stop sinon.
+### Pari #3 : Valeur d'antiquités sur ventes conclues, prix annuel visible (déjà vu 1 fois : verre et poterie ; nouveau : AntiqSnap lu avec 100 avis, test « antique value » BUILD)
+- **L'idée** : pour héritiers et revendeurs, valeur d'un objet à partir de ventes conclues, 24,99 $/an affiché avant l'essai. Twist sur AntiqSnap : plainte n°1 corrigée.
+- **Les 3 tests** : « antique value » : Demande ✅ (5 apps > 1 000 avis), Classable ✅ (5/10), Argent ✅ (AntiqSnap #13, Curio #36), BUILD.
+- **Preuve d'argent** : [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) reference #13 ; Curio #36 (18 112 avis).
+- **Le trou** : 48 % des 1-2★ pour facturation surprise (« charged $39.99 anyway ») ; 16 % pour des valeurs tirées d'annonces (source : avis lus).
+- **Pièges** : aucune marque dans le nom ; la **donnée de ventes conclues** exige une licence ou un partenariat : c'est le risque principal ; Apple : essai visible.
+- **Fiche App Store** : nom « Antique Worth Scanner » ; sous-titre « Price shown before trial » ; mots-clés : `antique,value,vintage,collectible,appraisal,estate,thrift,identify,price,sold,resale`.
+- **Pourquoi Kyle** : pipeline photo + API, vendu seul par SEO de comparatifs.
+- **MVP** : photo → identification, fourchette, carnet. 6 semaines.
+- **Argent** : paywall après la première identification, prix lisible.
+- **Acquisition** : SEO et groupes de brocanteurs ; accroche : « Le prix avant l'essai. »
+- **Test en 48 h** : landing + post r/Flipping ; go si 150 inscrits, stop sous 40.
 
-**Mon pari : #1 — Suivi de colis, tracking gratuit et alertes payantes**, car son trou (paywall dur) est le mieux documenté et son verdict est À CREUSER avec le meilleur score.
+**Mon pari : #1 — Remboursement de carte de crédit** : seul pari avec 3 petites apps qui encaissent et 3 places sur 10 prenables, sans donnée sous licence. Kyle décide.
 
 ## 🧮 Scorecard des paris
-| # | Pari | 📊 Market | ⚙️ Complexité inv. | ⏱️ Time | 🏟️ Compét. inv. | 💰 Revenu | 🧑‍💻 Fit Kyle | Score | 3 traits | Verdict |
+| # | Pari | Verdict | 📊 20 % | ⚙️ 15 % | ⏱️ 15 % | 🏟️ 15 % | 💰 20 % | 🧑‍💻 15 % | Score | 3 traits |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Suivi de colis, alertes payantes | 7 | 6 | 7 | 4 | 6 | 8 | **6,4** | 2 | À CREUSER |
-| 2 | Protéines GLP-1 | 5 | 6 | 7 | 4 | 5 | 6 | **5,5** | 2 | À CREUSER |
+| 1 | Carte de crédit sans frais | BUILD | 7 | 8 | 8 | 6 | 6 | 8 | **7,1** | 1 (résultat visible) |
+| 2 | Tirage partagé | BUILD | 6 | 7 | 7 | 7 | 6 | 7 | **6,6** | 2 (émotion, résultat) |
+| 3 | Antiquités, ventes conclues | BUILD | 7 | 5 | 6 | 6 | 7 | 6 | **6,3** | 2 (émotion, résultat) |
 
-Scores honnêtes : compétition à 4 pour les deux (7/10 et 3/10 prenables, mais des leaders gratuits gros). Traits du pari #1 : émotion ✅, résultat immédiat ✅ (statut en secondes), distribution ❌ ; pari #2 : émotion ✅ (mascotte absente, suivi d'objectif), résultat ✅, distribution ❌ (estimation). Le score ne donne pas de second verdict.
+Scores estimés, sans CPC ni volume Google (`demand` en 402).
 
-## 💰 Unit Economics — Pari #1 : Suivi de colis
-Tout est estimation, à partir de comparables (Parcel à 6,99 $/an, My Package Delivery Tracker à 9 $/semaine, sources web et avis ; aucun revenu publié).
-
-| Indicateur | Estimation |
-|---|---|
-| Users | 20 000 téléchargements an 1, 4 % payants = 800 |
-| ARPU | 19,99 $/an brut, ~17 $ après Apple (15 %) |
-| ARR | ~13 600 $ (800 × 17) |
-| CAC | ~0 $ (App Store organique), 5 $ si TikTok payant |
-| LTV | ~30 $ (1,8 an de rétention) |
-| LTV/CAC | 6 (organique : non défini, CAC proche de 0) |
-| Payback | < 1 mois organique |
-| Burn | ~400 $/mois (API de suivi, serveur) |
-| Runway | illimité (solo, sans salaire) |
-| Rev/employé | ~13 600 $ (1 personne) |
-| Rule of 40 | non applicable à ce stade |
-
-Verdict santé : 🟡. Marge saine mais ARR faible ; sa taille dépend du volume organique et du coût de l'API de suivi. Sources de comparaison : fiches App Store, avis.
+## 💰 Unit Economics — Pari #1 : Remboursement de carte de crédit sans frais par paiement
+Tout est `estimation`, sans source directe ; comparables : Ditch, Debt Payoff Planner (top grossing finance #13 et #74).
+- **Prix** : 29,99 $/an. **ARPU** : ~20 $/an net après Apple 15 % et conversion.
+- **Users payants visés à 12 mois** : 1 500 → **ARR** ~30 k$ (2 500 $/mois).
+- **CAC** : ~8 $ (TikTok/Reddit organique + 10 $/jour de pubs). **LTV** : ~35 $ (rétention 1,8 an). **LTV/CAC** : ~4. **Payback** : ~5 mois.
+- **Burn** : ~200 $/mois (outils, pubs). **Runway** : indéfini si Kyle travaille seul. **Rev/Employee** : 30 k$ (1 personne).
+- **Rule of 40** : non pertinent à ce stade.
+- **Verdict** : 🟡 viable en solo, plafond modeste ; la preuve de revenu des comparables n'est qu'un rang.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226) | #3 shopping | 1 227 j | Suivi de colis, abonnement imposé | Tracking gratuit, 113 des 200 derniers avis à 1★ |
-| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | #14 santé, 30 pubs Meta | 913 j | Calories par photo, raton gamifié, freemium | Niche GLP-1 protéines |
-| [AppClose](https://apps.apple.com/us/app/appclose/id1019290876) | #23 productivité (47→23) | 3 859 j | Coparentalité, 8,99 $/mois | Prix et notifications cassées, mais risque juridique |
-| [Scavenger: Penny Deal Finder](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) | #8 shopping, 658 avis | n.c. | Liste de prix à 1 centime | Marque Dollar General à éviter |
-| [Package Tracker: Parcel & Mail](https://apps.apple.com/us/app/package-tracker-parcel-mail/id6829070076) | #42 shopping (69→42) | 13 j | Suivi de colis | Même niche, 12 avis |
-| [Bevel: AI Health Coach](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) | #23 santé (61→23) | n.c. | Coach santé IA | Grande marque IA, difficile |
-| Parrot: Learn Spanish | #58 éducation (84→58) | n.c. | Cours d'espagnol | Demande Google en chute |
-| [Moongate: Binaural Beats](https://apps.apple.com/us/app/moongate-binaural-beats/id6471041035) | #22 musique (32→22) | n.c. | Sons binauraux | Niche sommeil, demande plate |
-| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | #25 productivité (voix) | n.c. | Dictée vocale | — |
-| [StyleFinder](https://apps.apple.com/us/app/stylefinder-clothing-scanner/id6787039372) | #56 shopping, 11 avis | 34 j | Scan de vêtements | Jeune, sans avis |
-| Send Faxes: Receive Doc & PDF | #81 utilitaires (nouveau) | n.c. | Fax mobile | Déjà vu 3 fois dans les rapports |
-| Monumental+ | #24 sports (nouveau, 3 801 avis) | n.c. | Streaming sports | Droits de diffusion, écarté |
-| tsuzuki817 (indie) | 3 527 $ en novembre (déclaré) | n.c. | Portefeuille d'apps | — |
-| App de niche de brandonholt94 | 4 134 $ MRR (déclaré) | 43 j | Non nommée | Trafic via Google et ChatGPT |
-| App de simon_turkovic | plus de 50 000 $/mois (déclaré) | n.c. | Non nommée | Paywall dur, pubs Facebook |
+| [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) | finance #13, 5 618 avis | 1 184 j | Roundups vers dettes, 12,99 $/mois ou 79,99 $/an + 1 $ par paiement | Frais cumulés, 29 % de 1★ |
+| [Kiwipop](https://apps.apple.com/us/app/kiwipop-payoff-credit-cards/id6484501975) | finance #80, 642 avis | 972 j | Remboursement de cartes | Petite app qui encaisse |
+| [Debt Payoff Planner & Tracker](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715) | finance #74, 7 466 avis | 4 056 j | Planificateur de dettes | Leader d'un nom générique |
+| [Collect](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187) | finance #16, 6 852 avis | < 400 j (estimation) | Trouver les class actions à réclamer | Version FR/UE : non testé |
+| [PennyGuard](https://apps.apple.com/us/app/pennyguard/id6818531544) | finance #44, 9 avis, nouveau | 43 j | Finance perso | Lancement non lu, à surveiller |
+| Pump Log | medical #68, 5 872 avis | — | Suivi du tirage de lait | Partage entre parents |
+| [Baby Tracker & Newborn Log](https://apps.apple.com/us/app/baby-tracker-newborn-log/id551448817) | medical #35 et #59 (230 615 avis), 94 → 46 en 9 j | 5 110 j | Journal de bébé | Montée forte, gros acteur |
+| [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) | reference #13, 31 578 avis | 422 j | Valeur d'antiquités par photo, 39,99 $/an | Prix cachés, 50 % de 1★ |
+| Toyzie AI (lien non trouvé) | reference #98, entrée | — | Valeur de jouets par photo | Marques déposées : piège |
+| [Camtro](https://apps.apple.com/us/app/camtro/id6745863842) | utilities #10, +247 notes/j | — | Utilitaire vidéo, prix non lu | Vitesse des notes élevée |
+| [Gizmo: AI Tutor](https://apps.apple.com/us/app/gizmo-ai-tutor/id1610516671) | education #23, +132 notes/j | — | Révision par cartes IA | Concurrent d'Anki |
+| Blaire: Budget & Savings Goals (lien non trouvé) | finance #67, 252 avis, nouveau | — | Budget et objectifs d'épargne | Jeune, avis rares |
+| App IA pour musiciens ([post](https://x.com/starter_story/status/2131501526694916118)) | 45 000 $/mois déclaré | — | Abonnement, 10 abonnés au 1er mois | Voix/audio : une seule |
+| Buma Baby Tracker ([fiche](https://trustmrr.com/startup/buma-baby-tracker)) | 453 $/30 j déclaré | — | Journal de bébé | Preuve que le trou existe, petit |
+| HabitKit ([article](https://www.buildmvpfast.com/blog/602k-revenue-solo-indie-hacker-app-portfolio-breakdown-2026)) | 28 000 $ MRR déclaré (déc. 2025) | — | Suivi d'habitudes, 2 $/mois | Saisonnalité 15-30 k$ |
 
-Voix : 1 app sur 15. Catégories : shopping, santé, productivité, éducation, musique, utilitaires, sports.
+Catégories : finance, medical, reference, utilities, education, productivity. Voix : 0 app (l'app musiciens est de l'audio IA, comptée une fois). Revenus déclarés : 3 (musiciens, Buma, HabitKit), non vérifiés.
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (déclaré, non vérifié) :
-- tsuzuki817 : 3 527 $ en novembre 2026 (App Store 2 500 $, AdMob 767 $, Play 259 $), 2026-12-08 · [post](https://x.com/tsuzuki817/status/2130094617475658005)
-- brandonholt94 : app iOS de niche à 4 134 $ MRR, 599 abonnés en 43 jours, trafic venu de Google et ChatGPT, 2026-12-04 · [post](https://x.com/brandonholt94/status/2128910394311778329) (app non nommée, recherche web sans confirmation)
-- simon_turkovic : app à plus de 50 000 $/mois, paywall dur, pubs Facebook, 2026-12-08 · [post](https://x.com/simon_turkovic/status/2130332563155640470) (app non nommée)
-- therahulboro : 5 000 $ MRR après 2 mois (17 ans), 2026-12-05 · [post](https://x.com/therahulboro/status/2129082970929840515)
-- DuncanRogoff (SelfScale, agents IA réseaux sociaux) : 8 974 $ de nouveau MRR en 14 jours, 2026-12-09 · [post](https://x.com/DuncanRogoff/status/2130755314450579782)
+**Revenus déclarés (déclaré, non vérifié)**
+- App IA pour musiciens (Berkan) : 45 000 $/mois, 200 $ le premier mois, 10 abonnés payants, 0 pub — 2026-12-11 — [post](https://x.com/starter_story/status/2131501526694916118)
+- Sanskar (Bangalore), 30+ apps seul : plus de 1 M$ cumulés — 2026-12-11 — [post](https://x.com/starter_story/status/2131448206265655680)
+- Développeur indé (tsuzukit), novembre : 3 527 $ (App Store 2 500 $, AdMob 767 $, Google Play 259 $) — 2026-12-08 — [post](https://x.com/tsuzuki817/status/2130094617475658005)
+- Buma Baby Tracker : 453 $ sur 30 j (RevenueCat, via TrustMRR), sept. 2026 — [fiche](https://trustmrr.com/startup/buma-baby-tracker)
+- HabitKit : 28 000 $ MRR en déc. 2025 (2 $/mois iOS) — [article](https://www.buildmvpfast.com/blog/602k-revenue-solo-indie-hacker-app-portfolio-breakdown-2026) ; source secondaire.
 
-**App Store US, top grossing (moins de 100k avis, hors jeux et grandes marques)** : rang ≠ revenu.
-- #3 shopping, My Package Delivery Tracker, 11 761 avis : suivi de colis, abonnement hebdo imposé · [lien](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226)
-- #8 shopping, Scavenger: Penny Deal Finder, 658 avis : chasse aux articles à 1 centime · [lien](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165)
-- #14 santé, BitePal, 61 637 avis : compteur de calories par photo, mascotte raton · [lien](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917)
-- #23 productivité, AppClose, 39 849 avis : app de coparentalité reconnue par les tribunaux · [lien](https://apps.apple.com/us/app/appclose/id1019290876)
-- #13 shopping, Double Holo: Card Scanner, 2 729 avis : scan de cartes à collectionner · [lien](https://apps.apple.com/us/app/double-holo-card-scanner/id6759494054)
-- #12 shopping, WorthPoint, 120 avis, 2,1★ : prix d'objets de collection, mal noté · [lien](https://apps.apple.com/us/app/worthpoint/id1472512649)
-- #6 sports, Card Ladder, 12 989 avis : valeur de cartes de sport · [lien](https://apps.apple.com/us/app/card-ladder/id1541535971)
-- Mouvements : Bevel 61→23 en 1 j, AppClose 47→23 en 1 j, Clash of Clans et Coin Master rentrés (jeux, hors scope).
+**App Store US, top grossing, moins de 100k avis (un rang n'est pas un revenu)**
+- #13 finance, 5 618 avis : [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208), roundups vers dettes, abonnement
+- #16 finance, 6 852 avis : [Collect](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187), trouve des class actions à réclamer
+- #21 finance, 7 241 avis : [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747), annulation d'abonnements
+- #68 medical, 5 872 avis : Pump Log, suivi du tirage de lait
+- #13 health, 5 201 avis : [STNDRD](https://apps.apple.com/us/app/stndrd-workout-fitness-plans/id1573298047), plans de musculation
+- #25 health, 8 334 avis : [Heart Beat](https://apps.apple.com/us/app/heart-beat-heart-rate-monitor/id6744920106), mesure du pouls
+- #13 reference, 31 578 avis : [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120), photo vers valeur d'antiquité
+- #16 utilities, 14 451 avis : [Scan QR Code Now](https://apps.apple.com/us/app/scan-qr-code-now/id6503708537), lecteur de QR code
+- Mouvements : finance, Danelfin 84 et Self Employed 83 entrent ; reference, Toyzie AI (toy value scanner) entre à #98.
 
-**Jeunes apps qui gagnent déjà (sorties il y a moins de 365 jours)** :
-- #42 shopping, Package Tracker: Parcel & Mail, sortie il y a 13 j, 12 avis : suivi de colis · [lien](https://apps.apple.com/us/app/package-tracker-parcel-mail/id6829070076)
-- #56 shopping, StyleFinder, sortie il y a 34 j, 11 avis : scan de vêtements · [lien](https://apps.apple.com/us/app/stylefinder-clothing-scanner/id6787039372)
-- #62 shopping, PriceHUD, sortie il y a 81 j, 19 avis : suivi de prix · [lien](https://apps.apple.com/us/app/pricehud/id6805600030)
-- #93 shopping, NotiFi: Stock Alerts for UniFi, 171 j, 6 avis : alertes de stock · [lien](https://apps.apple.com/us/app/notifi-stock-alerts-for-unifi/id6771999708)
-- #88 shopping, Jelly Tracker, 326 j, 6 avis : alertes de réassort · [lien](https://apps.apple.com/us/app/jelly-tracker-restock-alerts/id6757844507)
-- Places à prendre (leaders sans mise à jour depuis plus de 180 j) : OneTracker (2 089 j) et ParcelTrack (1 953 j), suivi de colis, 1 153 et 12 242 avis.
+**Jeunes apps qui gagnent déjà (âge < 365 j)**
+- [PennyGuard](https://apps.apple.com/us/app/pennyguard/id6818531544) : finance #44, 43 j, 9 avis, MAJ hier. Rang très haut pour 9 avis : à surveiller (finance perso, estimation).
+- [TopShort](https://apps.apple.com/us/app/topshort-shorts-remixes/id6827997660) : entertainment #98, 30 j, 13 avis, 3,0★
+- [Weightless AI](https://apps.apple.com/us/app/weightless-ai/id6782893930) : medical #83, 128 j, 14 avis
+- [Danelfin](https://apps.apple.com/us/app/danelfin-ai-stock-analysis/id6764397704) : finance #84, 134 j, analyse d'actions par IA
+- [NurseMind](https://apps.apple.com/us/app/nursemind-ai-nursing-guide/id6767489231) : medical #85, 210 j, guide infirmier IA, développeur seul
+- [AI Security](https://apps.apple.com/us/app/ai-security-clean-protect/id6783656142) : utilities #87, 162 j, nettoyeur/sécurité
+- AntiqSnap : reference #13, 422 j (légèrement hors fenêtre).
+- Places à prendre (leader sans MAJ > 180 j) : [Debt Snowball - Payoff Planner](https://apps.apple.com/us/app/debt-snowball-payoff-planner/id1478622759) (MAJ il y a 1 329 j, 1 412 avis) ; [Feed Baby](https://apps.apple.com/us/app/feed-baby-breastfeeding-app/id868611155) (2 046 j, 11 115 avis).
 
-## 🔬 App creusée #1 : My Package Delivery Tracker (Shopping)
-1. **Identification** : [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226), éditeur Planora Systems OÜ, sortie App Store 2023-08-01, MAJ il y a 20 j (notes de version génériques), Shopping, #3 shopping, 11 761 avis, 4,41★, app gratuite avec abonnement. Fondateurs : non trouvés.
-2. **Proposition de valeur** : suivi de 1 300 transporteurs dans une app. Cible : acheteurs en ligne. Prix : abonnement hebdomadaire d'environ 9 $ cité par les avis, essai de 3 jours (estimation, prix non relevé sur la fiche).
-3. **Les 3 décisions qui font l'argent** : onboarding qui promet « gratuit » avec un bouton « continuer avec la version gratuite » ; paywall au moment exact où l'utilisateur ajoute son numéro de suivi (pic d'attente) ; retour par l'inquiétude de la livraison. Source : avis.
-4. **3 traits** : ✅ émotion pour une action (« où est mon colis ? ») ; ❌ résultat en quelques secondes (le paywall bloque le résultat) ; ❌ distribution intégrée (aucune).
-5. **Ce qui manque** (200 avis US, source Apple, 118 à 1-2★) : 1) ~60 % des 1-2★ : faut payer pour suivre un colis (« Why do i need to pay to track a package. Why »), 2) ~12 % : abonnement impossible à annuler ou facturé sans usage (« Cancel FreeTrial »), 3) ~10 % : suivi vague ou colis non trouvé. Leader MAJ il y a 20 j, pas de retard de mise à jour.
-6. **Acquisition** : pubs Meta non trouvées (page d'app sûre non identifiée). Canal probable : recherche App Store sur « package tracker » (#8 du top 10 organique) et liens de suivi des boutiques qui renvoient vers l'app d'après un avis.
-7. **Stack technique** : non publié, estimation : app native, agrégateur d'API transporteurs (type 17TRACK ou AfterShip), abonnements via StoreKit.
-8. **Réplication** : complexité 4/10. Verticaux adjacents : vendeurs Etsy, importateurs AliExpress. Niche : leader gratuit qui déçoit, 7/10 places prenables sur « package tracker no subscription ». Angle Kyle : SaaS + API, marché FR (mais Mondial Relay et La Poste tiennent le FR, test « suivi colis » ÉCARTÉ). Temps de dev : 4 à 6 semaines.
+## 🔬 App creusée #1 : Ditch: Pay Off Debt Faster (finance)
+1. **Identification** : [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208), Ditch Technologies, finance. Sortie App Store 2023-09-14 (1 184 j), MAJ 2026-12-10. 4,83★ sur 5 596 notes. Top grossing finance #13. Intégration Method (paiements de dettes) : [étude de cas](https://methodfi.com/customers/ditch). Fondateurs non identifiés.
+2. **Valeur** : paiements automatiques vers prêts et cartes grâce aux arrondis des achats. Cible : gens endettés qui veulent de l'automatisation. Prix (fiche, site, avis) : essai 7 jours, 3,99 $ Basic / 9,99 $ Plus par mois d'après le site, 12,99 $/mois ou 79,99 $/an d'après la fiche, + 1 $ par paiement (avis).
+3. **3 décisions** (avis, `estimation` sur le reste) : onboarding long avec demande de note avant l'accès (6 avis le signalent) ; paywall tôt, avant toute valeur visible (« rien sans essai ») ; retour par les arrondis quotidiens et le seuil de 20 $.
+4. **3 traits** : ❌ émotion : « libre de dettes » existe, mais le produit montre peu ; ❌ résultat en secondes : le paiement met des jours et peut être annulé ; ❌ distribution : rien d'intégré.
+5. **Ce qui manque** (100 avis US, 32 à 1-2★, source litescrape) : frais et prix cumulés ~14 des 32 (44 %) : « $1 service fee every time you make a payment » ; avis forcé avant l'usage ~6 (19 %) : « The app is unusable unless you rate it » ; support, annulation, paiements annulés ~6 (19 %). MAJ il y a 1 jour : pas de retard.
+6. **Acquisition** : pubs Meta non trouvées (aucune page sûre). Autres canaux : non trouvés.
+7. **Stack** : estimation : app mobile native, API Method pour les paiements, Plaid pour les comptes (un avis : PNC non lié).
+8. **Réplication** : complexité 7/10 (paiements réglementés : à éviter) ; version sans paiement : 3/10. Niche : planificateur sans liaison bancaire, achat annuel, sans frais par paiement. Temps : 3 à 4 semaines.
 
-## 🔬 App creusée #2 : BitePal (Santé)
-1. **Identification** : [BitePal: Food Calorie Tracker](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917), Reface Lithuania UAB, sortie 2024-06-10, MAJ il y a 3 j, Santé, #14 santé, 61 637 avis, 4,67★, +320 notes/j (7 jours). Fondateurs : non trouvés.
-2. **Proposition de valeur** : photo du repas, score nutritionnel, raton qui réagit aux objectifs, jeûne et eau. Cible : femmes jeunes qui veulent perdre du poids. Prix : freemium, abo annuel avec promo à 50 % citée dans un avis ; protéines, lipides, fibres derrière le paywall.
-3. **Les 3 décisions qui font l'argent** : onboarding personnalisé (objectif de poids) ; paywall sur les macros, après la première photo ; retour par la mascotte et les rappels. Source : avis et description.
-4. **3 traits** : ✅ émotion (le raton te juge) ; ✅ résultat en quelques secondes (photo) ; ❌ distribution intégrée (partage non observé).
-5. **Ce qui manque** (200 avis US, source Apple, 10 à 1-2★) : 1) 30 % des 1-2★ : scan qui échoue ou calories fausses (« 2-3 minutes et puis une erreur »), 2) 30 % : facturation, achat non reconnu, débit après suppression, 3) 20 % : macros derrière le paywall. Peu de plaintes sur 200 avis (95 % de 4-5★) : avis récents probablement filtrés par incitation, à prendre avec prudence. Mise à jour : récente.
-6. **Acquisition** : 30 pubs Meta actives (plafond), 30 lancées depuis 7 jours, formats : vidéo 23, DCO 6, image 1. Accroches : « Feeling stuck with your weight loss? BitePal helps you stay in a calorie deficit without the stress » (×22) ; « BitePal controla tu ventana de ayuno… » (×5). Un avis cite aussi des pubs TikTok. Page : « BitePal: Fasting Coach », 2 653 likes.
-7. **Stack technique** : estimation, vision par modèle IA, base de nutriments, StoreKit.
-8. **Réplication** : complexité 5/10. Verticaux : GLP-1, grossesse, sportifs. Niche : recherche « glp-1 protein tracker » 3/10 prenables. Angle Kyle : suivi de macros en français. Temps de dev : 5 à 8 semaines. Piège : règles Apple santé.
+## 🔬 App creusée #2 : Baby Tracker! by Amila (medical)
+1. **Identification** : [Baby Tracker!](https://apps.apple.com/us/app/baby-tracker/id1444238371), Amila Tech Limited, medical. Sortie 2018-11-28 (2 935 j), MAJ 2026-12-04. 4,8★ sur 5 220 notes, gratuite. Attention : ce n'est pas l'app classée « Baby Tracker - Newborn Log » (#35, 230 615 avis) ; elle sert de proxy de ce que les parents demandent, sans rang d'argent propre. Le rang d'argent vient de Huckleberry #1, Nara #9 et Glow #36.
+2. **Valeur** : journal de tétées, sommeil, couches, tirage, mesures. USP : simple, sans articles ni jalons. Cible : parents de nouveau-nés. Prix : gratuit avec pubs (avis).
+3. **3 décisions** (`estimation`) : onboarding quasi nul ; pas de paywall (modèle pubs) ; retour par le besoin quotidien de noter chaque tétée.
+4. **3 traits** : ✅ émotion : la tranquillité d'esprit des parents épuisés (« mom fog ») ; ✅ résultat en secondes : saisie d'un tap, graphes ; ❌ distribution : aucune, le partage n'existe pas.
+5. **Ce qui manque** (100 avis US, source litescrape ; seulement 3 à 1-2★) : perte de données ~2 des 3 : « all my logs are gone » ; langue incorrecte 1. Plus parlant : dans les 3-4★, 8 avis sur 14 demandent un partage sur deux téléphones : « cannot share or combine the data we both have » (3★, mars 2026). Pas de retard de MAJ.
+6. **Acquisition** : pubs Meta non trouvées. Autres canaux : non trouvés.
+7. **Stack** : estimation : natif iOS/Android, stockage local, pubs.
+8. **Réplication** : complexité 4/10 (3/10 sans synchro, 6/10 avec). Niche : partage entre parents et suivi du tirage, face à Huckleberry cher (119,99 $/an selon un comparatif tiers). Temps : 4 semaines.
 
-## 🔬 App creusée #3 : AppClose (Productivité)
-1. **Identification** : [AppClose](https://apps.apple.com/us/app/appclose/id1019290876), AppClose Inc, sortie 2016-05-17, MAJ il y a 70 j (notes génériques), Productivité, #23 (47→23 en 1 j), 39 849 avis, 4,74★. Se déclare « 3,1 M de téléchargements » et ordonnée par les tribunaux dans 50 États (déclaré).
-2. **Proposition de valeur** : messages, appels enregistrés, calendrier, paiements entre parents. Cible : parents séparés, souvent contraints par un juge. Prix : gratuit jusqu'au 2026-01-01, puis 7,99 $/mois (web) ou 8,99 $ (app) après 60 j d'essai (source web), par parent.
-3. **Les 3 décisions qui font l'argent** : contrainte judiciaire (le client est obligé de s'inscrire) ; paywall sur calendrier et messages après la bascule payante ; rétention par l'historique utilisable au tribunal. Source : avis et site.
-4. **3 traits** : ✅ émotion forte (conflit) ; ❌ résultat en secondes ; ✅ distribution intégrée (le juge impose l'app à l'autre parent).
-5. **Ce qui manque** (200 avis US, source Apple, 174 à 1-2★) : 1) ~35 % : notifications absentes ou en retard, 2) ~25 % : devenu payant alors que l'app est imposée par le tribunal (« No longer free »), 3) ~20 % : support absent, appels et paiements en échec. Mise à jour il y a 70 j, sous le seuil de 180 j.
-6. **Acquisition** : 0 pub Meta active (page AppClose, 4 299 likes). Canal principal : recommandation des avocats et juges.
-7. **Stack technique** : estimation, VoIP, Plaid pour les paiements (cité dans un avis), app native.
-8. **Réplication** : complexité 8/10 (appels enregistrés, paiements, valeur légale). Niche : calendrier de garde seul, mais le test « custody calendar » est ÉCARTÉ (demande trop faible, 8/10 prenables, 7 micro-apps à 0 avis). Angle Kyle : non retenu. Temps de dev : 3 à 4 mois.
+## 🔬 App creusée #3 : AntiqSnap: Antique Identifier (reference)
+1. **Identification** : [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120), Next Vision Limited, reference. Sortie 2025-10-15 (422 j), MAJ 2026-12-01. 4,67★ sur 31 578 notes. Top grossing reference #13. Revenu : estimations tierces de 250 à 400 k$/mois, non fiables ([AppstoreSpy](https://appstorespy.com/android-google-play/com.antiqueworth.identifier-trends-revenue-statistics-downloads-ratings)).
+2. **Valeur** : photo → nom, fourchette de valeur, rareté, carnet de collection. Cible : héritiers, brocanteurs, revendeurs. Prix : annuel ~39,99 $ (avis), essai de 3 à 7 jours selon les sources.
+3. **3 décisions** (avis, sinon `estimation`) : onboarding vers un essai obligatoire (« Unless you sign up… no functionality ») ; paywall avant le premier résultat, au pic de curiosité ; retour par le carnet de collection (estimation).
+4. **3 traits** : ✅ émotion : « combien vaut l'objet de grand-mère ? » ; ✅ résultat en secondes : une photo ; ❌ distribution : rien d'intégré.
+5. **Ce qui manque** (100 avis US, 58 à 1-2★, source litescrape) : facturation surprise après essai ou « gratuit » trompeur ~28 (48 %) : « charged $39.99 anyway after I cancelled » ; valeurs fausses ~9 (16 %) : « prices pulled from active listings, not sold prices » ; annulation impossible ~6 (10 %). MAJ récente.
+6. **Acquisition** : pubs Meta non trouvées (les pages trouvées étaient hors sujet). Canaux : comparatifs SEO (au moins 5 blogs « best antique apps »).
+7. **Stack** : estimation : vision par IA + recherche d'objets similaires sur annonces eBay/Etsy (un avis).
+8. **Réplication** : complexité 5/10 (la difficulté est la donnée de prix des ventes réelles). Niche : prix annuel visible avant l'essai, fourchette sur ventes conclues. Temps : 4 à 6 semaines.
 
 ## 📈 Tendances Émergentes
-**Accroches publicitaires** : une seule app creusée fait de la pub Meta mesurable (BitePal, 30 pubs). Son accroche répétée ×22 : « bloqué dans ta perte de poids ? … sans stress, sans obsession » avec une mascotte qui juge. À retenir : une émotion plus un personnage, pas une fonction.
+**Accroches publicitaires** : aucune pub Meta trouvée sur les 3 apps (pages d'app introuvables) ; rien à comparer ce jour.
 
-**Autres signaux** :
-- Les paywalls durs qui promettent « gratuit » génèrent des 1★ massifs : 113 des 200 derniers avis de My Package Delivery Tracker et 151 de ceux d'AppClose, liés au prix ou à la bascule payante.
-- Le trafic vient de plus en plus de Google et de ChatGPT, d'après un post déclaré (brandonholt94, 4 134 $ MRR en 43 jours).
-- Shopping : les petites apps utilitaires (colis, alertes de stock, penny list) entrent au top grossing avec moins de 100 avis (Tracko 96→37).
-- Demande : « calorie counter app » chute de 74 000 à 18 100/mois, « spanish learning app » de 49 500 à 5 400, « co-parenting app » de 49 500 à 9 900 (courbes treg, peut refléter des changements de mesure Google, estimation).
-- HN : « Gemini Transcribe 1 » (459 pts) et « Cekura » (voix IA) : la voix reste active mais hors périmètre de ce rapport. GitHub Trending : openui, omlx, openworker, Infisical, outils d'agents et d'inférence locale.
-- Limite : 12 des 24 tests App Store ont échoué (Apple HTTP 403, secours treg épuisé) et Reddit est revenu vide.
+**Autres signaux**
+- Les avis les plus durs viennent de la **facturation** : frais par paiement (Ditch), essai qui facture quand même (AntiqSnap), 24 des 143 avis 1-3★ de Huckleberry sur la facturation (source tierce). Un prix lisible avant l'essai est un argument de vente.
+- Les petites apps d'IA avec peu d'avis grimpent vite dans medical et finance (PennyGuard 9 avis #44, Weightless AI 14 avis #83) : à relire dans les prochains runs.
+- Gros acteurs IA : Claude Duet entre à #38 en productivity (419 avis), Grok Bot #9 (+398 notes/j) : à ne pas copier.
+- HN : GPT-6.3 Astra et la discussion sur le TRACE Act dominent ; rien d'exploitable pour un produit grand public.
+- Limites de ce run : Reddit vide, `demand` en 402, 6 tests App Store en échec Apple 403.
