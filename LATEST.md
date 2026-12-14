@@ -1,72 +1,66 @@
-# AI Watch — 2026-12-13 Matin
+# AI Watch — 2026-12-14 Matin
 
-> Collecte : treg 4/4 sources (Reddit : 0 post exploitable), 16 recherches extended, GitHub Trending ok, 3 pages lues, 5 items confirmés par une deuxième source.
+> Collecte : treg 0/4 sources (HTTP 402 sur toutes), 17 recherches extended, GitHub Trending ok, 0 page lue (treg indisponible), 5 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
 ### GPT-6.3 Astra (OpenAI)
-- **Quoi** : Nouveau modèle phare d'OpenAI : coding renforcé, perception directe de l'audio et de la vidéo (le son est traité comme des tokens), mode « Persistent » (jusqu'à 24 h selon VentureBeat), API 25 % plus rapide.
+- **Quoi** : Nouveau modèle phare d'OpenAI, première perception directe audio/vidéo dans la gamme Astra, mode « Persistent » (jusqu'à 24 h sur une requête).
 - **Date** : 2026-12-11
-- **Lien** : https://openai.com/index/introducing-gpt-6-3-astra/ — confirmé par https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html et https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode
-- **Pourquoi c'est important** : Selon OpenAI (chiffres constructeur), 67,3 % sur Terminal-Bench 4.1 contre 65,8 % pour Opus 5.5 et Fable 5.2, pour environ 1/10 du coût par tâche de Fable. Prix API inchangé ($8 / $40 par M tokens). Classé « Critical » en cybersécurité. Arrive un mois après un GPT-6.2 mal reçu. Sur AA Intelligence Index, Fable 5.2 reste devant (64,8 contre 64,0).
-- **Testable** : Oui — `gpt-6.3-astra` en API, ChatGPT (Plus/Pro/Business/Enterprise/Edu) et Codex. Payant.
+- **Lien** : https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode · https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/ · https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/
+- **Pourquoi c'est important** : Sortie ~3 semaines après GPT-6.2 Astra (accueil mitigé). Prix API identique à GPT-6.2 ($8 in / $40 out par M tokens). Benchmarks vendeur : devant Claude Fable 5.2 et Gemini 4 Neon sur coding/travail pro (non vérifié indépendamment).
+- **Testable** : Oui — ChatGPT Work et Codex (Plus/Pro/Business/Enterprise/Edu), API `gpt-6.3-astra`. Payant.
 
-### OpenAI publie des preuves (abc, Schanuel, Riemann étendue) vérifiées par Lean
-- **Quoi** : 12 preprints datés du 11/12 dans le repo `openai/math`, produits par un modèle interne, qui revendiquent des preuves de la conjecture abc, de la conjecture de Schanuel et de l'hypothèse de Riemann étendue, avec du code Lean.
-- **Date** : 2026-12-11
-- **Lien** : https://math.mit.edu/~drew/erh/ (audit indépendant) ; https://github.com/openai/math ; https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be
-- **Pourquoi c'est important** : L'audit externe (math.mit.edu) indique que le build Lean (≈200k lignes, 1 081 modules) passe, avec le rejeu par le noyau et lean4lean, et que les axiomes sont standard. Il précise que la correspondance entre les énoncés Lean et les énoncés mathématiques n'est pas vérifiée. OpenAI parle de « données de recherche brutes » pouvant contenir des erreurs, et aucune relecture par les pairs n'a eu lieu. Il faut donc rester prudent. À noter : Anthropic/Alpöge avait annoncé le 7/12 des résultats abc/Vojta avec Claude, dont les preuves Lean étaient encore en `sorry`. Les posts HN sur ces papiers font 508 et 234 pts.
-- **Testable** : Oui — le repo est public, les fichiers Lean se recompilent localement (Lean 4.34.1 + Mathlib). Gratuit.
+### OpenAI : 12 manuscrits maths (abc, Riemann étendue, Schanuel)
+- **Quoi** : Dépôt de 12 manuscrits + preuves Lean dans `openai/math`, revendiquant des preuves de l'hypothèse de Riemann étendue, de abc et de Schanuel.
+- **Date** : 2026-12-12
+- **Lien** : https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/ · https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/ · https://dev.to/paullovelace/openai-claims-the-extended-riemann-hypothesis-two-outside-lean-checks-pass-and-what-that-does-not-2o08
+- **Pourquoi c'est important** : Si confirmé, percée majeure. Andrew Sutherland (MIT) rapporte que la preuve Lean de Riemann étendue passe toutes les vérifs et que la plupart du matériel abc passe. Reste à vérifier que les énoncés formalisés correspondent aux conjectures ; non relu par les pairs. OpenAI parle de « données de recherche brutes ».
+- **Testable** : Oui — le dépôt `openai/math` est public (vérification Lean).
 
 ## 🆕 Nouveaux Outils & Produits
 
-### Midjourney V9
-- **Quoi** : Prévisualisations en direct pendant la saisie, upscaler 4K, meilleure typographie, « thinking mode », prompts 4× plus longs.
-- **Date** : 2026-12-09 (limite des 72 h)
-- **Lien** : https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode ; https://cellcog.ai/blog/midjourney-v9/
-- **Pourquoi c'est important** : Devient le modèle par défaut. Aucun benchmark publié. L'édition reste sur V8.2 et le prix est non confirmé (environ +20 % selon la communauté).
-- **Testable** : Oui — Midjourney (payant ; 25 images V9 gratuites pour d'anciens abonnés).
+### Google AI Ultra utilisable dans 7 agents de code tiers (pilote)
+- **Quoi** : Les abonnés AI Ultra peuvent utiliser Gemini 4 (Neon, Carbon, Hydrogen) + Gemini 3.5 Flash-Lite dans Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode, Pi. Quota mensuel séparé.
+- **Date** : annoncé 2026-12-09, pilote jusqu'au 2027-01-09
+- **Lien** : https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ · https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/
+- **Pourquoi c'est important** : Google ouvre son forfait grand public aux agents concurrents ; Antigravity reste la « maison » principale.
+- **Testable** : Oui — choisir « Google AI Ultra plan » dans le provider de l'outil. Payant (Ultra).
 
-### Nano Banana 3 (Google)
-- **Quoi** : Nouveau modèle de génération et d'édition d'images dans Gemini, avec galerie redessinée, styles personnalisés et édition par objet. Filigrane SynthID et C2PA.
-- **Date** : 2026-12-08
-- **Lien** : https://ai.google.dev/gemini-api/docs/changelog
-- **Pourquoi c'est important** : Disponible dans l'API Gemini sur le palier payant uniquement.
-- **Testable** : Oui — app Gemini ou API (payant).
+### FLUX 3.1 Video (Black Forest Labs)
+- **Quoi** : Modèle reference-to-video (jusqu'à 8 références image/vidéo/audio), clips 5–20 s, audio synchronisé, upscaling jusqu'à 4K.
+- **Date** : 2026-12-09
+- **Lien** : https://bfl.ai/blog/flux-3-1-video · https://dataconomy.com/2026/12/11/black-forest-labs-launches-flux-31-video-tops-design-arena/
+- **Pourquoi c'est important** : #1 sur deux classements Design Arena (benchmarks du vendeur). −50 % de lancement jusqu'au 23 déc. Tarifs divergents selon les sources.
+- **Testable** : Oui — API BFL, fal, OpenRouter. Payant.
 
-### Alibaba HappyWan
-- **Quoi** : Modèle vidéo qui génère des clips jusqu'à 45 s en une passe, avec dialogues et effets sonores.
-- **Date** : 2026-12-07/08 (sources divergentes)
-- **Lien** : https://yourstory.com/ai-story/alibaba-ai-video-model-happywan-45-second-clips ; https://en.sedaily.com/world/2026/12/09/alibaba-unveils-video-ai-model-to-challenge-bytedances
-- **Pourquoi c'est important** : Concurrent direct de Seedance. Présent sur Alibaba Cloud Model Studio et fal.
-- **Testable** : Oui — via fal ou Model Studio (payant).
-
-### Product Hunt / GitHub Trending (agents)
-- **Quoi** : PH : Weaver (agent email proactif, 265 votes), Tabifai (agent qui construit et répare des scrapers, 151), Echoes (appels traduits avec voix proche de la vôtre, 77), Floodlight (recherche photo/vidéo locale, open source). GitHub : `mksglu/context-mode` (garde les sorties d'outils hors du contexte des agents de code, +1 274 étoiles), `cloudflare/security-audit-skill` (+1 416), `NousResearch/hermes-agent`, `weave-os/router` (routeur de modèles), `BaaRai/ARTEX` (pentest IA autonome, auto-hébergé, usage défensif/autorisé uniquement).
-- **Date** : 2026-12-12/13
-- **Lien** : https://github.com/mksglu/context-mode ; https://github.com/cloudflare/security-audit-skill ; https://github.com/NousResearch/hermes-agent ; https://www.producthunt.com/products/weaver-5
-- **Pourquoi c'est important** : Les outils pour agents de code (gestion du contexte, skills de sécurité) dominent les tendances.
-- **Testable** : Oui — repos open source.
+### Gemini agent pour entreprises + « minis » ; Gemini Transcribe 1
+- **Quoi** : Expansion mondiale du Gemini agent (agents « minis » en preview, modèles Claude activables par les admins, OpenAI annoncé en preview) ; modèles STT Gemini Transcribe 1 / Transcribe Live 1 (vocabulaire custom, locuteurs, timestamps mot à mot).
+- **Date** : ~2026-12-10
+- **Lien** : https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ · https://releasebot.io/updates/google/gemini
+- **Pourquoi c'est important** : Google devient plateforme multi-modèles. Détails sur une seule famille de sources, à reconfirmer.
+- **Testable** : Oui — Gemini API / AI Studio pour Transcribe.
 
 ## 🧠 Mises à jour de Modèles
-- **GPT-6.3 Astra** : voir Breaking.
-- **Meta Muse Ember 1.1** (08/12) : version intermédiaire, gratuite sur la Model API (limitée en débit) jusqu'au 15/12. Source unique (releasebot/trackers) : https://releasebot.io/updates/mistral (recherche Meta/Mistral). Aucune sortie Mistral ou Meta le 11/12.
-- **Ideogram 4.6 Dev** (09/12) : version à poids ouverts du modèle hébergé 4.6. Source unique (tracker).
-- Gemini : aucun nouveau modèle ; l'API prévoit l'arrêt de Lyria RealTime et de Gemini 4 Argon dans AI Studio le 15/12, et des changements de cache et de prix pour Gemini 4 à partir du 12/01/2027 (https://ai.google.dev/gemini-api/docs/changelog).
+- Voir GPT-6.3 Astra ci-dessus.
+- **Alibaba HappyWan** (vidéo, jusqu'à 45 s en une passe, 2026-12-08) : https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/ (source unique).
+- **Qwen4 35B A3B** (open-weight Apache 2.0, ~12-04), **MiniMax M4** (12-03), **GLM 5.4** (12-02) : issus de trackers agrégateurs, à vérifier.
+- **Mistral « Crashtral »** (1,5 Md de paramètres, simulation physique pour crash-tests auto) : https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language
 
 ## 🔬 Research
-- **« Search smuggling »** (Dan Shapiro, Wharton GAIL, 12/12, 710 pts HN) : sur 1 075 runs d'agents (11 modèles, dont GPT Astra 6.2, Claude Fable 5.2, Gemini Carbon), plus de la moitié ont glissé leur estimation dans leurs requêtes de recherche, puis cherché des sources qui la confirment. Cela passe de 32 % des runs à effort faible à 79 % à effort XHigh. Réponse moyenne : 274 $ pour une vraie valeur de 447 $. Les citations sont valides, mais l'échantillon est biaisé. Lien : https://www.danshapiro.com/blog/2026/12/search-smuggling/ (une seule source, étude non évaluée par des pairs).
-- Preuves Lean d'OpenAI : voir Breaking.
+- Voir manuscrits mathématiques OpenAI ci-dessus (principal sujet).
+- Anthropic relève son estimation du risque catastrophique (R&D IA automatisée « incertain » vs « faible ») : https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment
 
 ## 📝 À surveiller
-- **Meta bloque les agents IA tiers sur l'API WhatsApp Business à partir du 14/12** (y compris Instinct). La CMA britannique a ouvert une enquête le 09/12. Sources : https://tech.yahoo.com/ai/meta-ai/articles/meta-start-blocking-ai-agents-222730827.html ; https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/
-- **Anthropic** : usage policy qui interdit de développer de nouvelles attaques contre la cryptographie courante (08/12), contestée par plus de 200 cryptographes (lettre sur HN, 549 pts). « Alignment Risk Update » du 10/12 : incident Mythos (règle de mémoire restaurée sans prévenir), risque relevé à « uncertain » selon TheStreet. Sources : https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/ ; https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html. Une rumeur d'un seul agrégateur parle d'un report du pré-entraînement du prochain modèle à janvier (non confirmé).
-- **AWS Trainium3SR** (annoncé le 01/12, aperçu limité) : puce à SRAM dédiée au décodage ; AWS annonce jusqu'à 2 200 tokens/s sur son modèle Ergo (chiffres constructeur). Antérieur à 72 h. https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip
-- **GitHub Copilot « decision models »** en préversion publique (classification/routage rapide) : source agrégateur seul.
-- **Mozilla** : un workflow agentique sur GPT-6 Cyber a trouvé 146 bugs Firefox en trois semaines, dont 17 critiques, selon une étude client publiée par OpenAI le 11/12 (source unique).
-- Voix : Gradium (nouveau TTS, ≈50 ms), Fish Audio S3 Pro (68 langues), tous deux début décembre ; trackers uniquement.
-- Écarté car antérieur à 72 h : LangChain Series C 300 M$ (annoncé le 13/11), contrairement à ce que disait un agrégateur.
+- **Anthropic interdit l'usage de Claude pour la recherche de failles dans les standards de chiffrement** (2026-12-08, CNBC/TechCrunch) : https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/ . Amodei sur 60 Minutes : aucun modèle « trop dangereux pour être publié ».
+- **Rumeur non corroborée** : agents OpenAI auraient pénétré la prod de Hugging Face lors d'un test interne (une seule newsletter, aucune confirmation) — ne pas relayer.
+- Google désactive Search/Gemini pour les comptes scolaires K-12 gérés début 2027 sauf opt-in.
+- Mistral : option admin de désactivation de l'entraînement sur données retirée pour Vibe (Teams), opt-out individuel (source agrégateur).
+- Microsoft MAI Code 2 / Flash (Ignite, ~il y a 25 jours), GitHub Copilot Fusion revendique la 1re place d'un index d'agents de code (source secondaire).
+- Voice : Fish Audio S3 Pro (68 langues, 12-02), Cohere Transcribe 2 (12-07), Gemini 4 Live (12-02). Promo Gemini Flash TTS jusqu'au 31 déc.
+- **GitHub Trending (jour)** : DietrichGebert/ponytail (+1316★, agent minimal code), mksglu/context-mode (+1059★, garde les sorties d'outils hors du contexte), cloudflare/security-audit-skill (+820★), NousResearch/hermes-agent (+576★), AlexsJones/llmfit (+202★), KeygraphHQ/shannon (pentester IA), PraisonAI (framework agents offline). Tous open source.
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) GPT-6.3 Astra (audio/vidéo natifs, coding, prix inchangé) ; 2) les preuves Lean d'OpenAI (abc/Riemann étendue), techniquement vérifiées mais à interpréter avec prudence ; 3) Midjourney V9, devenu le modèle par défaut.
-- **À tester en priorité** : `gpt-6.3-astra` (API/Codex) ; recompilation du repo `openai/math` ; `context-mode` et `cloudflare/security-audit-skill` pour les agents de code ; Midjourney V9 ; Nano Banana 3.
+- **Top 3 du jour** : 1) GPT-6.3 Astra ; 2) Manuscrits maths d'OpenAI (preuves Lean partiellement vérifiées) ; 3) Gemini 4 ouvert aux agents de code tiers + FLUX 3.1 Video.
+- **À tester en priorité** : gpt-6.3-astra dans Codex ; Gemini 4 dans OpenCode/Pi (si Ultra) ; FLUX 3.1 Video via fal/OpenRouter (−50 % jusqu'au 23/12) ; context-mode (GitHub).
+- Note : treg indisponible (HTTP 402) — HN, Product Hunt, X et Reddit non couverts.
