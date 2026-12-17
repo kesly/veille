@@ -1,72 +1,89 @@
-# AI Watch — 2026-12-16 Matin
+# AI Watch — 2026-12-17 Matin
 
-> Collecte : treg 4/4 sources (Reddit : 0 post exploitable), 13 recherches extended, GitHub Trending ok, 4 pages lues, 4 items confirmés par une deuxième source (Skydive, Gemini Decision 2, Lyria 4, Kling 4.5 Preview).
+> Collecte : treg 4/4 sources (X et Reddit sont revenus vides malgré « ok »), 13 recherches extended, GitHub Trending ok, 4 pages lues, 5 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
-### OpenAI Skydive (ChatGPT pour Mac)
-- **Quoi** : mode de l'app ChatGPT Mac qui pilote l'ordinateur à la voix ou au texte, annoncé 17x plus rapide (jusqu'à 26x en mode Fastest) que le computer use existant, sur GPT-6.1 Terra. Chiffres de vitesse = revendications OpenAI.
-- **Date** : 2026-12-14 (Product Hunt le 15)
-- **Lien** : https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/ · https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/ · https://www.producthunt.com/products/openai
-- **Pourquoi c'est important** : le contrôle d'ordinateur devient interactif (temps réel, intervention possible), ce qui rapproche l'agent desktop d'un usage quotidien.
-- **Testable** : Oui, si Pro hors EEE/UK/Suisse ou Business Premium. Mettre à jour l'app Mac, icône Skydive. Payant, consomme les limites ChatGPT/Codex. Windows prévu, sans date.
+### Gemini Live 1 + Gemini Live Duplex 1 (Google)
+- **Quoi** : Live Duplex 1 est le premier modèle full-duplex de Google (voit, écoute et parle en même temps, interruptions naturelles). Live 1 remplace Gemini 4 Live comme moteur de production (70+ langues, 2000+ voix).
+- **Date** : 2026-12-16
+- **Lien** : https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ (aussi https://9to5google.com/2026/12/16/gemini-live-duplex-1/)
+- **Pourquoi c'est important** : Google annonce la 1re place de Duplex 1 sur l'Artificial Analysis Speech-to-Speech Index (chiffre rapporté par Google, non vérifié indépendamment). Concurrence directe des voice agents OpenAI/ElevenLabs.
+- **Testable** : Oui — Google AI Studio (modèle `gemini-live-duplex-1`), Live 1 en déploiement dans l'app Gemini. Prix non communiqués.
 
-### Google Gemini Decision 2
-- **Quoi** : « decision model » : au lieu de générer du texte, il renvoie des probabilités pour 1 à 1000 questions oui/non, choix multiples ou grilles, sur texte, image, audio, vidéo et PDF. Indice Artificial Analysis Decision : 79 (+13), 120-170 ms, 0,10 $/M tokens en entrée, sortie gratuite.
-- **Date** : 2026-12-15
-- **Lien** : https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ (source primaire lue, confirmée par plusieurs médias)
-- **Pourquoi c'est important** : un format de modèle différent (classification/scoring massif sans coût de sortie), utile pour modération, tri et évals LLM-as-judge.
-- **Testable** : Oui, Google AI Studio (Gemini Decisions API, palier gratuit), modèle `gemini-decision-2`, en Preview. Payant sinon.
+### Gemini Titanium (Google DeepMind)
+- **Quoi** : modèle frontier dédié à la cyberdéfense (découverte de vulnérabilités, patchs, red teaming).
+- **Date** : 2026-12-16
+- **Lien** : https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ (aussi https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html)
+- **Pourquoi c'est important** : modèle volontairement non public, réservé aux partenaires via le nouveau tier « Fairwind Beacon ». Illustre la tendance des modèles cyber à accès restreint.
+- **Testable** : Non — partenaires vétés uniquement (Wiz Red Agent en préversion privée).
+
+### OpenAI Skydive (agent vocal de contrôle du Mac)
+- **Quoi** : contrôle du Mac par la voix dans l'app ChatGPT desktop (voit l'écran, clique, tape).
+- **Date** : 2026-12-14 (les sources divergent sur le jour : 14 ou 15)
+- **Lien** : https://releasebot.io/updates/openai
+- **Pourquoi c'est important** : a immédiatement généré une vague de clones open source (voir ci-dessous). Dépasse un peu la fenêtre de 24 h mais reste dans les 72 h.
+- **Testable** : Oui — payant : Pro hors EEE/UK/Suisse, et Business Premium.
 
 ## 🆕 Nouveaux Outils & Produits
 
-### Lyria 4 (Google DeepMind), musique
-- **Quoi** : génération de morceaux jusqu'à 5 min (48 kHz stéréo), plan de chanson avant rendu, édition par section ou stem, génération à partir de ses propres enregistrements. SynthID. Prix API incertain (0,10 $/morceau selon une doc, non confirmé).
+### Alternatives open source à Skydive (Opensky, OpenDive, Freefall, open-skydive…)
+- **Quoi** : une dizaine de projets homonymes ou proches ; Opensky (saadkamal) approche 460 pts sur HN, OpenDive 79 votes sur Product Hunt.
+- **Date** : 2026-12-15 à 17
+- **Lien** : https://github.com/saadkamal/opensky · https://saadkamal.github.io/opensky/
+- **Pourquoi c'est important** : agents voix + écran multi-modèles (Gemini Live, OpenAI Realtime, Ollama). Projets expérimentaux, noms ambigus : vérifier le propriétaire du repo avant d'installer.
+- **Testable** : Oui — open source (MIT/Apache selon le projet), clé API à fournir.
+
+### Lyria 4 (Google) — musique
+- **Quoi** : génération/édition de morceaux de 45 s à 5 min avec « song plan » horodaté, édition par stems/sections, SynthID.
 - **Date** : 2026-12-15
-- **Lien** : https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
-- **Pourquoi c'est important** : passe de « prompt → clip » à un workflow de co-production éditable.
-- **Testable** : Oui, Flow Music, AI Studio, API Gemini, app Gemini (Ultra pour l'accès complet). Payant.
+- **Lien** : https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/
+- **Pourquoi c'est important** : édition ciblée d'une section sans régénérer le tout. Données d'entraînement non précisées. Prix (~0,10 $/morceau) rapporté par une seule source.
+- **Testable** : Oui — Flow Music, Gemini API, AI Studio ; app Gemini en préversion Ultra. Payant.
 
-### Kling 4.5 Preview (vidéo)
-- **Quoi** : clips de 3 à 45 s en une passe, mode brouillon 480p puis rendu 1080p, audio synchronisé (18+ langues), accès site, MCP et API.
-- **Date** : 2026-12-14 (dates variables selon les sources)
-- **Lien** : https://www.accessnewswire.com/newsroom/en/sports-leisure-and-entertainment/kling-ai-launches-kling-4.5-preview-bringing-45-second-video-gener-1553326
-- **Pourquoi c'est important** : durée unitaire record et brouillon pas cher pour itérer.
-- **Testable** : Oui (abonnement Kling), preview, reference-to-video pas encore ouvert.
+### HyperFrames (HeyGen) — GitHub Trending
+- **Quoi** : éditeur vidéo open source : on écrit du HTML, rendu en MP4, pensé pour Claude Code / Codex.
+- **Date** : trending 2026-12-17 (+2118 étoiles/jour)
+- **Lien** : https://github.com/heygen-com/hyperframes
+- **Pourquoi c'est important** : vidéo programmable pilotée par agents de code.
+- **Testable** : Oui — open source.
 
-### Product Hunt du jour (agents / voix)
-- **Quoi** : Krisp Voice Isolation API (273 votes, voice agents), SciSpace API (agent de recherche en un appel, 211), Claude Widgets iOS (151), Cloudflare Clef 2 (modèle de décision sur Workers AI, 123), Stack Overflow for Agents (109), Sakana Code (open source, 87), AgentJam (open source, 75).
-- **Date** : 2026-12-15/16
-- **Lien** : https://www.producthunt.com/products/krisp · https://www.producthunt.com/products/cloudflare · https://www.producthunt.com/products/stack-overflow
-- **Pourquoi c'est important** : confirme la montée de l'infrastructure pour agents (isolation voix, annuaire, mémoire).
-- **Testable** : Oui, selon l'outil (détails non vérifiés, source unique Product Hunt).
-
-### Voice AI : Gradium Phonon
-- **Quoi** : TTS open source de 31M/40M paramètres, tourne sur appareil, modèles anglais de 11,5 Mo.
-- **Date** : ~2026-12-14/15 (âge indiqué par un agrégateur, non vérifié)
-- **Lien** : https://gradium.ai/blog/phonon-gets-smaller-dec-2026
-- **Pourquoi c'est important** : TTS embarqué ultra léger.
-- **Testable** : Oui (open source).
+### Autres (Product Hunt, source unique, non confirmés)
+- Kea (agents qui rejoignent vos appels, 285 votes), Paradev Cloud (coding agents en cloud, 183), Gleap 2 (tickets → code mergé, 160), Zots (couche agent-à-agent, 115), viewtower.ai (sync de skills d'agents, open source, 130). Liens : https://www.producthunt.com/products/kea-by-heard-labs · https://www.producthunt.com/products/superset-5 · https://www.producthunt.com/products/gleap
 
 ## 🧠 Mises à jour de Modèles
-- Gemini Decision 2 et Lyria 4 : voir ci-dessus.
-- DeepSeek V4.1 Flash 1214 (14/12) et GPT-6.3 Astra (11/12) apparaissent dans des agrégateurs seulement, non confirmés : voir « À surveiller ».
+
+### Nemotron 3.5 Decision (NVIDIA)
+- **Quoi** : modèle ouvert ~8B qui choisit parmi des options données (choix d'outil, vérif de sécurité, triage), pour agents.
+- **Date** : 2026-12-15
+- **Lien** : https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents/
+- **Pourquoi c'est important** : brique de routage légère tournant sur un seul GPU ; poids, checkpoints et recettes sous licence OpenMDW 1.1. Benchmarks non vérifiés.
+- **Testable** : Oui — Hugging Face, OpenRouter, build.nvidia.com.
+
+### Muse Ember 1.1 (Meta)
+- **Quoi** : petit modèle multimodal efficace pour sous-agents (≈ moitié du coût par tâche vs 1.0, contexte 1M tokens).
+- **Date** : 2026-12-08 (hors fenêtre 72 h, mais en tête de HN aujourd'hui)
+- **Lien** : https://dev.meta.ai/models/muse-ember
+- **Pourquoi c'est important** : option bon marché pour les harnesses d'agents.
+- **Testable** : Oui — API Meta (payant).
+
+### Autres modèles récents (> 24 h, pour mémoire)
+- GPT-6.3 Astra (OpenAI, 2026-12-11, une seule source) ; DeepSeek-V4.1-Flash-1214 (open weights, 2026-12-14, une seule source).
 
 ## 🔬 Research
-- OpenAI aurait publié le 14/12 un manuscrit de preuve de la conjecture de Beal avec formalisation Lean. Non évalué par des pairs, source unique : https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-15-openai-beals-conjecture-proof-anthropic-agent-teams-renesas-fab/
-- HarnessKG (mémoire hypergraphe pour le context engineering) : https://arxiv.org/abs/2612.19018 (arXiv, 53 pts HN).
-- Voyage AI, compression sans perte avec LLM « bien plus rapide » : https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/
+- Alpöge–Anon–Claude : théorèmes supplémentaires après les 41 déjà publiés : https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html (HN, non revérifié).
+- Anthropic Economic Index (décembre) : productivité plus forte dans les secteurs les plus exposés à l'IA, causalité non établie (via digests, non vérifié sur la source primaire).
+- OpenAI revendique une preuve de la conjecture de Beal : une seule source, à traiter avec prudence.
 
 ## 📝 À surveiller
-- **GitHub Trending** : heygen-com/hyperframes (éditeur vidéo open source HTML→MP4, +3193 étoiles), BitterSecurity/Decepticon (agent offensif pour red teams, +1685), NousResearch/hermes-agent (+672), mksglu/context-mode (garde les sorties d'outils hors du contexte, +968), obra/superpowers, mattpocock/skills.
-- **Talos Engine** : moteur de jeu en Rust pour le « vibe coding » (post X, 10,7k likes, source unique) : https://x.com/SeanPinnock/status/2132888284900606079
-- **Perplexity « Browser in the Agent API »** (page lue : exemple de run à 0,14 $) : https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api
-- **Politique** : lettre ouverte pour protéger l'open-weight (TRACE Act H.R. 11301) https://openintelligence.foundation/protect-open-models/ ; OpenAI demande une agence fédérale de l'IA ; fin du fine-tuning self-serve d'OpenAI (15/12, source unique).
-- **Anthropic** (agrégateurs, non vérifié) : Amodei dans 60 Minutes, entrée annoncée au Nasdaq-100 le 21/12, litige avec un comité parlementaire britannique.
-- **Sécurité** : rapports de piratages assistés par IA (Mythos 5, Meta) et lettre de 500 chercheurs, source unique par item.
-- **Gemini** : nouvel onglet Agent dans l'app (14/12), Gemini 4 ouvert à 7 outils de code tiers jusqu'au 9/01/2027 (Ultra).
-- Fly.io Sprites 2 (121 pts HN), « Principles of Loop Engineering » (545 pts HN), Manifest (60 M$ seed, évaluation d'agents/Harbor).
+- « Fable Next » : des utilisateurs de Claude Code rapportent un routage vers un modèle Anthropic non annoncé. Rumeur non confirmée : https://www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next/
+- Anthropic : « Sign in with Claude » (bêta), restrictions cryptographie (début déc.), 43 000 agents internes.
+- Google : règlement FTC à 1 Md$ avec option de désactivation d'AI Mode pour les écoles (Reuters via HN).
+- Nvidia suspend des expéditions de puces vers la Chine ; Cyera lève 1 Md$ (Série H, 20 Md$) ; Instinct 1 Md$ (Série C, 10 Md$).
+- MCP : prochaine spec repoussée au 30 mars 2027 (source secondaire).
+- Sécurité : agents IA exploitant des failles fraîchement patchées (Citrix NetScaler) ; HN : Allstate attaqué en continu par des outils IA.
+- Microsoft MAI Code 2, pilote Gemini 4 dans 7 outils de code tiers jusqu'au 9 janvier 2027.
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) OpenAI Skydive, 2) Gemini Decision 2, 3) Lyria 4.
-- **À tester en priorité** : Gemini Decision 2 (AI Studio, gratuit pour prototyper), Lyria 4 (AI Studio / Gemini API), Gradium Phonon (open source), hyperframes (open source, GitHub).
+- **Top 3 du jour** : 1) Gemini Live Duplex 1 / Live 1 ; 2) Gemini Titanium (cyber, accès restreint) ; 3) Skydive d'OpenAI et l'explosion de clones open source.
+- **À tester en priorité** : Gemini Live Duplex 1 dans AI Studio ; Nemotron 3.5 Decision (open, 1 GPU) ; Lyria 4 via Gemini API ; HyperFrames (open source).
