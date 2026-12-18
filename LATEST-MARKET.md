@@ -1,220 +1,225 @@
-# 🔥 Market Scan — 2026-12-17
+# 🔥 Market Scan — 2026-12-18
 
-> Collecte : treg 5/5 sources, 22 tests App Store (source apple ou treg ; 2 recherches sans résultat, Apple 403), 14 recherches extended, GitHub Trending ok, 4 pages lues, 3 candidats creusés. Reddit : section vide côté treg, non couverte (WebSearch sans résultat daté).
+> Collecte : treg 5/5 sources, 22 tests App Store (source apple ou treg), 3 recherches extended, GitHub Trending ok, 2 pages lues, 3 candidats creusés (fiches App Store lues : 3).
 
 ## 📊 Résumé Exécutif
 - Apps au radar : 15 · creusées : 3
-- Mon pari : Pari #1, scanner alimentaire à scans gratuits (À CREUSER, 6,6/10)
-- Twist Lab : 22 twists testés, 0 BUILD, 13 À CREUSER, 9 ÉCARTÉS. Aucun BUILD : la colonne Argent du test est restée ❌ partout, donc tous les paris sont à valider avant de coder.
+- Mon pari : Pari #1 Bourses d'études, résultats visibles avant le paywall (À CREUSER, 6.2/10)
+- Twist Lab : 18 twists testés, 0 BUILD, 12 À CREUSER, 6 ÉCARTÉS
+- Alerte honnête : aucune recherche testée ne passe le test « Argent » (aucune petite app vue en top grossing sur les 14 derniers jours dans ces recherches) : les paris sont des À CREUSER, pas des BUILD.
 
 ## 🧭 Où l'argent se déplace
 | Niche (catégorie) | Mouvement | Demande Google US | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Penny deals et soldes cachés (shopping) | Scavenger →#8, Hidden Clearances #13, Doggo Eats nouveau→58, YellowTagFinder 99→67 ; shopping : 28 apps bougent en 9 j | « penny items app » 170/mois, CPC 18,29 $, pic 390 en été ; « clearance finder app » 40, CPC 18,49 $, en hausse | Scavenger 4,81★/720 avis, 9 des 21 avis récents à 1★ (stocks faux, 47 $/mois) ; Penny Deal Scanner 3,6★/91 avis | À creuser : CPC très élevé, leaders mal notés, mais données fragiles et marques tierces |
-| Scanner alimentaire (santé) | Exposr nouveau→71 ; Exposr Shop (Walmart, Target) ; Bevel 61→46 | « food scanner app » 6 600/mois, CPC 2,31 $, 2 900 en ce moment après pic 14 800 | Exposr 4,7★/5 809 avis, 54 % de 1★ sur 100 avis (paywall) ; Yuka 103 667 avis ; Ivy 10 710 | À creuser : 5/10 prenables, plainte paywall comptée |
-| Langue des signes (éducation) | Ziggy 92→75, ASL Bloom, Lingvano ; Knowunity +334 notes/j (autre niche éducation) | « learn asl » 18 100/mois (22 200 récent, en hausse), CPC 1,87 $ ; « sign language app » 2 400 | Ziggy 4,78★/8 353 avis, 27 % de 1★ (paywall) ; Lingvano 123 642 avis | À creuser : demande qui monte ; FR : Anna LSF 1 739 avis |
-| Suivi de colis (shopping) | TrackPack #4 (2 174 avis, 3,8★), My Package Delivery Tracker #3, Parcels 68→51 | « package tracker app » 210/mois, CPC 3,21 $ | Notes 3,5-3,8★ pour 2 des 4 | À creuser : faible demande Google, déjà proposé |
-| Alertes de stock (shopping) | Squish Alert NeeDoh 82→34, HotStock #7, Sneaker Drops 57→40 | « in stock alerts app » 50/mois, 90 récent, CPC 2,48 $ | Marques tierces (NeeDoh) | Non : piège de marque |
-| Sports : cricket, cartes (sports) | Cricbuzz 81→23, Willow 23→12, StarSnap 52→42 | « sports card scanner » 4 400/mois, CPC 2,54 $, en hausse (6 600) | Card Ladder #5 4,9★ ; Cowboy+ 2,7★ | À creuser : cartes ; données de prix à licencier |
-| Photo IA (photo et vidéo) | Higgsfield nouveau→84, Pollo 93→69, Lensa 76→57 | non testé | Concurrence de gros acteurs IA | Non : course aux modèles |
-| Cycle et santé femme (santé) | Clue 50→34 (410 355 avis) | « cycle tracker » 8 100/mois, CPC 5,42 $ | Leaders installés | Non : règles santé |
+| Suivi et résiliation d'abonnements (finance) | PennyGuard 98→19 (9 j), Bord 68→38, Submo #89 | « subscription cancel app » 1 900/mois, CPC 18.53 $, stable ; « subscription tracker app » 1 300, CPC 14.97 $, en baisse (3 600→720) | Rocket Money (416 854 avis), Bobby (8 061 avis, MAJ il y a 373 j) ; PennyGuard : 2 avis 1★ sur 7 « ne voit pas Apple » | **À creuser** : 7/10 prenables, mais demande qui s'érode |
+| Bourses d'études (éducation) | Scholarly 78→63 (7 j) | « no essay scholarships » 9 900/mois, CPC 9.11 $ ; « scholarship app » 2 400, CPC 15.76 $, en hausse (1 900→3 600) | Scholarly 4.7★/5 745 avis mais 78 % de 1-2★ écrits ; Going Merry MAJ il y a 293 j | **Oui** : plainte paywall claire, demande saisonnière |
+| Sous-titres en direct, malentendants (médical) | Hearing Buddy 45→8 (9 j) | « live caption iphone » 590/mois, CPC 24.83 $ ; « live captions app » 390, CPC 10.70 $ | Hearing Buddy 4.2★, prix 59-89.99 $/an ; fonction native Apple gratuite | **À creuser** : risque de la fonction native |
+| Scribes médicaux IA (médical, voix) | Conveyor 53→37, Commure 93→48, Chartnote →26 | « ai medical scribe » 1 900/mois, CPC 28.09 $ | Acteurs B2B, régulation | **Non** : régulation et ventes B2B |
+| Séries courtes (divertissement) | BlinkDrama, Joyshort, Vigloo entrent | « short drama app » 2 400/mois, CPC 4.75 $ | ReelShort #8 | **Non** : contenu et studio |
+| Convertisseurs catalytiques (référence) | Cat DB nouveau→#77 (75 avis) | « catalytic converter price » 18 100/mois, CPC 1.14 $, stable | Cat DB, 4.71★, MAJ il y a 14 j | **À creuser** : volume élevé, CPC faible, données à constituer |
+| Pièces et cartes (référence) | TCG Scanner Kardo, ChatCoin entrent | « coin identifier app » 6 600, en baisse ; « tcg card scanner » 4 400, concurrence HIGH | Collectr #6 | **Non** : marques déposées, HIGH |
+| Rembourser ses dettes (finance) | Debt Payoff Planner 85→64 | « debt payoff app » 720/mois, CPC 15.52 $ | Ditch #12 | **Non pour ce run** : exploré 3 fois déjà |
 
-Vitesse des notes citée : Knowunity +334/j, Gizmo +132/j, BitePal +110/j ; Exposr et Ziggy absents du bloc (plus de 100k exclu ou non listé). Voix : aucune niche vocale retenue.
+Vitesse des notes : Gizmo AI Tutor +141/j et Knowunity +345/j (éducation) montrent que l'éducation par IA draine des téléchargements ; BitePal +115/j (santé).
 
 ## 🧪 Twist Lab
-**Exposr (scanner alimentaire)**
+Argent ❌ partout : le test ne trouve aucune petite app de ces recherches dans le top grossing des 14 derniers jours (historique court). À lire comme « non prouvé », pas « prouvé faux ».
 
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+**Scholarly (éducation)**
+
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Scans gratuits avant paywall | food scanner free | ✅ 5 apps ≥1 000 | ✅ 5/10 | ❌ | À CREUSER | Yuka et Bobby tiennent le haut |
-| Niche plus étroite | Aliments ultra-transformés | ultra processed food scanner | ✅ | ✅ 5/10 | ❌ | À CREUSER | Ivy et Olive déjà là |
-| Nouveau marché | Scanner en français | scanner alimentaire (FR) | ✅ | ✅ 7/10 | ❌ | À CREUSER | Yuka 296 601 avis |
-| Nouveau marché | Additifs en français | additifs alimentaires (FR) | ✅ | ✅ 5/10 | ❌ | À CREUSER | Yuka, Foodvisor |
-| Nouveau public | Parents, aliments bébé | baby food scanner | ❌ 0/mois | ✅ 6/10 | ❌ | ÉCARTÉ | Demande Google nulle |
-| Niche plus étroite | Sans gluten | gluten free scanner | ❌ | ✅ 6/10 | ❌ | ÉCARTÉ | Demande trop faible |
-| Nouveau public | Croquettes | dog food scanner | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | 20 recherches/mois |
-| Niche plus étroite | Huiles de graines | seed oil scanner | ❌ 10/mois | ✅ 6/10 | ❌ | ÉCARTÉ | Aucune demande |
+| Plainte n°1 corrigée | Résultats visibles avant toute saisie | no essay scholarships | ✅ 9 900/mois | ✅ 7/10 | ❌ | À CREUSER | Aucune petite app qui gagne vue |
+| Nouveau format | Suivi des candidatures et échéances | scholarship tracker | ✅ 4 apps ≥ 1 000 notes | ✅ 7/10 | ❌ | À CREUSER | Aucune petite app qui gagne vue |
+| Niche plus étroite | Bourses infirmières | nursing scholarships | ✅ 7 apps | ✅ 3/10 | ❌ | À CREUSER | Leaders installés (3/10 prenables) |
+| Nouveau public | Master et doctorat | grad school scholarships | ✅ 5 apps | ✅ 6/10 | ❌ | À CREUSER | Aucune petite app qui gagne vue |
+| Nouvelle saison | Échéances à venir | scholarship deadlines | ✅ 4 apps | ✅ 7/10 | ❌ | À CREUSER | Saisonnalité, pas de preuve d'argent |
+| Nouveau marché | Bourses en France | fr:bourses etudes | ❌ 0 app ≥ 1 000 | ✅ 10/10 | ❌ | ÉCARTÉ | Demande trop faible |
 
-8 twists testés : 0 BUILD, 4 À CREUSER, 4 ÉCARTÉS
+**PennyGuard (finance)**
 
-**Scavenger (penny deals)**
-
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Stocks vérifiés seulement | penny finder | ✅ | ✅ 6/10 | ❌ | À CREUSER | Scavenger, Penny, Hidden Clearances |
-| Niche plus étroite | Article à 1 cent | penny items | ✅ | ✅ 6/10 | ❌ | À CREUSER | Mots portés par Dollar General |
-| Nouveau format | Scanner de soldes généraliste | clearance scanner | ✅ 6 apps | ✅ 10/10 | ❌ | À CREUSER | Résultats surtout scanners de documents |
-| Nouveau format | Erreurs de prix | price error alerts | ✅ 4 apps | ✅ 8/10 | ❌ | À CREUSER | 10 recherches Google/mois |
-| Nouveau marché | Erreurs de prix en France | erreur de prix (FR) | ❌ 0 | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune demande |
-| Nouveau marché | Bons plans en France | bons plans promo (FR) | ✅ 8 apps | ❌ 2/10 | ❌ | ÉCARTÉ | Leaders installés |
+| Plainte n°1 corrigée | Lire l'écran Abonnements, sans lien bancaire | apple subscription manager | ✅ 5 apps | ✅ 5/10 | ❌ | À CREUSER | Recherche portée par une marque : à remplacer par « subscription tracker » (À CREUSER, 7/10) |
+| Niche plus étroite | Essais gratuits seulement | free trial reminder | ✅ 4 apps | ✅ 8/10 | ❌ | À CREUSER | Aucune petite app qui gagne vue |
+| Nouveau public | Abonnements de salle de sport | cancel gym membership | ✅ 3 apps | ✅ 7/10 | ❌ | À CREUSER | Résiliation légale par salle |
+| Nouveau format | Widget d'écran d'accueil | subscription widget | ✅ 6 apps | ✅ 7/10 | ❌ | À CREUSER | Peu de revenu probable |
+| Nouveau marché | Abonnements en France | fr:suivi abonnements | ❌ 1 app | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible |
+| Nouveau marché | Résiliation en France | fr:resiliation abonnement | ❌ 0 app | ✅ 10/10 | ❌ | ÉCARTÉ | Demande trop faible |
 
-6 twists testés : 0 BUILD, 4 À CREUSER, 2 ÉCARTÉS
+**Hearing Buddy (médical)**
 
-**Ziggy (langue des signes)**
-
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau public | Bébés et parents | baby sign language | ✅ 3 apps | ✅ 8/10 | ❌ | À CREUSER | Google « baby sign language app » 0/mois |
-| Nouveau format | Alphabet dactylologique | asl fingerspelling | ✅ | ✅ 7/10 | ❌ | À CREUSER | Petit usage |
-| Nouveau marché | LSF en français | langue des signes (FR) | ✅ | ✅ 7/10 | ❌ | À CREUSER | Anna LSF et Pause LSF déjà là |
-| Nouveau marché | Apprendre LSF | apprendre la langue des signes (FR) | ✅ | ✅ 7/10 | ❌ | À CREUSER | Idem |
-| Nouveau format | Dictionnaire | sign language dictionary | ✅ 6 apps | ✅ 6/10 | ❌ | À CREUSER | Peu de monétisation |
-| Nouveau marché | Britannique | learn bsl | ❌ 70/mois | ✅ 8/10 | ❌ | ÉCARTÉ | Demande trop faible |
-| Nouveau public | Enfants | sign language for kids | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible |
-| Nouveau marché | LSF anglais | learn lsf | ✅ 10 apps | ❌ 1/10 | ❌ | ÉCARTÉ | Recherche saturée |
+| Plainte n°1 corrigée | Prix annuel visible, mode simple | caption conversations | ✅ 6 apps | ✅ 6/10 | ❌ | À CREUSER | Fonction native Apple |
+| Nouveau public | Sourds et malentendants | live captions for deaf | ✅ 3 apps | ✅ 7/10 | ❌ | À CREUSER | Rylo et Live Transcribe installés |
+| Nouveau format | Sous-titres de réunions | meeting captions | ✅ 4 apps | ✅ 8/10 | ❌ | À CREUSER | Zoom et Minutes dominent |
+| Niche plus étroite | Offices religieux | church captions | ❌ 1 app | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible |
+| Nouveau marché | Français | fr:sous-titres en direct | ❌ 2 apps | ✅ 8/10 | ❌ | ÉCARTÉ | Demande trop faible |
+| Base | Recherche large | live captions | ❌ 2 apps | ✅ 8/10 | ❌ | ÉCARTÉ | Demande trop faible |
 
-8 twists testés : 0 BUILD, 5 À CREUSER, 3 ÉCARTÉS
-
-Bilan global : 22 twists testés : 0 BUILD, 13 À CREUSER, 9 ÉCARTÉS. Deux recherches (cosmetic scanner, penny deals) n'ont pas pu être testées (Apple 403) et ne comptent pas.
+18 twists testés : 0 BUILD, 12 À CREUSER, 6 ÉCARTÉS
 
 ## 🎯 Quoi builder
-### Pari #1 : Scanner d'additifs, 5 scans gratuits par jour, anglais puis français
-- **L'idée** : pour les parents et acheteurs soucieux d'additifs, un scanner de code-barres avec 5 scans gratuits par jour, 29,99 $/an pour le reste. Twist sur Exposr : plainte n°1 corrigée (paywall avant tout essai, 54 % de 1★).
-- **Les 3 tests** : « food scanner free » : Demande ✅ (5 apps ≥1 000 avis), Classable ✅ (5/10), Argent ❌ (aucune app du top grossing sur cette recherche), À CREUSER. Variante « ultra processed food scanner » : 5/10, À CREUSER.
-- **Preuve d'argent** : [Exposr](https://apps.apple.com/us/app/exposr-food-product-scanner/id6752903766) santé #71 grossing, 29,99-49,99 $/an ; Doggo Eats (scanner de croquettes, relevé treg) shopping #58 en entrée (121 avis). Demande Google : « food scanner app » 6 600/mois, CPC 2,31 $, 2 900 en ce moment après un pic de 14 800.
-- **Le trou** : 54 % des 100 derniers avis d'Exposr sont à 1★, environ 60 % de ceux-ci sur le paywall sans essai : « Can't even try it out without giving them a credit card number » (avis App Store).
-- **Pièges** : aucune marque d'autrui dans le nom (ni Yuka, Exposr). Règles Apple : pas d'avis médicaux, formuler « informatif » ; abonnement avec essai transparent. Données : Open Food Facts (licence ODbL, attribution requise), à vérifier pour l'usage commercial.
-- **Fiche App Store** : nom « Additif : Scanner Aliments » (30), sous-titre « Scans gratuits chaque jour » (24), mots-clés `ingredient,label,processed,clean,barcode,seed,oil,dye,sugar,family,groceries` (80).
-- **Pourquoi Kyle** : full-stack, base produit open data et abonnement RevenueCat faisables seul ; marché FR où Yuka n'a pas de paywall mais où les additifs ne sont pas notés par risque.
-- **MVP** : scan code-barres + note sur 100, liste d'additifs expliqués, alternatives plus propres ; 6 semaines.
-- **Argent** : paywall au 6e scan du jour, 29,99 $/an et 6,99 $/mois, essai affiché sans carte.
-- **Acquisition** : TikTok et Reels « je scanne mon placard » ; accroche : « 5 scans gratuits, sans carte bancaire ».
-- **Test en 48 h** : landing + vidéo TikTok ; go si 100 inscriptions à la liste d'attente pour moins de 50 €, stop sinon.
+Aucun twist BUILD ce jour : les 3 paris sont tous À CREUSER (preuve d'argent partielle). Aucun pari n'est répété d'un rapport précédent (nouveaux).
 
-### Pari #2 : Apprendre la langue des signes française, essai honnête
-- **L'idée** : pour les proches de personnes sourdes en France, des leçons LSF en vidéo, 5 leçons gratuites, 49 €/an. Twist sur Ziggy : nouveau marché (français) et plainte n°1 corrigée (paywall après 5 mots). Nouveau, jamais proposé.
-- **Les 3 tests** : « langue des signes » (FR) : Demande ✅ (3 apps ≥1 000), Classable ✅ (7/10), Argent ❌, À CREUSER. « apprendre la langue des signes » : idem.
-- **Preuve d'argent** : [Ziggy](https://apps.apple.com/us/app/ziggy-learn-asl-sign-language/id6781227577) éducation #75, 100-220 k$/mois (estimation tierce) ; [Lingvano](https://apps.apple.com/us/app/lingvano-learn-sign-language/id1547252782) 123 642 avis. Demande : « learn asl » 18 100/mois, CPC 1,87 $, en hausse ; en France non mesurée.
-- **Le trou** : ~65 % des 42 avis à 1-2★ de Ziggy portent sur le paywall (« makes u pay for it », avis App Store US). En France, [Anna LSF](https://apps.apple.com/fr/app/anna-langue-des-signes-lsf/id6758141347) existe déjà (1 739 avis, 307 j) : le trou est étroit.
-- **Pièges** : aucune marque d'autrui. Exactitude du contenu : besoin d'un signeur LSF natif (avis Ziggy : « Incorrect sign »). Enfants : pas de ciblage moins de 13 ans. Licences : vidéos propres uniquement.
-- **Fiche App Store** : nom « LSF : Langue des signes » (24), sous-titre « Apprends en vidéo, essai honnête » (30), mots-clés `signer,sourd,vidéo,cours,débutant,famille,lexique,alphabet,gestes,apprendre` (72).
-- **Pourquoi Kyle** : francophone, SaaS ; mais il lui faut un partenaire sourd, hors de portée seul sans contenu.
-- **MVP** : 40 signes en vidéo, quiz, révision espacée ; 8 semaines + production vidéo.
-- **Argent** : paywall après la leçon 5, 49 €/an, essai sans carte.
-- **Acquisition** : TikTok FR d'un créateur sourd ; accroche : « Parle à ton proche sourd en 7 jours ».
-- **Test en 48 h** : 3 vidéos TikTok + liste d'attente ; go si 200 inscrits, stop si moins de 50.
+### Pari #1 : Bourses d'études, résultats visibles avant le paywall
+- **L'idée** : lycéens et parents voient leurs bourses correspondantes avant toute saisie longue ; essai gratuit, 39.99 $/an pour l'envoi assisté. Twist sur Scholarly : plainte n°1 corrigée (paywall après saisie).
+- **Les 3 tests** : « no essay scholarships » : Demande ✅ (9 900/mois, CPC 9.11 $), Classable 7/10, Argent ❌ → À CREUSER.
+- **Preuve d'argent** : [Scholarly](https://apps.apple.com/us/app/scholarly-swipe-and-apply/id6761978211) éducation #63 (78→63) ; [ScholarshipOwl](https://apps.apple.com/us/app/scholarshipowl/id6762882849) même modèle payant, 346 notes (rang non relevé, preuve faible).
+- **Le trou** : 70 % des 30 pires avis (21/30) : paywall après saisie ; « Just to hit you with a subscription page. » (avis App Store lus).
+- **Pièges** : arnaques aux bourses (FTC) : promesses de gain interdites ; marques Scholly, Going Merry à ne pas citer ; données de bourses à scraper ou à licencier ; enfants : COPPA si moins de 13 ans, cibler 16 ans et plus ; abonnement : prix clair avant l'achat.
+- **Fiche App Store** : nom `No Essay Scholarships Finder` (28) ; sous-titre `See matches before you pay` (26) ; mots-clés `grants,college,tuition,aid,deadlines,tracker,student,apply,money,free,essay,application,award` (93).
+- **Pourquoi Kyle** : produit SaaS simple (profil, matching, paiement), vendable en anglais puis en français par le web.
+- **MVP** : matching par profil sans compte ; liste des échéances ; essai rédigé par IA. 6 à 8 semaines.
+- **Argent** : paywall au moment de l'envoi automatique, 39.99 $/an, essai honnête de 7 jours.
+- **Acquisition** : TikTok et Instagram ; accroche : « Voici les 12 bourses auxquelles tu as droit, avant de saisir une seule info ».
+- **Test en 48 h** : landing + quiz de 5 questions, 200 $ de pub ; go si 25 % finissent le quiz et 3 % laissent leur e-mail.
 
-### Pari #3 : Scanner de soldes en magasin, stocks vérifiés par la communauté (déjà vu 1 fois : « liste penny visible avant le paywall » ; nouveau : avis de Scavenger lus, 4 recherches testées)
-- **L'idée** : pour les chasseurs de bonnes affaires US, soldes et articles à 1 cent confirmés par scan de la communauté, 9,99 $/mois. Twist sur Scavenger : plainte n°1 corrigée (stocks faux).
-- **Les 3 tests** : « clearance scanner » : Demande ✅ (6 apps), Classable ✅ (10/10), Argent ❌, À CREUSER. « penny finder » 6/10 et « price error alerts » 8/10 : À CREUSER.
-- **Preuve d'argent** : [Scavenger](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) shopping #8 ; [Hidden Clearances](https://apps.apple.com/us/app/hidden-clearances-penny-deals/id6799002491) shopping #13 ; demande « penny items app » 170/mois, CPC 18,29 $, saisonnier.
-- **Le trou** : 9 des 21 avis de Scavenger sont à 1★, surtout stocks faux et prix de 47 $/mois non annoncé : « All deals listed are not in stock at stores » (avis App Store).
-- **Pièges** : ne jamais citer Home Depot, Dollar General, Lowe's dans nom, icône ou mots-clés ; « penny items » est porté par Dollar General. Données d'inventaire sans API : scraping fragile, risque de CGU. Pas de règle Apple spécifique, mais l'exactitude des affirmations compte.
-- **Fiche App Store** : nom « Clearance Scanner : Deals » (28), sous-titre « Markdowns checked by users » (26), mots-clés `penny,markdown,price,glitch,bargain,shopper,coupon,barcode,hidden,sale` (68).
-- **Pourquoi Kyle** : faisable en SaaS seul, mais données fragiles et marché US sans avantage francophone.
-- **MVP** : saisie communautaire d'un scan, liste par magasin avec date de vérification, alertes ; 5 semaines.
-- **Argent** : liste visible gratuite 24 h plus tard, 9,99 $/mois temps réel.
-- **Acquisition** : YouTube et TikTok de chasseurs ; accroche : « Chaque article a été vu en rayon hier ».
-- **Test en 48 h** : post r/Frugal et landing ; go si 150 inscriptions, stop sinon.
+### Pari #2 : Suivi d'abonnements sans lien bancaire
+- **L'idée** : particuliers qui importent une capture de l'écran Abonnements d'Apple et voient tous leurs renouvellements ; 29.99 $/an. Twist sur PennyGuard : plainte n°1 corrigée (ne voit pas Apple, exige la banque).
+- **Les 3 tests** : « subscription tracker » : Demande ✅ (4 apps ≥ 1 000 notes ; Google : « subscription tracker app » 1 300/mois, CPC 14.97 $, en baisse), Classable 7/10, Argent ❌ → À CREUSER.
+- **Preuve d'argent** : [PennyGuard](https://apps.apple.com/us/app/pennyguard/id6818531544) finance #19 (98→19) ; [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) finance #21.
+- **Le trou** : 2 avis 1★ sur 2 (échantillon de 7) : « can’t even check any Apple/ iCloud » ; Bobby, 8 061 avis, sans MAJ depuis 373 j.
+- **Pièges** : Apple, iPhone, iCloud sont des marques : pas dans le nom ni les mots-clés ; la résiliation pour autrui exige des partenaires ; règles Apple sur les abonnements ; la capture contient des données perso : traitement sur l'appareil.
+- **Fiche App Store** : nom `Subscription Radar: Renewals` (28) ; sous-titre `No bank link, no surprises` (26) ; mots-clés `recurring,bills,trial,cancel,reminder,renewal,charges,budget,spend,monthly,screenshot,price,hike` (96).
+- **Pourquoi Kyle** : produit petit, sans banque ni backend lourd, mises à jour rapides.
+- **MVP** : import par capture avec lecture d'image ; alertes avant renouvellement ; total mensuel. 4 à 5 semaines.
+- **Argent** : paywall après l'affichage de la liste (« vous payez X $/mois »), 29.99 $/an.
+- **Acquisition** : vidéos TikTok de « combien je paie sans le savoir » ; accroche : « Ma capture d'écran m'a montré 214 $ par an d'abonnements oubliés ».
+- **Test en 48 h** : vidéo + landing avec démo de capture ; go si 4 % de clics sur la liste d'attente.
 
-**Mon pari : #1 — Scanner d'additifs à scans gratuits**, parce qu'il a la meilleure demande (6 600/mois) et un trou compté (54 % de 1★ chez Exposr, surtout paywall), même si aucune recherche n'est BUILD. Je propose, Kyle décide.
+### Pari #3 : Sous-titres en direct, prix annuel visible, mode simple
+- **L'idée** : seniors malentendants et leurs enfants ; sous-titres sur l'appareil, 24.99 $/an. Twist sur Hearing Buddy : plainte n°1 corrigée (prix). Voix : un seul pari vocal.
+- **Les 3 tests** : « caption conversations » : Demande ✅ (6 apps ≥ 1 000 notes), Classable 6/10, Argent ❌ → À CREUSER.
+- **Preuve d'argent** : [Hearing Buddy](https://apps.apple.com/us/app/hearing-buddy-speech-to-text/id6747363502) médical #8 (45→8) ; hearingOS médical #55 (80→55, produit voisin, rang seulement).
+- **Le trou** : prix : 27 % des 1-2★ (3/11) ; « asking people to pay $89.99 is simply too much ».
+- **Pièges** : Apple propose déjà des sous-titres en direct (concurrence gratuite) ; règles Apple santé : ne pas promettre un soin ; appels téléphoniques réglementés (FCC) : exclus.
+- **Fiche App Store** : nom `Easy Live Captions` (18) ; sous-titre `Free for hard of hearing` (24) ; mots-clés `deaf,hearing loss,speech to text,transcribe,conversation,subtitles,accessibility,offline,hoh,elderly` (100).
+- **Pourquoi Kyle** : produit court, mais voix : l'avantage Kyle est faible ici, d'où le dernier rang.
+- **MVP** : sous-titres hors ligne ; police grande ; export du texte. 5 semaines.
+- **Argent** : paywall sur l'export et l'historique, 24.99 $/an.
+- **Acquisition** : groupes Facebook de malentendants ; accroche : « Le même confort, sans payer 90 $ par an ».
+- **Test en 48 h** : post dans 3 groupes ; go si 50 réponses « je veux l'essai ».
+
+**Mon pari : #1 — Bourses d'études, résultats visibles avant le paywall** : plainte la plus nette (70 %), demande en hausse et leader qui déçoit. Kyle décide.
 
 ## 🧮 Scorecard des paris
-| Pari | 📊 Marché (20 %) | ⚙️ Complexité inv. (15 %) | ⏱️ Délai (15 %) | 🏟️ Concurrence inv. (15 %) | 💰 Revenu (20 %) | 🧑‍💻 Fit Kyle (15 %) | Score | 3 traits | Verdict |
-|---|---|---|---|---|---|---|---|---|---|
-| #1 Scanner d'additifs | 8 | 6 | 7 | 4 | 7 | 7 | **6,6** | 2 | À CREUSER |
-| #2 LSF en français | 4 | 6 | 5 | 5 | 6 | 7 | **5,5** | 2 | À CREUSER |
-| #3 Scanner de soldes | 5 | 4 | 5 | 7 | 6 | 5 | **5,4** | 1 | À CREUSER |
+| # | Pari | 📊 Marché | ⚙️ Complexité | ⏱️ Mise en marché | 🏟️ Concurrence | 💰 Revenu | 🧑‍💻 Kyle | Score | 3 traits | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Bourses sans paywall surprise | 7 | 6 | 6 | 5 | 6 | 7 | **6.20** | 2/3 | À CREUSER |
+| 2 | Suivi d'abonnements sans banque | 7 | 6 | 7 | 4 | 5 | 8 | **6.15** | 2/3 | À CREUSER |
+| 3 | Sous-titres, prix visible | 6 | 5 | 5 | 5 | 5 | 5 | **5.20** | 2/3 | À CREUSER |
 
-Concurrence : #1 5/10 places prenables mais Yuka et Bobby tiennent le haut (4) ; #3 10/10 prenables mais les résultats sont surtout des scanners de documents (7). Notes honnêtes : aucun pari n'a un test d'argent ✅, donc aucun n'est BUILD.
+Le score classe seulement les paris entre eux. Les 3 traits sont à titre d'information.
 
-## 💰 Unit Economics — Pari #1 : Scanner alimentaire à scans gratuits
-Comparables : Exposr (revenu tiers 50-480 k$/mois, estimation, 5 809 avis, 281 581 utilisateurs déclarés par le site). Tous les chiffres ci-dessous sont des **estimations** pour un produit à 29,99 $/an et 6,99 $/mois, an 1.
+## 💰 Unit Economics — Pari #1 : Bourses d'études sans paywall surprise
+Tous les chiffres sont des `estimation`, à partir de Scholarly (5 745 notes, 59.99 $/an affiché).
 
-| Indicateur | Estimation |
+| Mesure | Estimation |
 |---|---|
-| Utilisateurs | 60 000 installs, 2,5 % payants = 1 500 abonnés |
-| ARPU (payants) | ~35 $/an après commission Apple 15 % |
-| ARR | ~50 000 $ |
-| CAC | ~4 $ par install (créateurs TikTok), ~160 $ par abonné payant |
-| LTV | ~45 $ (rétention annuelle ~50 %) |
-| LTV/CAC | ~0,3 (installs payantes) ; ~5 si le trafic reste organique |
-| Payback | > 12 mois en payant, immédiat en organique |
-| Burn / Runway | ~1 500 $/mois (serveurs, API, outils) ; runway long sans salaire |
-| Rev/Employee | ~50 000 $ (1 personne) |
-| Rule of 40 | non pertinent à ce stade |
+| Users (téléchargements) | 250 000 en 12 mois (environ 2 % des téléchargeurs notent) |
+| Conversion payante | 2 % → 5 000 abonnés |
+| ARPU | 40 $/an |
+| ARR | 200 000 $ |
+| CAC | 12 $ (pub TikTok/Instagram, essai gratuit) |
+| LTV | 70 $ (1.7 an de rétention) |
+| LTV/CAC | environ 5.8 |
+| Payback | environ 4 mois |
+| Burn | 4 000 $/mois (seul : pub, serveurs, LLM) |
+| Runway | 12 mois avec 50 000 $ |
+| Rev/Employee | 200 000 $ (1 personne) |
+| Rule of 40 | non applicable à ce stade |
 
-Verdict : 🟡. Rentable seulement si la distribution est organique ; payer des installs ne tient pas. Sources de départ : Crunchbase, Tracxn, SimilarWeb non consultés ce run.
+Verdict : 🟡 : marge correcte mais saisonnalité (échéances) et sources de bourses à licencier ; ces chiffres ne reposent sur aucune donnée directe.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [Ziggy](https://apps.apple.com/us/app/ziggy-learn-asl-sign-language/id6781227577) | Éducation #75 (92→75) | 148 j | ASL en vidéo, 49,99-59,99 $/an | Version française LSF, plainte paywall |
-| [Exposr](https://apps.apple.com/us/app/exposr-food-product-scanner/id6752903766) | Santé #71 (nouveau) | 436 j | Scan d'additifs, 29,99-49,99 $/an | Paywall dur (54 % de 1★) |
-| [Scavenger](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) | Shopping #8, +720 avis | 86 j | Penny Home Depot, 15-47 $/mois | Stocks faux, prix caché |
-| [Hidden Clearances](https://apps.apple.com/us/app/hidden-clearances-penny-deals/id6799002491) | Shopping #13 | n.c. | Soldes cachés, gratuit + achats | Même besoin, version gratuite |
-| Doggo Eats | Shopping #58 (nouveau) | n.c. | Scanner de croquettes | Niche animaux, demande Google 20/mois |
-| RotoBot | Sports #28 (46→28) | n.c. | Analyses sportives IA | Paris : règles lourdes, à écarter |
-| Play Dead | Musique #50 (nouveau, 95 avis) | n.c. | App d'un groupe, fans | Fan apps par artiste |
-| [Camtro](https://apps.apple.com/us/app/camtro/id6745863842) | Utilitaires #10, +220 notes/j | n.c. | Utilitaire caméra | — |
-| Lyfta | Santé #65 (nouveau) | n.c. | Suivi de musculation | — |
-| Wellspoken | Éducation #94 (nouveau) | n.c. | Coach d'articulation (voix) | — |
-| [Kea](https://www.producthunt.com/products/kea-by-heard-labs) | PH 302 votes | 0 j | Agents qui rejoignent l'appel (voix) | Pas de preuve d'argent |
-| [Loosn](https://www.producthunt.com/products/loosn) | PH 71 votes | 0 j | Kiné IA 13 minutes, iOS | Règles santé |
-| Gratitude app (@ericcosulea) | 150 $ MRR déclaré | 67 j | Gratitude sociale, viral TikTok | Preuve faible |
-| 3 apps TikTok (@zackbuilds_) | ~117 k$/28 j déclaré | n.c. | 3 apps, créateur TikTok | Distribution par créateur |
-| Sanskar (Starter Story) | 1 M$ cumulés déclaré | n.c. | 30+ petites apps | Volume d'apps |
+| [Scholarly](https://apps.apple.com/us/app/scholarly-swipe-and-apply/id6761978211) | éducation #63 (78→63), 5 745 avis | 243 j | Bourses par swipe, abonnement 6.99 à 59.99 $ | Paywall après onboarding : 70 % des 1-2★ lus |
+| [PennyGuard](https://apps.apple.com/us/app/pennyguard/id6818531544) | finance #19 (98→19), 81 avis | 49 j | Suivi et résiliation d'abonnements | Exige lien bancaire/Gmail, ne voit pas Apple |
+| [Hearing Buddy](https://apps.apple.com/us/app/hearing-buddy-speech-to-text/id6747363502) | médical #8 (45→8), 252 avis | 457 j | Sous-titres en direct, 59 à 89.99 $/an | Prix jugé trop cher, précision |
+| [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) | finance #21, 7 318 avis | 459 j | Résilier des abonnements | — |
+| [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) | finance #12, 5 764 avis | 2 ans (estimation) | Remboursement de dettes | Déjà exploré (paris précédents) |
+| Bord: AI Budget & Bill Tracker | finance #38 (68→38), 142 avis | — | Budget et factures par IA | — (lien non retrouvé) |
+| [Submo](https://apps.apple.com/us/app/cancel-subscriptions-submo/id6796041389) | finance #89, 13 avis | 97 j | Résilier des abonnements | Jeune, peu d'avis |
+| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | santé #12, +115 notes/j | — | Calories par photo | Déjà exploré |
+| Exposr | santé #60, nouveau, 5 816 avis | — | Scanner de produits alimentaires | Déjà exploré (additifs) |
+| [Cat DB](https://apps.apple.com/us/app/cat-db-catalytic-converters/id1665881530) | référence #77, 75 avis | 1 380 j | Base de convertisseurs catalytiques (18 100 recherches/mois) | Niche artisans/ferrailleurs |
+| [Collectr](https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248) | référence #6, 72 461 avis | — | Collection de cartes à jouer | Marques déposées : à éviter |
+| [BlinkDrama](https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043) | divertissement #14, nouveau | — | Séries courtes | Écarté : contenu/studio |
+| Knowunity | éducation #74, +345 notes/j | — | Aide aux devoirs par IA | Concurrence IA forte |
+| Wyndy | lifestyle #92, nouveau, 2 491 avis | — | Baby-sitting de confiance | Marketplace, offre/demande |
+| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | productivité #24, 21 991 avis | — | Dictée vocale (voix) | Voix, hors cible ici |
 
-Doggo Eats, RotoBot, Play Dead, Lyfta et Wellspoken : sans lien, source = relevé treg du classement. Catégories : éducation, santé, shopping, sports, musique, utilitaires, productivité. Voix : 2 apps.
+Revenus déclarés au radar : 3 (voir « Apps qui font du cash »). Catégories : finance, santé, éducation, médical, référence, lifestyle, divertissement, productivité. Apps vocales : 2 (Hearing Buddy, Wispr Flow). Sans lien : id App Store non relevé dans la collecte.
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (déclaré, non vérifié)
-- Gratitude app sociale (@ericcosulea) : 1 000 $ de revenu total, 150 $ MRR après 67 jours, 2026-12-12 · [post](https://x.com/ericcosulea/status/2131720129272754347)
-- 3 apps d'un fondateur TikTok : ~117 000 $ sur 28 jours, 2026-12-10 · [post](https://x.com/zackbuilds_/status/2131080276503666759)
-- Sanskar (Bangalore), 30+ apps solo, plus de 1 M$ cumulés, 2026-12-11 · [post](https://x.com/starter_story/status/2131448206265655680)
-- App mobile principale de @GabrielNolo : 530 $ MRR, revenu mensuel plafonné à 1 000-1 200 $, 2026-12-10 · [post](https://x.com/GabrielNolo/status/2131127193480692120)
-- Apps mobiles de @tyd3n_ : 207 € MRR, jour 121, 2026-12-16 · [post](https://x.com/tyd3n_/status/2133324278691148083)
+**Revenus déclarés** (posts X, 7 derniers jours ; tous `déclaré, non vérifié`)
+- Sanskar (30+ apps solo, > 1 M$ cumulés), 2026-12-11 — [post Starter Story](https://x.com/starter_story/status/2131448206265655680)
+- App de gratitude sociale : 1 000 $ de revenu, 150 $ MRR après 67 jours, 2026-12-12 — [post](https://x.com/ericcosulea/status/2131720129272754347)
+- Apps mobiles d'un indie : 207 € MRR (objectif 1 k€), 2026-12-14 — [post](https://x.com/tyd3n_/status/2132617345486975269)
+- Dev solo : environ 5 k£ MRR d'un client SaaS privé (hors app), 2026-12-14 — [post](https://x.com/Scatterpreneur/status/2132381302603079950)
+- Plateforme de trading : environ 312 000 $ de revenu hebdo, 2026-12-11 — [post](https://x.com/truetradingai/status/2131387156081844653) (produit régulé, hors cible)
+- Contre-exemple utile : 0 $ MRR avec un essai de 72 h, 2026-12-11 — [post](https://x.com/RyanWolo/status/2131415408507027853)
 
-**App Store US, top grossing, moins de 100k avis (hors jeux, hors grandes marques)**
-- #8 shopping, Scavenger (720 avis) : scanner de prix à 1 cent Home Depot, [lien](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165)
-- #13 shopping, Hidden Clearances (1 387 avis) : soldes cachés et penny, [lien](https://apps.apple.com/us/app/hidden-clearances-penny-deals/id6799002491)
-- #4 shopping, Package Tracker TrackPack (2 174 avis, 3,8★) : suivi de colis, [lien](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278)
-- #71 santé, Exposr (5 809 avis) : scanner d'additifs, [lien](https://apps.apple.com/us/app/exposr-food-product-scanner/id6752903766)
-- #75 éducation, Ziggy (8 353 avis) : apprendre l'ASL en vidéo, [lien](https://apps.apple.com/us/app/ziggy-learn-asl-sign-language/id6781227577)
-- #5 sports, Card Ladder (13 191 avis) : valeur de cartes de collection, [lien](https://apps.apple.com/us/app/card-ladder/id1541535971)
-- #28 sports, RotoBot (2 682 avis, 46→28 en 9 j) : conseils de paris sportifs par IA
-- #22 musique, Moongate: Binaural Beats (62 229 avis) : sons binauraux, [lien](https://apps.apple.com/us/app/moongate-binaural-beats/id6471041035)
-- Mouvements notables : Squish Alert for NeeDoh Stock 82→34 (5 j), Cricbuzz 81→23, Higgsfield 84 (nouveau). Un rang n'est pas un revenu.
+**App Store US, top grossing, moins de 100k avis (hors jeux, grandes marques)** : un rang n'est pas un revenu
+- #19 finance PennyGuard (81 avis, 98→19 en 9 j) : suivi et résiliation d'abonnements — [lien](https://apps.apple.com/us/app/pennyguard/id6818531544)
+- #21 finance Subpilot (7 318 avis) : résilier des abonnements — [lien](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747)
+- #12 finance Ditch (5 764 avis) : rembourser ses dettes — [lien](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208)
+- #8 médical Hearing Buddy (252 avis, 45→8) : sous-titres en direct — [lien](https://apps.apple.com/us/app/hearing-buddy-speech-to-text/id6747363502)
+- #20 reference AntiqSnap (31 607 avis) : identifier des antiquités — [lien](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120)
+- #63 education Scholarly (5 745 avis, 78→63 en 7 j) : bourses par swipe — [lien](https://apps.apple.com/us/app/scholarly-swipe-and-apply/id6761978211)
+- #38 lifestyle Astrotalk (25 705 avis, nouveau) : astrologues par appel (lien non retrouvé dans la collecte)
+- #12 health BitePal (62 439 avis, +115 notes/j) : compteur de calories par photo — [lien](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917)
 
-**Jeunes apps qui gagnent déjà (moins de 365 j)**
-- Ziggy, éducation #75, 148 j : ASL en vidéo, abonnement dur ; estimations tierces 100-200 k$/mois (estimation).
-- Scavenger, shopping #8, 86 j : penny deals, 15 à 47 $/mois.
-- YellowTagFinder, shopping #67, 21 j, 2 avis : alertes soldes jaunes. Home Genie #68, 236 j : design d'intérieur IA + achat.
-- Places à prendre (sans MAJ depuis plus de 180 j) : Patina - Identify & Value, shopping #80, 183 j sans MAJ, 9 avis.
+**Jeunes apps qui gagnent déjà (< 365 j)**
+- PennyGuard : finance #19, 49 j, abonnements (voir ci-dessus).
+- Scholarly : éducation #63, 243 j, bourses.
+- Cancel Subscriptions: Submo : finance #89, 97 j, 13 avis, résiliation d'abonnements — [lien](https://apps.apple.com/us/app/cancel-subscriptions-submo/id6796041389)
+- MSK Sono (médical #39, 191 j) et NurseMind (médical #52, 216 j) : guides cliniques pour pros — [MSK Sono](https://apps.apple.com/us/app/msk-sono-ultrasound-guide/id6765696708), [NurseMind](https://apps.apple.com/us/app/nursemind-ai-nursing-guide/id6767489231)
+- Vax-App (médical #65, 175 j, 17 avis) : suivi de vaccins, régulation sensible — [lien](https://apps.apple.com/us/app/vax-app/id6779309652)
+- Places à prendre (MAJ > 180 j) : aucun leader du top grossing relevé dans la liste d'âge ; côté tests, Bobby (suivi d'abonnements, 8 061 avis, MAJ il y a 373 j) est prenable.
 
-## 🔬 App creusée #1 : Exposr (santé, scanner alimentaire)
-1. **Identification** : Exposr, [App Store](https://apps.apple.com/us/app/exposr-food-product-scanner/id6752903766), éditeur Nagia LLC (Wyoming), fondateurs non trouvés. Sortie 2025-10-06 (436 j), MAJ 2026-12-10. Santé #71 grossing, 4,7★ sur 5 809 avis ; revenus tiers 50-480 k$/mois (estimation, très divergent). Gratuit à télécharger.
-2. **Proposition** : révéler additifs, huiles de graines, métaux lourds, microplastiques d'un produit en 2 secondes. Cible : parents et acheteurs « clean eating » US. Prix : 4,99 $/semaine, 9,99 $/mois, 29,99-49,99 $/an ([site](https://exposr.app/)).
-3. **3 décisions** : onboarding par questionnaire long puis paywall avant tout scan (avis lus) ; paywall dur au pic de la peur, essai avec carte ; retour par rapports de labo mensuels, Shop Walmart/Target (note de version).
-4. **3 traits** : émotion ✅ (peur de ce qu'on mange) ; résultat en secondes ✅ (note sur 100) ; distribution intégrée ❌ (rien de partageable relevé).
-5. **Ce qui manque** (100 avis récents, source litescrape) : 54 notes à 1★, 2 à 2★. Thèmes des 1-2★ : paywall avant essai ~60 % (« Can't even try it out without giving them a credit card number »), prix trop élevé ~15 % (« $40 but a year… Make it a one time fee »), annulation et facturation ~10 %. MAJ il y a 6 j, pas de retard.
-6. **Acquisition** : pubs Meta 0 actives (page « Exposr - Processed food scanner » à vérifier) ; chaîne YouTube tierce, rapports de labo ; aucun créateur TikTok trouvé.
-7. **Stack** : estimation : app native iOS seulement, base produits (Open Food Facts + marques), OCR d'étiquettes, API Walmart/Instacart.
-8. **Réplication** : complexité 5/10. Niches : version française (Yuka domine), version gratuite avec quota, parents d'enfants allergiques. Angle Kyle : scans gratuits visibles avant paywall. Temps : 6 semaines.
+## 🔬 App creusée #1 : Scholarly - Swipe and Apply (éducation)
+1. **Identification** : [Scholarly](https://apps.apple.com/us/app/scholarly-swipe-and-apply/id6761978211), éditeur NeedThat Studio LLC, sortie App Store 2026-04-18 (243 j), MAJ 2026-12-06, éducation. 4.72★ / 5 745 notes, #63 éducation. Site : [tryscholarly.app](https://tryscholarly.app/). Fondateurs non trouvés.
+2. **Proposition** : problème : trier des bourses auxquelles on n'est pas éligible. Solution : profil (GPA, État, filière), swipe droite pour postuler, essai rédigé par IA. Cible : lycéens et parents. Prix : gratuit puis Pro 6.99 à 59.99 $ (fiche) ; 19.99 $/mois ou 59.99 $/an selon une page comparative (source vendeur, à vérifier).
+3. **3 décisions** : onboarding de 3 à 5 min avec toutes les données perso (avis) ; paywall posé après la saisie, juste au moment où l'utilisateur voit « des centaines de bourses » ; retour par échéances et statut de candidature (site : liste des délais).
+4. **3 traits** : émotion ✅ (espoir d'argent pour les études) ; résultat en secondes ❌ (3-5 min de saisie avant tout résultat) ; distribution intégrée ❌ (pas de partage, pubs Instagram selon les avis).
+5. **Ce qui manque** : 100 avis lus, 78 à 1-2★ (ratio de notes truqué selon un avis). Sur les 30 pires affichés : 70 % (21/30) parlent d'un paywall après saisie ou d'un abonnement trop cher, 40 % (12/30) de données perso exigées avant de payer, 20 % (6/30) de bourses sans rapport avec le profil. « Just to hit you with a subscription page. » ; « It did not match my son to any scholarships. » MAJ il y a 12 j.
+6. **Acquisition** : pubs Meta non trouvées (aucune page d'app sûre). Instagram d'après les avis ; SEO : pages par bourse sur le site.
+7. **Stack** : estimation : app iOS, API de bourses scrapées, LLM pour les essais ; web app en parallèle.
+8. **Réplication** : complexité 6/10, 2 à 3 mois. Niche : le leader déçoit, 7/10 prenables sur « no essay scholarships ». Angle Kyle : montrer les bourses avant toute donnée, payer pour l'envoi automatique.
 
-## 🔬 App creusée #2 : Scavenger (shopping, penny deals)
-1. **Identification** : Scavenger: Penny Deal Finder, [App Store](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165), [site](https://scavenger.ai), Scale Ventures LLC (Michigan), fondateur non trouvé. Sortie 2026-09-21 (86 j), MAJ 2026-12-16. Shopping #8 grossing, 4,81★ sur 720 avis.
-2. **Proposition** : scanne les stocks Home Depot à 25 miles d'un code postal pour les articles à 0,01 $ et les soldes cachés. Prix : essai 3 jours puis 47 $/mois (Whop), hebdo 15 $ sur l'App Store.
-3. **3 décisions** : aperçu gratuit sans compte (site) ; paywall juste après l'aperçu, quand on voit la liste floutée (avis : « free version shows like 3 items ») ; retour par notifications de nouvelles trouvailles.
-4. **3 traits** : émotion ✅ (jackpot à 1 cent) ; résultat en secondes ✅ ; distribution ✅ partielle : trouvailles avec reçus, vidéos YouTube de chasseurs (avis).
-5. **Ce qui manque** (21 avis, litescrape ; échantillon petit) : 9 à 1★ sur 10 avis négatifs. Thèmes : articles absents du stock ou périmés ~45 % (« All deals listed are not in stock at stores »), prix de 30 à 47 $/mois non annoncé ~30 % (« hidden subscription »), paywall qui cache la liste ~25 %. Mises à jour récentes.
-6. **Acquisition** : Meta : pubs non trouvées (page d'app non fiable) ; blog SEO de comparaisons, YouTube de chasseurs de penny (avis), SMS d'alertes gratuits.
-7. **Stack** : estimation : scraping d'inventaires Home Depot, paiement Whop, site Next.js.
-8. **Réplication** : complexité 6/10 (données fragiles, risque juridique, marques Home Depot/Dollar General). Niche : « clearance scanner » 10/10 prenables ; angle honnête : n'afficher que les stocks vérifiés par la communauté. Temps : 5 semaines.
+## 🔬 App creusée #2 : PennyGuard (finance)
+1. **Identification** : [PennyGuard](https://apps.apple.com/us/app/pennyguard/id6818531544), Pennyguard Ltd, sortie 2026-10-29 (49 j), MAJ 2026-12-15, finance. #19 finance (98→19), 4.83★ / 81 notes. Communiqué de lancement 2026-11-05 ([source](https://natlawreview.com/press-releases/pennyguard-launches-a-subscription-cancellation-app-and-budget-tracker)). Fondateurs non trouvés.
+2. **Proposition** : problème : charges oubliées, essais qui passent plein tarif, factures qui montent. Solution : lien carte via Plaid + e-mail, détection, résiliation, remboursement, négociation de factures. Prix : gratuit en téléchargement, plans affichés avant paiement (prix non chargés sur le site) : `estimation`.
+3. **3 décisions** : onboarding guidé (lier banque ou e-mail, revoir les abonnements trouvés, fixer un budget) ; paywall après la détection (le plan se choisit après un quiz) ; retour par alertes avant renouvellement et suivi du statut des résiliations.
+4. **3 traits** : émotion ✅ (« je paie encore pour ça ? ») ; résultat en secondes ✅ si la liste apparaît tout de suite, mais ❌ en pratique (avis : ne trouve rien) ; distribution ❌ (pas de partage ni de code).
+5. **Ce qui manque** : seulement 7 avis lus (source litescrape), donc échantillon faible. 2 avis à 1★ sur 2 (100 % des 1-2★) : ne voit pas les abonnements Apple, ne scanne que Gmail et la banque, « faux ». « It can’t even check any Apple/ iCloud, only works with Gmail. » MAJ il y a 2 j.
+6. **Acquisition** : 30 pubs Meta actives (plafond), dont 22 lancées depuis 7 jours, 100 % vidéo. Accroches : « Still paying for that app you forgot about? » (×18) ; « Cancel old subscriptions. Claim your refunds. » (×12). Autres : communiqués de presse, blog.
+7. **Stack** : Plaid, accès e-mail, service de résiliation (partenaire) : `estimation`.
+8. **Réplication** : complexité 7/10 (banque, e-mail, résiliation). Niche : version sans lien bancaire qui lit l'écran Abonnements d'Apple par capture. Angle Kyle : confidentialité d'abord. 6 semaines.
 
-## 🔬 App creusée #3 : Ziggy (éducation, langue des signes)
-1. **Identification** : Ziggy: Learn ASL, [App Store](https://apps.apple.com/us/app/ziggy-learn-asl-sign-language/id6781227577), OneDegree Labs, créateur TikTok de 19 ans (Jared Huseby selon une source, 1,05 M d'abonnés). Sortie 2026-07-21 (148 j), MAJ 2026-12-12. Éducation #75 (92→75), 4,78★ sur 8 353 avis. Revenus : 100-220 k$/mois, estimations Sensor Tower, Peekly 183 k$, Stringers ([source](https://stringers.io/en/apps/ios_6781227577.html)), à prendre avec 2-3x d'erreur.
-2. **Proposition** : ASL en vidéo façon Duolingo, enseigné par le créateur. Cible : proches de personnes sourdes. Prix : 6,99-7,99 $/semaine, 49,99-59,99 $/an ([Adapty](https://adapty.io/paywall-library/ziggy/)).
-3. **3 décisions** : onboarding « avec qui veux-tu signer » ; paywall dur après quelques signes (avis : « only free for the first 5 words ») ; retour par mascotte, séries et vidéos TikTok quotidiennes.
-4. **3 traits** : émotion ✅ (parler à un proche sourd) ; résultat en secondes ✅ ; distribution ✅ (3-4 vidéos par jour du créateur).
-5. **Ce qui manque** (100 avis, litescrape) : 42 notes à 1-2★. Thèmes : paywall et prix ~65 % (« I just want to talk to people that are deaf »), prélèvement après essai ~10 % (« THERE IS NO DECLINE BUTTON »), vidéos qui ne chargent pas ou signes inexacts ~10 %. MAJ il y a 4 j.
-6. **Acquisition** : Meta : pubs non trouvées (page « Ziggy Zairp » sans rapport) ; TikTok du créateur, 3-4 vidéos par jour ; classé n°2 sur « asl » derrière Lingvano.
-7. **Stack** : estimation : React Native, vidéos CDN, RevenueCat/Adapty.
-8. **Réplication** : complexité 6/10 (contenu vidéo avec un signeur natif). Niche FR : « langue des signes » 7/10 prenables, mais Anna LSF (sortie 2026-02-12, 1 739 avis) et Pause LSF (3 725 avis) existent déjà. Temps : 8 semaines, dépend d'un créateur sourd partenaire.
+## 🔬 App creusée #3 : Hearing Buddy (médical)
+1. **Identification** : [Hearing Buddy](https://apps.apple.com/us/app/hearing-buddy-speech-to-text/id6747363502), Krager Labs LLC, sortie 2025-09-16 (457 j), MAJ 2026-12-17, médical. #8 médical (45→8), 4.21★ / 251 notes. Finaliste Apple Design Award 2026 (inclusivité), fondateur malentendant (fiche).
+2. **Proposition** : problème : suivre une conversation en milieu bruyant. Solution : sous-titres illimités gratuits sur l'appareil, fonctions « Buddy+ » payantes (résumé). Cible : malentendants, seniors. Prix : 59 $/an et 89.99 $ cités dans les avis.
+3. **3 décisions** : onboarding vers l'essai (avis : « essai ») ; paywall sur le résumé et les extras, après la première utilisation gratuite ; retour par usage quotidien (réunions, église, repas).
+4. **3 traits** : émotion ✅ (« rester dans la conversation ») ; résultat en secondes ✅ ; distribution ❌ (bouche à oreille communautaire, pas de partage intégré).
+5. **Ce qui manque** : 31 avis lus (litescrape), 11 à 1-2★. Thèmes : précision 45 % (5/11), prix et paywall 27 % (3/11), complexité et compatibilité 27 % (3/11, ex. Bluetooth). « Asking people to pay $89.99 is simply too much » ; « Honestly only good if you’re in a room alone. » Pas de retard de MAJ.
+6. **Acquisition** : 5 pubs Meta actives, 5 lancées depuis 7 jours, vidéo. Accroches : « A hearing buddy is the person who helps you hear without judging you. » ; « Things ppl with hearing loss are tired of ». Aussi Instagram (3 333 likes de la page).
+7. **Stack** : reconnaissance vocale sur l'appareil (iOS), app Mac liée : `estimation`.
+8. **Réplication** : complexité 5/10, 6 semaines. Risque fort : Apple propose déjà des sous-titres en direct sur iPhone : à vérifier avant de bâtir. Angle : prix annuel visible, mode simple pour seniors.
 
 ## 📈 Tendances Émergentes
-- **Accroches publicitaires** : Meta n'a rien donné d'exploitable (0 pub Exposr, pages Ziggy et Scavenger non fiables). Accroches vues ailleurs : « Penny item found », « 95 % off hidden clearance » (avis Scavenger), « Scan anything. Know exactly what's inside » (Exposr).
-- **Le paywall dur fait payer, et fait râler** : 3 apps creusées sur 3 ont plus de la moitié de leurs avis négatifs sur le prix ou le paywall avant essai. Un aperçu gratuit réel est un angle commun.
-- **Créateurs TikTok comme distribution** : Ziggy (1,05 M d'abonnés du créateur), ericcosulea (vidéo virale, 150 $ MRR), zackbuilds_ (3 apps, 117 k$ en 28 j déclarés).
-- **Mini-revenus réels** : plusieurs fondateurs X déclarent 200-1 200 $/mois ; un seul dit que ce n'est pas vivable (GabrielNolo).
-- **Hors scope mais notable** : agents IA (Kea 302 votes PH, Gleap, Paradev), Canada Bill C-22 et départs de VPN (HN 856 pts), ScanQR/télécommande toujours en haut des utilitaires (« qr code scanner » 246 000/mois).
+**Accroches publicitaires qui reviennent**
+- La honte de l'argent perdu : « Still paying for that app you forgot about? » (PennyGuard, ×18 pubs).
+- La promesse « zéro effort » : « No calls. No passwords. No hold music. » (PennyGuard).
+- L'identité et le non-jugement : « A hearing buddy is the person who helps you hear without judging you » (Hearing Buddy).
+- Le montant géant : « qualifiés pour des milliards de bourses » (Scholarly, selon les avis), puis un paywall : l'accroche promet, le produit demande de payer.
+
+**Autres signaux**
+- Les apps qui encaissent avec peu d'avis montent vite : PennyGuard (81 avis, #19), Bord (142 avis, #38), Hearing Buddy (252 avis, #8).
+- Le paywall qui arrive après la saisie de données provoque le même rejet dans l'éducation et la finance : il crée le trou à prendre.
+- GitHub Trending : outils d'agents IA (mémoire, contexte de code, red team) ; rien de grand public.
+- Produit Hunt du jour : outils pour agents et développeurs ; peu de consommateurs.
