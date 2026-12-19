@@ -1,86 +1,87 @@
-# AI Watch — 2026-12-18 Matin
+# AI Watch — 2026-12-19 Matin
 
-> Collecte : treg 4/4 sources (Reddit : 0 post exploitable), 15 recherches extended, GitHub Trending ok, 2 pages lues, 6 items confirmés par une deuxième source.
+> Collecte : treg 4/4 sources (Reddit vide, X quasi vide), 12 recherches extended, GitHub Trending ok, 4 pages lues, 6 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
-### Mistral 5 Nano et Flash (preview, open-weight)
-- **Quoi** : Nouvelle famille ouverte « NemoChonks », développée avec NVIDIA : Nano (95B, 7B actifs, tient sur un seul GPU Hopper) et Flash (422B, 24B actifs, 40,4 à l'AA Intelligence Index, annoncé au niveau des derniers DeepSeek/GLM/Qwen).
-- **Date** : 2026-12-17
-- **Lien** : https://mistral.ai/news/mistral-5/ (confirmé : [TechCrunch](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/), [SiliconANGLE](https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models), HN 1083 pts)
-- **Pourquoi c'est important** : meilleur score open-weight hors Chine selon Artificial Analysis, avec une taille nettement plus petite que les modèles ouverts chinois. Les deux modèles sont en preview. Mistral annonce aussi 229 M€ de dette pour son calcul.
-- **Testable** : Oui — API Mistral (console.mistral.ai), poids ouverts sous licence « flexible » (à vérifier avant usage commercial).
+### GPT-Live-1.2 (OpenAI) — voix full-duplex avec vidéo
+- **Quoi** : Nouveau modèle vocal qui écoute, parle et voit en même temps (vidéo live + partage d'écran). Défaut pour Plus/Pro/Business/Enterprise, GPT-Live-1.2 Quip pour Free/Go. Dispo dans l'API, 15 nouvelles voix ChatGPT, 10 dans l'API.
+- **Date** : 2026-12-18
+- **Lien** : https://openai.com/index/introducing-gpt-live-1-2/
+- **Pourquoi c'est important** : Voice AI multimodale temps réel dans l'API, ce qui élargit les cas d'usage d'assistance guidée par caméra. Il alimente aussi la voix dans Codex. Les benchmarks sont ceux d'OpenAI.
+- **Testable** : Oui. ChatGPT mobile (icône vidéo en mode voix) ou API. Payant. Tarif de ~0,07 $/min relevé sur un seul blog (non vérifié).
 
-### Gemini Titanium (Google DeepMind) — modèle cyber-défense à accès restreint
-- **Quoi** : Modèle frontier pour trouver, tester et corriger des failles. Accès via « Fairwind Beacon » (infrastructures critiques, gouvernements, chercheurs sécurité). Google dit avoir trouvé 140 failles Chromium inconnues.
-- **Date** : 2026-12-16 (couvert le 17)
-- **Lien** : https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
-- **Pourquoi c'est important** : premier modèle frontier de Google réservé aux défenseurs, avec partenaires comme CrowdStrike, Palo Alto, Zscaler. Tarif Beacon : 6 $/30 $ par M tokens. Les résultats viennent de Google ou de filiales, non vérifiés indépendamment.
-- **Testable** : Non — accès sur approbation.
+### Gemini Helium (Google)
+- **Quoi** : Modèle rapide et bon marché pour code, workflows agentiques et tâches quotidiennes. Google annonce la même intelligence que Gemini Hydrogen avec plus de 40 % de tokens de sortie en moins, et jusqu'à 30 % de coût en moins sur le code live.
+- **Date** : 2026-12-18
+- **Lien** : https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- **Pourquoi c'est important** : Pression sur les prix face à OpenAI et Anthropic. Il devient le modèle par défaut du nouvel agent Gemini. Prix rapportés par la presse (non vérifiés) : 1,50 $ / 7,50 $ par million de tokens en entrée / sortie.
+- **Testable** : Oui. Gemini API, Google AI Studio, app Gemini, Antigravity. Payant avec accès gratuit dans l'app.
 
-### Claude Conjectures (Anthropic)
-- **Quoi** : Catalogue ouvert de plusieurs centaines de « conjectures » en biologie issues de dizaines de milliers de candidats générés par des agents Claude sur des données génomiques publiques, plus jusqu'à 100 M$ de subventions.
+### Muse Glimmer 1.5 (Meta) — open weights 30B
+- **Quoi** : Modèle multimodal dense de 30B, poids sous Apache 2.0, taillé pour l'agentique et le code sur un GPU grand public ou un Mac. Contexte de 1M tokens.
+- **Date** : ~2026-12-18
+- **Lien** : https://dev.meta.ai/models/muse-glimmer
+- **Pourquoi c'est important** : Meta revient sur l'open weights avec un modèle local qui, selon ses propres benchmarks, dépasse Qwen4-35B-A3B sur l'agentique et le code. Benchmarks non indépendants.
+- **Testable** : Oui. Téléchargement des poids. Open source, gratuit.
+
+### Rattle (Anthropic) — langage vérifié formellement
+- **Quoi** : Langage open source (Apache 2.0), de type Rust et à types dépendants, pour prouver la correction de code jusqu'au binaire x86. Contient aussi la théorie des types AnTT et un modèle formel x86/Linux.
 - **Date** : 2026-12-17
-- **Lien** : https://www.anthropic.com/conjectures (confirmé : [Fortune](https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/), HN 529 pts)
-- **Pourquoi c'est important** : vitrine de la science par agents à grande échelle. Anthropic précise que ce sont des affirmations non confirmées par l'expérience (4 ont des preuves préliminaires en labo). Des critiques existent côté HN.
-- **Testable** : Oui — catalogue public : https://conjectures.claude.com/
+- **Lien** : https://github.com/anthropics/rattle
+- **Pourquoi c'est important** : Vise la vérification du code écrit par IA. Le dépôt indique « research preview, not maintained, not accepting contributions », sans audit de sécurité. Un billet HN signale déjà trois bugs dans le parser « vérifié » (https://modulovalue.com/blog/bugs-in-a-verified-parser/).
+- **Testable** : Oui, x86-64 Linux uniquement. Open source, gratuit.
 
 ## 🆕 Nouveaux Outils & Produits
 
-### Meta Muse Realtime Voice (API)
-- **Quoi** : Modèle speech-to-speech temps réel dans l'API Meta, aussi via LiveKit et Pipecat. 2 ¢/min pour la voix (raisonnement facturé à part), 11 langues en production.
-- **Date** : 2026-12-17
-- **Lien** : https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app (aussi [SiliconANGLE](https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model), [9to5Mac](https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers))
-- **Pourquoi c'est important** : concurrent direct des API vocales d'OpenAI et Google, avec intégration Pipecat/LiveKit.
-- **Testable** : Oui — payant, via Meta Model API.
-
-### Gemini Live 1 et Gemini Live Duplex 1 (Google)
-- **Quoi** : Modèles vocaux temps réel. Duplex 1 est présenté comme le premier modèle full-duplex de Google (écoute et parle simultanément, surtout anglais) ; Live 1 couvre plus de 70 langues.
-- **Date** : 2026-12-17 (PH 78 votes)
-- **Lien** : https://www.producthunt.com/products/google
-- **Pourquoi c'est important** : le full-duplex permet des interruptions naturelles dans les agents vocaux.
-- **Testable** : Oui — Google AI Studio et API.
-
-### Quick Write et voix de Claude
-- **Quoi** : Quick Write (bêta) : dictée dans n'importe quelle app depuis Claude Desktop (Mac/Windows/Linux, hors Team/Enterprise). Le mode vocal de Claude peut maintenant déclencher des tâches et rédiger des emails. Le SDK Rust d'Anthropic passe en bêta publique.
-- **Date** : 2026-12-17
-- **Lien** : https://www.ventureatlas.org/news/2026-12-17-claude-quick-write ; voix : https://emergent.sh/news/claude-voice-mode-triggers-tasks-drafts-emails (X/CNBC relayé par Cointelegraph)
-- **Pourquoi c'est important** : rattrape OpenAI sur la voix et le contrôle du poste. Sources secondaires uniquement.
-- **Testable** : Oui — app Claude Desktop (gratuit/payant selon plan).
-
-### Meta Muse Video 2 et Muse Image 2
-- **Quoi** : Vidéo avec audio synchronisé (720p, 4 à 30 s) et image (jusqu'à 4,6 Mpx), intégrées à l'agent Muse, aux apps et à l'API. Filigrane Content Seal.
+### Replit rachète Cline
+- **Quoi** : Replit acquiert l'agent de code open source Cline (plus de 15 M de téléchargements). Cline ferme les inscriptions et arrête ses crédits le 15/01/2027. Le prix n'est pas officiel (~110 M$ en actions, selon The Information).
 - **Date** : 2026-12-16
-- **Lien** : https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop ([GIGAZINE](https://gigazine.net/gsc_news/en/20261217-muse-video-image/))
-- **Pourquoi c'est important** : Meta passe à la génération vidéo longue avec audio, intégrée à ses outils pub.
-- **Testable** : Oui — app Muse / Meta AI.
+- **Lien** : https://futurumgroup.com/insights/replit-acquires-cline-to-close-the-enterprise-deployment-gap/
+- **Pourquoi c'est important** : Consolidation des agents de code. Les utilisateurs de Cline doivent migrer.
+- **Testable** : Non (produit en extinction).
 
-### Autres lancements notables
-- **Perplexity for Engineering** : agent de code dans l'app Mac et en CLI, changement de modèle en cours de tâche (source unique, wpnews).
-- **Cohere North Code** : plateforme de code par abonnement séparé ([BetaKit](https://betakit.com/cohere-breaks-into-ai-coding-with-new-north-code-platform)).
-- **Caramel-2** : modèle vocal open source « très humain », 80 votes PH (https://www.producthunt.com/products/caramel-2-3) — non vérifié par une deuxième source.
-- **Ateve** : API de recherche pour agents, moins chère qu'Exa, 388 votes PH (https://www.producthunt.com/products/ateve).
-- **Plumbline** : inspecter un serveur MCP avant de le connecter, 92 votes PH (https://www.producthunt.com/products/plumbline).
-- **Opensky** : clone open source de Skydive d'OpenAI, ~440 pts sur HN selon agrégateurs (non confirmé).
+### Muse Video 2 / Muse Image 2 (Meta)
+- **Quoi** : Génération vidéo avec audio synchronisé, clips de 4 à 30 s en 720p, via l'API Meta (~0,08 $/s). VentureBeat dit qu'il prend la première place d'un classement de préférence humaine.
+- **Date** : 2026-12-16
+- **Lien** : https://dev.meta.ai/models/muse-video
+- **Pourquoi c'est important** : Concurrent direct de Veo, avec des clips longs en un seul prompt.
+- **Testable** : Oui, via API (payant) ou OpenRouter.
+
+### Product Hunt du jour
+- Revolte 2.0 (348 votes, « software factory » toujours active) : https://www.producthunt.com/products/revolte
+- Agentcall (315, agents IA qui rejoignent des réunions, 90+ langues) : https://www.producthunt.com/products/agentcall-3
+- OpenQodex (222, revue de code open source avec son propre abonnement IA) : https://www.producthunt.com/products/openqodex
+- B8Grid (132, contrôle de version pour agents de code en parallèle) : https://www.producthunt.com/products/b8grid
+
+### GitHub Trending (agents / skills)
+- mattpocock/skills (+1 243 étoiles/jour), obra/superpowers (+712), google-gemini/gemini-skills (+718), openai/plugins (+1 136). Les « skills » pour agents dominent.
 
 ## 🧠 Mises à jour de Modèles
-- Voir Mistral 5 et Gemini Titanium plus haut.
-- **GPT-6.3 Astra (OpenAI)** : lancé le **11 décembre** (MacRumors, VentureBeat), donc hors fenêtre 72 h. Persistent mode jusqu'à 24 h, API à 8 $/40 $. Certains digests du 17 le datent à tort. Mis en « À surveiller ». Lien : https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode
-- Mises à jour de frameworks (sources secondaires) : LangGraph 1.3.x, Microsoft Agent Framework Python 1.27.0, Google ADK 2.16.0, Mastra 1.89.0. Rien de structurant.
+
+### Mistral 5 Nano et Flash (previews open-weight)
+- **Quoi** : Nano (~95B, ~7B actifs, tient sur un H100) et Flash (~422B, ~24B actifs), co-pré-entraînés avec Nvidia Nemotron. Flash score 40,4 à l'Artificial Analysis Index selon Mistral. Licence modifiée MIT, avec licence commerciale requise au-delà de 1 Md$ de CA.
+- **Date** : 2026-12-17
+- **Lien** : https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia
+- **Pourquoi c'est important** : Gros modèles ouverts occidentaux compétitifs. Sur HN, un projet annonce 107,9 tok/s de Nano sur une RTX 3090 (https://github.com/V3sr/chonk.cpp, non vérifié).
+- **Testable** : Oui. Hugging Face, open weights.
+
+### Gemma 4 + accélérateurs LiteRT
+- Inférence desktop plus rapide : https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ (vu sur HN, 185 pts, non confirmé par une seconde source).
 
 ## 🔬 Research
-- RAS de papier majeur confirmé. À noter : OpenAI aurait posté des manuscrits de maths générés par machine (Riemann étendue, abc…). Non vérifié, à traiter comme non établi (source secondaire).
+- « Lies, Damned Lies, and AI Benchmarks » (Hamel Husain, 507 pts HN) : critique des benchmarks, utile vu les chiffres auto-déclarés ci-dessus. https://hamel.dev/blog/posts/benchmarks/
+- Prédiction du token suivant en 0,76 ms sur un seul cœur CPU : https://arxiv.org/abs/2612.28930 (non vérifié).
 
 ## 📝 À surveiller
-- **Replit rachèterait Cline** : une seule source (DEV Community digest). À confirmer.
-- **GPT-6.3 Astra** : voir plus haut, dépasse les 72 h.
-- **Procès de 4 États américains** (NM, RI, KY, NH) contre Anthropic, Google, OpenAI, Meta, etc. pour bloquer des modèles à haut risque : sources de digests, pas de pièce de procédure vérifiée.
-- **Google paierait 1 Md$ à la FTC** (Gemini activé par défaut pour moins de 13 ans) : source de digest unique.
-- **Anthropic** : discussions pour emprunter 17 Md$ pour des puces Nvidia (Semafor).
-- **OpenAI Skydive** (contrôle du Mac par la voix/texte, 16 déc.) et ChatGPT Sheets en déploiement.
-- **Mojo 1.3.0**, **Π1 (Physical Intelligence)** sur HN, **OpenCode v2.6.0** : à regarder.
-- **GitHub Trending** : mattpocock/skills (+1347), shanraisshan/claude-code-best-practice (+1265), openai/plugins (+1248), BitterSecurity/Decepticon (agent offensif autonome, +1419, usage à encadrer), obra/superpowers (+571), google-gemini/gemini-skills (+265).
+- Anthropic : Claude Conjectures (jusqu'à 100 M$ de subventions biologie), dictée Quick Write et mobile widgets. Sources agrégateurs uniquement.
+- Rumeurs de financement et d'IPO Anthropic contradictoires entre les sources.
+- OpenAI : teaser d'un nouveau modèle d'image dans ChatGPT (17/12), non confirmé.
+- OpenAI GPT-6.3 Astra (audio/vidéo natif, ~11/12), plus de 72 h et non vérifié ici.
+- Xmax X2.2 (édition vidéo temps réel, communiqué de presse du 18/12).
+- Poursuites de procureurs généraux d'États visant l'entraînement des modèles frontier (agrégateurs, non confirmé).
+- Sécurité : Redis (compromission GitHub et clé de signature) et Contabo, relevés sur HN.
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) Mistral 5 Nano/Flash (open-weight, preview) ; 2) Gemini Titanium (cyber gated) ; 3) Claude Conjectures + vague d'API vocales (Meta Muse Realtime Voice, Gemini Live Duplex).
-- **À tester en priorité** : Mistral 5 Nano via API ; Meta Muse Realtime Voice via Pipecat/LiveKit ; Gemini Live Duplex 1 dans AI Studio ; Quick Write dans Claude Desktop ; Plumbline pour auditer des serveurs MCP.
+- **Top 3 du jour** : 1) GPT-Live-1.2 (voix + vidéo full-duplex, API) ; 2) Gemini Helium (prix et efficacité) ; 3) Muse Glimmer 1.5 (Meta, open weights local) — Rattle et Mistral 5 juste derrière.
+- **À tester en priorité** : Muse Glimmer 1.5 en local, Mistral 5 Nano, GPT-Live-1.2 via l'API, Helium dans AI Studio, le dépôt Rattle.
