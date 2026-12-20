@@ -1,213 +1,223 @@
-# 🔥 Market Scan — 2026-12-19
+# 🔥 Market Scan — 2026-12-20
 
-> Collecte : treg 5/5 sources, 24 tests App Store (source apple et treg), 4 recherches extended, GitHub Trending ok, 0 pages lues (lecture de sites non lancée), 3 candidats creusés.
+> Collecte : treg 5/5 sources, 21 tests App Store valides sur 24 (source apple ou treg ; 3 en erreur 403), 6 recherches extended, GitHub Trending ok, 0 page lue (`read` non utilisé), 3 candidats creusés. Reddit : section vide côté treg.
 
 ## 📊 Résumé Exécutif
 - Apps au radar : 15 · creusées : 3
-- Mon pari : Pari #1 Planificateur de repas « plan visible avant le paywall » (À CREUSER, 6.7/10)
-- Twist Lab : 24 twists testés, 0 BUILD, 13 À CREUSER, 11 ÉCARTÉS
-- Constat honnête : aucun test ne sort BUILD ce jour. La colonne Argent est ❌ partout (le test ne voit aucune petite app des recherches visées dans le top grossing des 14 derniers jours).
+- Mon pari : Pari #1 — Journal de pouls et de VRC depuis Apple Santé (À CREUSER, 6,7/10)
+- Twist Lab : 16 twists testés, 0 BUILD, 12 À CREUSER, 4 ÉCARTÉS
+- Limite honnête : aucun twist n'obtient « Argent ✅ » (aucune petite app vue dans l'historique top grossing de 14 jours), donc aucun BUILD ce run.
 
 ## 🧭 Où l'argent se déplace
-| Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
+| Niche (catégorie) | Mouvement | Demande (Google US, `demand`) | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Planification de repas (food) | 26 apps en 9 j : Plan to Eat 53→32, Thermomix 45→26, plus Whipp, TapCook, mise, NeatEat, Potto dans le top 15 | « meal planner app » 6 600, CPC 5,13 $, en baisse (8 100→4 400) ; « meal prep planner » 2 400, CPC 11,49 $ ; « grocery budget app » 390, 210→1 600 en 12 mois | TapCook 4,78★, 94 1★/200, paywall avant plan ; eMeals 52 861 avis | oui : plan visible avant paiement, variété, ingrédients déjà chez soi |
-| Co-parentalité (productivité) | OFW #18, TalkingParents #25, AppClose #26 stables | « co-parenting app » 22 200, CPC 5,46 $, 49 500→9 900 en un an | TalkingParents 4,38★, 140 1★/200, 12→39 $/mois | à creuser : exigences juridiques, demande en baisse |
-| Offres de vols (voyage) | Nebuluxe 59→27, FlyMeOut 66→32, Flight Buddy entrée #69 | « flight deals app » 210, CPC 2,98 $ ; « flight tracker app » 6 600, CPC 1,25 $ ; « vol pas cher » 880 | Going 4,77★, 92 1★/200 : abonnement forcé | à creuser : Going prenable, mais 2/10 places prenables en US |
-| Scan et documents (business) | Smart Printer iPrint 61→28, Scan Now 62→47, eSign 96→84 | « scanner app pdf » 2 400, CPC 7,38 $ ; « invoice app » 2 900, CPC 41,36 $ | Scanner App 4,6★, nombreux clones | non : saturé |
-| Nettoyage de stockage (utilitaires) | CleanNova entrée #100, Content Manager 50→13 | « storage cleaner app » 720, 590→1 300, CPC 4,64 $ | Nombreux clones, +119 notes/j SmartClean | à creuser : demande qui monte |
-| Apprentissage et examens (éducation) | DMV Practice Test entrée #88, Chessreps entrée #77, Teuida entrée #82 | « dmv practice test » 110 000, CPC 0,43 $ (peu d'argent par clic) ; « language learning app » 22 200, 40 500→1 600 | DMV #88, 555 avis | à creuser : volume énorme, CPC faible |
-| Santé : suivi cardiaque (santé) | Wellmy 66→34, Exposr entrée #67 | « heart rate monitor app » 1 600, CPC 3,46 $ | Heartica, Wellmy ~12-19k avis | non : réglementation santé |
-| Réseaux sociaux (social) | MICO 65→46, MOMO entrée #82 | n/a | Dating/live : exclus | non : exclu |
+| Alertes de réassort (shopping) | Squish Alert 82→#44, YellowTagFinder 99→#53, Outpost Alerts nouveau→#54 (9 j) ; HotStock #7 | « in stock alert » 480/mois, CPC 1,17 $, 390→1 300 sur 12 mois ; « restock alert app » 70, CPC 1,37 $, 50→170 | HotStock 4,69★, 15 737 avis, MAJ il y a 221 j ; 19 des 200 derniers avis à 1-2★ | à creuser : demande ×3 en un an, leader sans MAJ, mais Restockd (4,9★) et TYPA mis à jour chaque semaine |
+| Pouls et VRC (santé) | INTVL nouveau→#93, Heart Beat #20, Heartica #38 | « heart rate monitor app » 1 600, CPC 3,46 $, stable ; « heart rate variability app » 390, CPC 3,13 $, 480→210 | Heart Beat 4,58★, 8 718 avis ; 46 des 200 derniers avis à 1-2★ (facturation) | à creuser : 8/10 places prenables sur « heart rate variability », demande en baisse |
+| Vocabulaire (éducation) | WordPal nouveau→#85, Imprint 97→#78, Teuida nouveau→#88 | « vocabulary builder app » 1 600, CPC 2,50 $, 1 900→590 ; « gre vocabulary app » 90, CPC 5,79 $ | WordPal 4,73★, 10 945 avis ; 91 des 200 avis à 1-2★ (essai) | à creuser : demande en baisse, preuve d'argent faible (1 app) |
+| Suivi de colis (shopping) | MyTracker nouveau→#74, Tracko 48→#34, Package Tracker: Parcel & Mail 57→#41 | « package tracker app » 210, CPC 3,21 $, stable | #3 My Package Delivery Tracker 4,4★ ; TrackPack 3,8★, Parcels Hub 3,5★ | à creuser : déjà proposé aux runs précédents, notes basses des outsiders |
+| Cartes à collectionner (shopping, sports) | Sports Card Scanner StarSnap 52→#33, SPcard nouveau→#58, UFC Collect nouveau→#71 | « card scanner app » 3 600, CPC 3,35 $, 3 600→5 400 ; « trading card scanner » 2 400, concurrence HIGH | Card Ladder 4,9★ ; Double Holo 2 919 avis | non : marques déposées (Pokémon, Topps), test « card restock alert » 2/10 prenables |
+| Coupons et bons plans (shopping) | Plum nouveau→#35, Starving Student 53→#37, Snag nouveau→#61 | « shopping deal alerts app » 0 ; « thrift store finder app » 30, CPC 0 $ | Plum 3 avis, 2,7★ | non : demande Google quasi nulle |
+| Lifestyle famille (lifestyle) | Jacquie Lawson 87→#58, Blue Mountain nouveau→#89, Tinybeans 85→#70, Care.com nouveau→#91 | demande non interrogée | Tinybeans 104 213 avis, 4,9★ | à creuser : marques établies, pas d'avis lus, donc pas de trou démontré |
+
+Vitesse des notes : Gizmo: AI Tutor (éducation #43) +135 notes/j, BitePal (santé #19) +109/j, Cloaked (productivité #74) +338/j. Aucune des apps des niches ci-dessus n'apparaît dans ce bloc (hors précision : HotStock, Heart Beat, WordPal, absentes).
 
 ## 🧪 Twist Lab
-**TapCook (food)**
+Légende : Argent ❌ = aucune petite app (< 10 000 notes) vue dans le top grossing US sur les 14 derniers jours d'historique du collecteur. L'historique est court : Heart Beat (8 718 notes) est #20 aujourd'hui, mais le test ne le voit pas.
 
-| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+**HotStock (shopping)**
+
+| Twist (type) | L'idée en une ligne | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 (plan caché) | Plan visible avant paiement | budget meal planner | ✅ 1 000/mois | ✅ 4/10 | ❌ | À CREUSER | Aucune petite app gagnante vue ; leaders TapCook et mise installés |
-| Plainte n°1 (ingrédients) | Utiliser ce qu'on a | fridge ingredients recipes | ✅ | ✅ 6/10 | ❌ | À CREUSER | Cooklist (11 419 avis) tient la place ; demande de 70 recherches pour « pantry recipe app » |
-| Nouveau public | Repas pour une personne | meal plan for one | ✅ | ✅ 5/10 | ❌ | À CREUSER | eMeals, Eat This Much installés |
-| Niche plus étroite | Protéines | high protein meal planner | ✅ | ✅ 7/10 | ❌ | À CREUSER | Aucune petite app gagnante |
-| Nouveau marché (FR) | Planificateur de repas FR | fr:planificateur de repas | ✅ | ✅ 8/10 | ❌ | À CREUSER | Demande Google FR de 10/mois ; Jow tient la place |
-| Nouveau format | Budget courses | grocery budget planner | ✅ | ✅ 6/10 | ❌ | À CREUSER | Concurrence directe de TapCook |
+| Plainte n°1 corrigée | Alertes aussi rapides gratuites que payantes, sans AutoBuy | restock alert | ✅ 6 apps ≥ 1 000 notes | ✅ 5/10 | ❌ | À CREUSER | Restockd (4,9★) et TYPA sont mis à jour chaque semaine ; aucune petite app qui gagne |
+| Nouveau marché (FR) | Alertes de réassort en français | fr: alerte stock | ✅ 4 apps | ✅ 6/10 | ❌ | À CREUSER | Résultats surtout financiers (bourse) ; une seule app TCG française, 3 notes |
+| Niche plus étroite | Réassort de jouets de Noël, pour parents | toy restock alert | ✅ 7 apps | ✅ 4/10 | ❌ | À CREUSER | TYPA et Restockd tiennent la recherche ; aucune petite app qui gagne |
+| Nouveau public | Collectionneurs de cartes | card restock alert | ✅ 8 apps | ❌ 2/10 | ❌ | ÉCARTÉ | Leaders installés, recherche portée par des marques déposées (TCG) |
+| Nouveau public | Acheteurs de consoles | console restock | ❌ 1 app | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible ; la demande réelle passe par des marques (PS5) |
+| Nouveau format | Alerte générique « en stock » | in stock alert | ❌ 480 Google/mois | ✅ 5/10 | ❌ | ÉCARTÉ | Demande trop faible selon le test ; HotStock, TYPA, TrackaLacker en tête |
 
-**TalkingParents (productivité)**
+**Heart Beat (santé)**
 
-| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | L'idée en une ligne | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 (prix) | Co-parentalité à prix juste | co-parenting app | ✅ 22 200/mois | ✅ 6/10 | ❌ | À CREUSER | Volume en baisse (49 500→9 900) ; exigences juridiques |
-| Nouveau format | Plan parental | parenting plan | ✅ | ✅ 6/10 | ❌ | À CREUSER | AppClose, OFW installés |
-| Nouveau format | Journal de visites | visitation log | ✅ | ✅ 8/10 | ❌ | À CREUSER | Peu de volume |
-| Niche étroite | Calendrier de garde | custody schedule | ❌ | ✅ 8/10 | ❌ | ÉCARTÉ | Demande trop faible |
-| Nouveau marché (FR) | Garde alternée | fr:calendrier garde alternée | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible |
-| Niche étroite | Suivi de pension | child support tracker | ❌ | ✅ 7/10 | ❌ | ÉCARTÉ | 0 recherche Google |
+| Plainte n°1 corrigée | Pouls avec prix annuel visible, résiliation en un clic | heart rate monitor | ✅ 8 apps | ✅ 4/10 | ❌ | À CREUSER | Marché occupé par Instant Heart Rate (228 979 notes) et Welltory ; aucune petite app détectée qui gagne |
+| Niche plus étroite | Journal de VRC qui lit Apple Santé | heart rate variability | ✅ 6 apps | ✅ 8/10 | ❌ | À CREUSER | Recherche Google en baisse (480 → 210) ; aucune petite app qui gagne |
+| Nouveau public | Personnes suivant leur tension | blood pressure log | ✅ 5 apps | ✅ 6/10 | ❌ | À CREUSER | Règles Apple santé strictes ; aucune petite app qui gagne |
+| Nouveau format | Journal manuel de tension | blood pressure diary | ✅ 3 apps | ✅ 8/10 | ❌ | À CREUSER | Seulement 3 apps ≥ 1 000 notes : demande modeste |
+| Nouveau marché (FR) | Suivi de la tension en français | fr: tension arterielle | ✅ 3 apps | ✅ 8/10 | ❌ | À CREUSER | Demande française modeste, donnée de santé soumise au RGPD |
 
-**Going (voyage)**
+**WordPal (éducation)**
 
-| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | L'idée en une ligne | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau marché (FR) | Alertes de vols FR | fr:vols pas chers | ✅ | ✅ 5/10 | ❌ | À CREUSER | Aucune petite app gagnante ; CPC 0,95 $ |
-| Plainte n°1 (tout verrouillé) | Suivi de prix | flight price tracker | ✅ | ✅ 4/10 | ❌ | À CREUSER | Marché de leaders |
-| Nouveau format | Alertes | cheap flight alerts | ❌ 590 | ✅ 3/10 | ❌ | ÉCARTÉ | Demande faible |
-| Niche étroite | Erreurs de tarifs | error fare alerts | ❌ | ✅ 5/10 | ❌ | ÉCARTÉ | 0 recherche Google |
-| Nouveau public | Étudiants | student flight deals | ✅ | ❌ 1/10 | ❌ | ÉCARTÉ | Aucune place prenable |
-| Nouvelle saison | Escapades | weekend getaway deals | ✅ | ❌ 1/10 | ❌ | ÉCARTÉ | Aucune place prenable |
+| Plainte n°1 corrigée | Vocabulaire avec prix annuel affiché avant l'inscription | vocabulary builder | ✅ 7 apps | ✅ 4/10 | ❌ | À CREUSER | Vocabulary (226 702 notes), Atlas, Dictionary.com tiennent le haut ; Google 1 900 → 590 |
+| Nouveau public | Candidats à un test d'admission | gre vocabulary | ✅ 4 apps | ✅ 9/10 | ❌ | À CREUSER | « GRE » est une marque d'autrui : recherche à ne pas viser ; 90 recherches Google/mois |
+| Nouvelle saison | Révision avant les dates d'examen | sat vocabulary | ✅ 3 apps | ✅ 8/10 | ❌ | À CREUSER | « SAT » est une marque d'autrui ; aucune petite app qui gagne |
+| Nouveau marché (FR) | Un mot du jour en français | fr: mot du jour | ✅ 3 apps | ✅ 8/10 | ❌ | À CREUSER | Demande française modeste ; jeux (Sutom, 23 245 notes) tiennent la tête |
+| Nouveau format | Widget de vocabulaire sur l'écran | vocabulary widget | ❌ 2 apps | ✅ 8/10 | ❌ | ÉCARTÉ | Demande trop faible |
 
-Recherches de variante : fr:planning repas semaine À CREUSER, pantry meal planner À CREUSER, co parent calendar ÉCARTÉ, custody calendar ÉCARTÉ, flight deals ÉCARTÉ, fr:alerte vol pas cher ÉCARTÉ.
+Tests en erreur (Apple 403, treg épuisé) : « spaced repetition vocabulary », « fr:vocabulaire anglais », « english vocabulary » : non utilisables, non comptés.
 
-**24 twists testés : 0 BUILD, 13 À CREUSER, 11 ÉCARTÉS**
+**16 twists testés : 0 BUILD, 12 À CREUSER, 4 ÉCARTÉS**
 
 ## 🎯 Quoi builder
-Aucun des 24 tests ne sort BUILD : les 3 paris sont tous À CREUSER. La colonne Argent est ❌ pour chaque recherche.
+Aucun des 3 paris n'est un BUILD : tous sont À CREUSER, car le test « Argent » est ❌ partout. Les trois paris sont nouveaux (aucun pari proche dans les rapports précédents).
 
-### Pari #1 : Planificateur de repas, plan visible avant paiement (déjà vu 3 fois : « menu à petit budget », « plan au prix visible » ; nouveau : avis de TapCook lus, 94 1★ sur 200 dont ~60 % pour le plan caché, 4 recherches nouvelles)
-- **L'idée** : pour les foyers qui comptent leurs courses, un plan de dîners de la semaine montré en entier avant le paywall, 4,99 $/mois ou 29 $/an. Twist sur TapCook : plainte n°1 corrigée.
-- **Les 3 tests** : « pantry meal planner » : Demande ✅, Classable ✅ 7/10, Argent ❌, À CREUSER. « budget meal planner » : Demande ✅ (1 000/mois), Classable ✅ 4/10, Argent ❌, À CREUSER.
-- **Preuve d'argent** : TapCook #5 food ([lien](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354)) et Whipp #4 ([lien](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199)) ; demande « meal prep planner » CPC 11,49 $, « grocery budget app » 210→1 600.
-- **Le trou** : ~60 % des pires avis TapCook : plan caché derrière le paywall (« I have to pay the subscription just to see my meal plan », source : 200 avis App Store). « meal planner app » en baisse (8 100→4 400).
-- **Pièges** : aucune marque dans le nom ; prix de magasins à obtenir (ZIP) ; règles Apple sur les abonnements et essais ; pas de conseil médical.
-- **Fiche App Store** : nom « Meal Plan Before You Pay » (25) ; sous-titre « Weekly dinners on a budget » (26) ; mots-clés `pantry,fridge,grocery,protein,cheap,dinner,week,list,prep,family,saver,shopping`.
-- **Pourquoi Kyle** : produit SaaS simple, marché francophone possible ensuite.
-- **MVP** : questionnaire court + plan complet gratuit ; liste de courses ; mode « ce que j'ai déjà ». 4 semaines.
-- **Argent** : paywall sur la liste chiffrée et les semaines suivantes, 4,99 $/mois ou 29 $/an.
-- **Acquisition** : TikTok. Accroche : « Ton plan de la semaine, avant de payer ».
-- **Test en 48 h** : landing + vidéo TikTok ; go si 100 inscrits à la liste d'attente, stop sous 30.
+### Pari #1 : Journal de pouls et de VRC depuis Apple Santé, prix annuel visible
+- **L'idée** : pour les adultes qui suivent leur pouls, un journal qui lit Apple Santé (Watch ou bague), 29,99 $/an affiché dès l'écran 1. Twist sur Heart Beat : plainte n°1 corrigée (facturation hebdo cachée).
+- **Les 3 tests** : « heart rate variability » : Demande ✅ (6 apps ≥ 1 000 notes ; Google 390/mois, CPC 3,13 $, 480→210), Classable ✅ (8/10 prenables), Argent ❌ → À CREUSER. Variante « heart rate monitor » : 4/10, À CREUSER.
+- **Preuve d'argent** : [Heart Beat](https://apps.apple.com/us/app/heart-beat-heart-rate-monitor/id6744920106) santé #20 ; [Heartica](https://apps.apple.com/us/app/heartica-heart-rate-monitor/id6742904990) santé #38 (rangs, pas des revenus ; CPC « heart rate monitor app » 3,46 $).
+- **Le trou** : 46/200 avis à 1-2★ (23 %) sur Heart Beat, dont 63 % des 30 1★ affichés pour facturation ; « Doesn't want to include data from the Apple Watch? » (source apple). Elite HRV sans MAJ depuis 1 143 jours, Heartify 348 jours.
+- **Pièges** : aucune marque dans le nom ; règles Apple santé (pas de promesse médicale ni de diagnostic, tension saisie seulement) ; avis « Gatorade bottle » : une mesure par caméra qui se trompe coûte cher en notes, donc pas de caméra au MVP ; données de santé et RGPD pour le marché français ; pas de licence nécessaire.
+- **Fiche App Store** : nom `HRV & Pulse: Health Journal` (27) · sous-titre `Apple Health, one clear price` (29) · mots-clés `heart,rate,variability,bpm,resting,log,tracker,wellness,diary,watch,trends,stress,sleep,recovery` (94).
+- **Pourquoi Kyle** : un SaaS de données avec import HealthKit et graphiques, sans backend lourd ; il vend seul via ASO et une version française.
+- **MVP** : import Apple Santé (VRC, pouls au repos), courbes sur 30 jours avec note de contexte, rappel hebdo ; 3 à 4 semaines.
+- **Argent** : paywall après 7 jours de courbes visibles, 29,99 $/an, essai honnête avec rappel avant renouvellement.
+- **Acquisition** : ASO d'abord (la seule voie organique citée ce run : app à 5k MRR, ASO et SEO, non vérifié). Accroche à tester : « Un seul prix. Pas de surprise le jeudi. » (réponse au 12,99 $/semaine).
+- **Test en 48 h** : page de liste d'attente et 3 captures d'écran ; go si 5 % de 200 visiteurs laissent un courriel, stop sous 2 %.
 
-### Pari #2 : Co-parentalité à prix juste, journal de visites (déjà vu 1 fois : « calendrier de garde » ; nouveau : avis TalkingParents lus, 168 1-2★ sur 200)
-- **L'idée** : pour les parents séparés, messages horodatés et journal de visites à 9,99 $/mois, sans palier gratuit supprimé. Twist sur TalkingParents : plainte n°1 (prix) corrigée.
-- **Les 3 tests** : « co-parenting app » : Demande ✅ (22 200/mois), Classable ✅ 6/10, Argent ❌, À CREUSER. « visitation log » : ✅, ✅ 8/10, ❌, À CREUSER.
-- **Preuve d'argent** : OurFamilyWizard #18 ([lien](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393)), TalkingParents #25, AppClose #26 productivité.
-- **Le trou** : ~45 % des pires avis TalkingParents : prix 12→39 $/mois (« Preying on vulnerable people », source : 200 avis App Store).
-- **Pièges** : recevabilité juridique à vérifier ; règles Apple sur les données d'enfants ; pas de marque d'autrui ; demande Google en baisse (49 500→9 900).
-- **Fiche App Store** : nom « FairParent: Custody Log » (24) ; sous-titre « Messages and visit record » (24) ; mots-clés `custody,visitation,schedule,record,court,calendar,child,divorce,expenses,journal,parents,split`.
-- **Pourquoi Kyle** : SaaS de messagerie classique ; la partie juridique est le risque.
-- **MVP** : messages immuables, journal de visites, export PDF. 8 semaines.
-- **Argent** : paywall après 14 jours, 9,99 $/mois.
-- **Acquisition** : Reddit et SEO. Accroche : « Pas de prix qui double en un an ».
-- **Test en 48 h** : post Reddit + landing ; go si 50 inscrits, stop sous 15.
+### Pari #2 : Vocabulaire pour examens, essai honnête et widget
+- **L'idée** : pour adultes préparant un test d'admission ou une certification, 500 mots, répétition espacée, 24,99 $/an affiché avant l'inscription (estimation du prix). Twist sur WordPal : plainte n°1 corrigée + nouveau public.
+- **Les 3 tests** : « vocabulary builder » : Demande ✅ (7 apps ≥ 1 000 notes ; Google 1 600/mois, CPC 2,50 $, 1 900→590), Classable ✅ (4/10), Argent ❌ → À CREUSER. « gre vocabulary » (9/10) et « sat vocabulary » (8/10) sont des marques d'autrui : non visés.
+- **Preuve d'argent** : [WordPal](https://apps.apple.com/us/app/wordpal-vocabulary-builder/id1418579583) #85 éducation (nouveau) ; Imprint #78 éducation (adjacent, apprentissage visuel). **Preuve faible** : une seule app vocabulaire dans le top grossing.
+- **Le trou** : 91/200 avis à 1-2★ sur WordPal (45,5 %), dont 83 % des 30 1★ affichés pour essai opaque ; « NOTHING you can do on the app without signing up for a subscription ». Magoosh Vocabulary Builder sans MAJ depuis 2 540 jours.
+- **Pièges** : GRE, SAT et TOEFL sont des marques d'autrui, donc ni dans le nom ni dans les mots-clés ; contenu de listes de mots à écrire soi-même (pas de licence de listes officielles) ; règles Apple sur les abonnements (prix et durée d'essai clairs).
+- **Fiche App Store** : nom `Vocab Builder: Words for Exams` (30) · sous-titre `Clear trial, lock screen words` (30) · mots-clés `flashcards,spaced,repetition,exam,prep,learn,english,widget,daily,quiz,study,college,adult,test` (93).
+- **Pourquoi Kyle** : produit simple (3 semaines), contenu généré par IA puis relu ; il vend en anglais puis en français.
+- **MVP** : 500 mots avec exemples, répétition espacée, widget écran verrouillé ; 2 à 3 semaines.
+- **Argent** : paywall après la première session de 20 mots, 24,99 $/an, rappel avant renouvellement.
+- **Acquisition** : quiz de niveau en vidéo courte (la seule accroche récurrente de ce run). Accroche : « Combien de mots de cette liste connais-tu ? »
+- **Test en 48 h** : post sur un forum d'étudiants et landing avec quiz ; go si 10 % de 300 visiteurs terminent le quiz et laissent un courriel.
 
-### Pari #3 : Alertes de vols pas chers en français (nouveau)
-- **L'idée** : alertes de prix depuis Paris, Lyon, Bruxelles, 3,99 $/mois. Twist sur Going : nouveau marché (français).
-- **Les 3 tests** : « vols pas chers » : Demande ✅ (880/mois), Classable ✅ 5/10, Argent ❌, À CREUSER.
-- **Preuve d'argent** : Going #10 voyage ([lien](https://apps.apple.com/us/app/going-find-flight-deals/id6443738607)), Airclub #11 ([lien](https://apps.apple.com/us/app/airclub-flight-deals/id6740247064)). Preuve limitée au marché US.
-- **Le trou** : ~10 % des pires avis Going : aéroports US seulement ; abonnement forcé ~35 % (source : 200 avis).
-- **Pièges** : données de tarifs payantes ; CPC bas (0,95 $) ; règles Apple sur les abonnements.
-- **Fiche App Store** : nom « Vol Malin: Alertes de prix » (26) ; sous-titre « Vols pas chers depuis Paris » (27) ; mots-clés `vol,billet,avion,promo,voyage,prix,alerte,week-end,europe,départ`.
-- **Pourquoi Kyle** : francophone, le marché FR a moins d'offre.
-- **MVP** : alertes par aéroport, historique de prix, liste de destinations. 6 semaines.
-- **Argent** : 3,99 $/mois après 3 alertes gratuites.
-- **Acquisition** : TikTok. Accroche : « Paris-New York à 280 €, alerte avant tout le monde ».
-- **Test en 48 h** : landing + inscriptions ; go si 100, stop sous 30.
+### Pari #3 : Alertes de réassort de jouets, vitesse égale gratuit et payant
+- **L'idée** : pour parents et acheteurs de cadeaux, alertes de retour en stock sans AutoBuy, 4,99 $/mois pour plus de produits suivis, pas pour des alertes plus rapides. Twist sur HotStock : plainte n°1 corrigée.
+- **Les 3 tests** : « restock alert » : Demande ✅ (6 apps ; Google « in stock alert » 480/mois, CPC 1,17 $, 390→1 300), Classable ✅ (5/10), Argent ❌ → À CREUSER. « toy restock alert » : 4/10, À CREUSER.
+- **Preuve d'argent** : [HotStock](https://apps.apple.com/us/app/hotstock-in-stock-alerts/id1257690900) shopping #7 ; [Outpost Alerts](https://apps.apple.com/us/app/outpost-alerts/id6777955638) shopping #54, 80 jours ; Squish Alert for NeeDoh Stock #44 (82→44).
+- **Le trou** : 19/200 avis à 1-2★ sur HotStock (9,5 %), dont ~84 % pour alertes tardives ou AutoBuy en échec ; « By the time the app notifies you, it's already gone. » MAJ il y a 221 jours.
+- **Pièges** : aucune marque dans le nom ni les mots-clés (Pokémon, PS5, Lego, NeeDoh écartés) ; suivre les pages de revendeurs peut violer leurs conditions d'usage et se heurte aux anti-bots ; la saison de Noël passe : lancement réaliste en janvier.
+- **Fiche App Store** : nom `Restock Alerts: Toys & Gifts` (28) · sous-titre `Fast free alerts, no autobuy` (28) · mots-clés `stock,notify,back,sold,out,availability,tracker,gift,drops,price,wishlist,store,deal` (82).
+- **Pourquoi Kyle** : scraping serveur et notifications push, domaine qu'il maîtrise ; anglais puis français.
+- **MVP** : suivi de 50 produits, alerte push, liste de souhaits partagée ; 5 à 6 semaines.
+- **Argent** : 5 produits suivis gratuits, paywall à la 6e alerte, 4,99 $/mois ou 34,99 $/an.
+- **Acquisition** : Reddit et TikTok « j'ai trouvé le dernier en stock ». Accroche : « Même vitesse, gratuit ou pas. »
+- **Test en 48 h** : landing + post Reddit ; go si 100 inscrits en 48 h.
 
-**Mon pari : #1 — Planificateur de repas, plan visible avant paiement**, parce que la preuve d'argent (TapCook #5) et la plainte (60 % des pires avis) sont les plus nettes, mais aucun test ne sort BUILD : à valider d'abord par le test en 48 h.
+**Mon pari : #1 — Journal de pouls et de VRC depuis Apple Santé** : meilleur score pondéré (6,7/10), 8/10 places prenables et un trou de facturation compté, mais l'argent reste non prouvé par le test. Tu décides.
 
 ## 🧮 Scorecard des paris
-| Pari | 📊 Marché 20 % | ⚙️ Complexité 15 % | ⏱️ Délai 15 % | 🏟️ Concurrence 15 % | 💰 Revenu 20 % | 🧑‍💻 Fit Kyle 15 % | Score | Verdict | 3 traits |
-|---|---|---|---|---|---|---|---|---|---|
-| #1 Repas, plan visible | 7 | 7 | 7 | 5 | 7 | 7 | 6.7 | À CREUSER | 2 |
-| #2 Co-parentalité | 6 | 5 | 5 | 6 | 7 | 6 | 5.9 | À CREUSER | 2 |
-| #3 Vols FR | 5 | 5 | 6 | 5 | 4 | 6 | 5.1 | À CREUSER | 1 |
+| # | Pari | 📊 Marché (20 %) | ⚙️ Complexité inv. (15 %) | ⏱️ Time-to-market (15 %) | 🏟️ Concurrence inv. (15 %) | 💰 Revenu (20 %) | 🧑‍💻 Fit Kyle (15 %) | Score | 3 traits | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Journal pouls et VRC | 6 | 8 | 8 | 6 | 5 | 8 | **6,7** | 2 | À CREUSER |
+| 2 | Vocabulaire pour examens | 4 | 9 | 9 | 7 | 4 | 8 | **6,55** | 2 | À CREUSER |
+| 3 | Alertes de réassort de jouets | 5 | 6 | 6 | 4 | 6 | 7 | **5,85** | 2 | À CREUSER |
 
-## 💰 Unit Economics — Pari #1 : Planificateur de repas, plan visible d'abord
-Tous les chiffres sont des `estimation`, calés sur des apps comparables (TapCook, mise, Potto ; trackers à 200-400 k$/mois pour mise et Potto, non vérifiés).
+Notes : la concurrence du #1 tient compte des 8/10 places prenables mais aussi de Welltory (136 578 notes) ; celle du #3 de Restockd et TYPA, mis à jour chaque semaine. Les scores sont des estimations, honnêtement modestes : aucun pari n'a de preuve d'argent confirmée par le test. Le score classe les paris, il ne donne pas de second verdict.
+
+## 💰 Unit Economics — Pari #1 : Journal de pouls et de VRC
+Tout chiffre ci-dessous est une **estimation** : aucune source Crunchbase, Tracxn ou SimilarWeb n'a été consultée ce run. Comparable : Heart Beat (8 718 notes, top grossing santé #20, abonnement 39,99 $/an).
 
 | Indicateur | Estimation |
 |---|---|
-| ARR visé à 12 mois | 60 k$ (≈ 5 k$ MRR) |
-| ARPU | 29 $/an |
-| Utilisateurs payants | ~2 000 |
-| CAC | 8-12 $ (TikTok organique + petites pubs) |
-| LTV | ~35 $ (rétention 15 mois à 29 $/an avec fort churn) |
-| LTV/CAC | ~3-4 |
-| Payback | 4-6 mois |
-| Burn | ~500 $/mois (infra, pubs) |
-| Runway | illimité en solo |
-| Rev/employé | 60 k$ (1 personne) |
-| Rule of 40 | n/a (croissance non mesurable avant lancement) |
+| Users (année 1) | 20 000 téléchargements |
+| Conversion payante | 3 % → 600 abonnés |
+| ARPU | 29,99 $/an brut ; ~25,50 $ net après la commission Apple de 15 % (petite entreprise) |
+| ARR | ~15 300 $ net |
+| CAC | ~2 $ (ASO, sans pub) |
+| LTV | ~38 $ (1,5 an de rétention moyenne) |
+| LTV/CAC | ~19 |
+| Payback | < 1 mois |
+| Burn | ~150 $/mois (compte développeur, outils) |
+| Runway | illimité si Kyle ne se paie pas |
+| Rev/employé | ~15 300 $ (1 personne) |
+| Rule of 40 | non applicable (pas de croissance historique) |
 
-Verdict santé : 🟡. Marge correcte, mais forte rotation (60-70 % d'annulations d'essai vu sur X) et plusieurs clones.
+Verdict santé : 🟡 la marge est saine mais le marché est petit et l'ARR dépend d'une conversion de 3 % non vérifiée ; sans pub, tout dépend de l'ASO.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) | #5 food, 10 328 avis | 154 j | Dîners de la semaine + liste de courses chiffrée, abonnement | Paywall avant le plan : 94 1★ sur 200 |
-| [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199) | #4 food, 1 813 avis | 189 j | Planificateur de repas et recettes | Pas de version française |
-| [mise](https://apps.apple.com/us/app/mise-meal-planner/id6777471316) | #6 food, 7 179 avis | 191 j | Planificateur de repas, achats 9,99-59,99 $ (tracker) | Clone de masse |
-| [TalkingParents](https://apps.apple.com/us/app/talkingparents-co-parent-app/id1092220726) | #25 productivité, 28 762 avis | 10 ans | Messagerie co-parents, dossier recevable en justice | Prix 12→39 $/mois, 70 % 1★ |
-| [OurFamilyWizard](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393) | #18 productivité, 59 592 avis | 14 ans | Co-parentalité, ~150 $/an | Prix et support |
-| [AppClose](https://apps.apple.com/us/app/appclose/id1019290876) | #26 productivité, 39 856 avis | 10 ans | Co-parentalité, export | MAJ il y a 78 j |
-| [Going](https://apps.apple.com/us/app/going-find-flight-deals/id6443738607) | #10 voyage, 7 150 avis | 998 j | Alertes vols, premium ~49 $ | Abonnement forcé, aéroports US seulement |
-| [Airclub](https://apps.apple.com/us/app/airclub-flight-deals/id6740247064) | #11 voyage, 19 323 avis | — | Offres de vols | — |
-| [SmartClean AI](https://apps.apple.com/us/app/smartclean-ai-storage-cleaner/id6759697123) | #27 utilitaires, +119 notes/j | — | Nettoyage de stockage | Niche saturée (CleanX, Content Manager) |
-| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | #28 productivité, 22 017 avis | — | Dictée vocale IA | Voix : hors zone |
-| [Plaud](https://apps.apple.com/us/app/plaud-ai-work-companion/id6450364080) | #29 productivité | — | Notes de réunion (matériel) | Matériel : exclu |
-| [Gizmo: AI Tutor](https://apps.apple.com/us/app/gizmo-ai-tutor/id1610516671) | #35 éducation, +129 notes/j | — | Cartes mémoire et étude par IA | Marché étudiant |
-| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | #14 santé, +100 notes/j | — | Compteur de calories par photo | Marché français |
-| [Package Tracker pkge](https://apps.apple.com/us/app/package-tracker-pkge-mobile/id1397865865) | #9 business, 22 984 avis | — | Suivi de colis | Déjà vu |
-| [Invoice Maker](https://apps.apple.com/us/app/invoice-maker-estimate-app/id1314873764) | #14 business, 37 325 avis ; « invoice app » CPC 41 $ | — | Factures et devis | CPC très élevé |
+| [HotStock](https://apps.apple.com/us/app/hotstock-in-stock-alerts/id1257690900) | shopping #7, 15 737 avis | 3 376 j | Alertes de réassort, Premium 5,49 $ et AutoBuy 10,99 $ par mois | Alertes retardées sans paiement, AutoBuy qui échoue |
+| [Heart Beat](https://apps.apple.com/us/app/heart-beat-heart-rate-monitor/id6744920106) | santé #20, 8 718 avis | 562 j | Pouls par caméra + journal, 12,99 $/semaine ou 39,99 $/an | Prix hebdo caché, résiliation |
+| [WordPal](https://apps.apple.com/us/app/wordpal-vocabulary-builder/id1418579583) | éducation, nouveau→#85 | 2 790 j | Vocabulaire anglais, 59,99 $/an après essai 7 j | Essai opaque |
+| [Heartica](https://apps.apple.com/us/app/heartica-heart-rate-monitor/id6742904990) | santé #38, 19 374 avis | n.c. | Pouls par caméra | Même modèle que Heart Beat |
+| [Double Holo](https://apps.apple.com/us/app/double-holo-card-scanner/id6759494054) | shopping #8, 2 919 avis | n.c. | Scan de cartes à collectionner | Marques déposées, à éviter |
+| Squish Alert (NeeDoh) | shopping 82→#44, 27 avis | 44 j | Alertes de stock d'un jouet | Marque tierce, mais montre la demande jouets |
+| [Package Tracker - MyTracker](https://apps.apple.com/us/app/package-tracker-mytracker/id6826610658) | shopping #74 | 9 j | Suivi de colis | Déjà proposé aux runs précédents |
+| [Plum](https://apps.apple.com/us/app/plum-deals-and-coupons/id6833301729) | shopping nouveau→#35, 3 avis, 2,7★ | 36 j | Coupons | Peu d'avis : preuve faible |
+| [Outpost Alerts](https://apps.apple.com/us/app/outpost-alerts/id6777955638) | shopping nouveau→#54 | 80 j | Alertes de stock | Même besoin que HotStock |
+| Astrotalk | lifestyle nouveau→#36, 25 787 avis | n.c. | Consultations d'astrologues en direct | Marketplace, deux faces |
+| Exposr | santé nouveau→#84, 5 823 avis | n.c. | Scan de produits alimentaires | Déjà proposé (scanner d'additifs) |
+| Imprint | éducation 97→#78 | n.c. | Micro-apprentissage visuel | — |
+| App mobile à 5k MRR ([post](https://x.com/muhilarus/status/2134312087040208969)) | 5k MRR déclaré, non vérifié | lancée fév. 2026 | App non nommée, ASO et SEO seulement | Canal organique reproductible |
+| App coach de boxe ([opcreport](https://opcreport.cn/opc-report-2026-12-10-1200/)) | ~32k $ MRR déclaré, non vérifié | n.c. | Coaching de boxe | Niche étroite |
+| App de dessin Mac ([post](https://x.com/3lhine/status/2134250315444805806)) | 2 860 $ déclarés, non vérifiés | n.c. | Dessin sur Mac | — |
+
+Note : Squish Alert, Astrotalk, Exposr et Imprint n'ont pas de lien : la sortie treg ne donne pas leur URL.
 
 ## 💸 Apps qui font du cash
 **Revenus déclarés (déclaré, non vérifié)**
-- Arthur Yuzbashev : 11,1 k$ sur 30 jours, 2026-12-16, [post](https://x.com/arthuryuzbashev/status/2133264023453831368) (produit non identifié, article).
-- @buildwithit : 490 $ et 37 essais en une journée, 100k MRR visé, 2026-12-14, [post](https://x.com/buildwithit/status/2132603827048288257) (app iOS approuvée il y a 3 mois).
-- @emaildeepdive : Second Cart à 410,10 $ MRR en une semaine, 2026-12-15, [post](https://x.com/emaildeepdive/status/2132904217295921292) (SaaS).
-- @adityamitrax : app solo à 483 $ MRR, 125 abonnés, essai passé sur l'annuel, 2026-12-17, [post](https://x.com/adityamitrax/status/2133581791877529892).
-- @tyd3n_ : 207 € MRR (apps mobiles), 2026-12-16, [post](https://x.com/tyd3n_/status/2133324278691148083).
-- @xMattDemon : 50 $ MRR, 60-70 % d'annulations d'essai car la pub promet autre chose, 2026-12-18, [post](https://x.com/xMattDemon/status/2133985435768488321).
-- Estimations de trackers (modélisées, non déclarées) : mise ~400 k$/mois, Potto ~200 k$/mois ([trendapps](https://trendapps.dev/app/ios/6777471316/)) : `estimation`.
+- App mobile à 5k MRR, lancée en fév. 2026, 100 % organique ASO et SEO, 0 € de pub — [@muhilarus, 2026-12-19](https://x.com/muhilarus/status/2134312087040208969). Produit non nommé dans le post.
+- App de coach de boxe à ~32 000 $ MRR (TrustMRR, marge 50 % saisie par le fondateur) — [opcreport, 2026-12-10](https://opcreport.cn/opc-report-2026-12-10-1200/).
+- Appli de dessin pour Mac « vibe-codée », 2 860 $ de revenu — [post X, 2026-12-19](https://x.com/3lhine/status/2134250315444805806).
+- Minimalist Screens (mobile), 207 € de MRR, jour 124 de build in public — [@tyd3n_, 2026-12-19](https://x.com/tyd3n_/status/2134415661594198376).
+- Écartés : $11.1K en 30 jours ([@arthuryuzbashev](https://x.com/arthuryuzbashev/status/2133264023453831368), activité d'agence/SEO sans produit identifiable) et £5k MRR d'un client SaaS privé ([@Scatterpreneur](https://x.com/Scatterpreneur/status/2132381302603079950)).
 
 **App Store US, top grossing, moins de 100k avis (un rang n'est pas un revenu)**
-- #3 food Localize Farmers Market, 25 208 avis : [lien](https://apps.apple.com/us/app/localize-farmers-market/id6756440767), marchés fermiers.
-- #4 food Whipp (1 813 avis) : [lien](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199), plan de repas et recettes.
-- #5 food TapCook (10 328 avis) : [lien](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354), repas sous budget.
-- #11 productivité Grok Bot : app de Big Tech, exclue.
-- #28 productivité Wispr Flow (22 017 avis) : [lien](https://apps.apple.com/us/app/wispr-flow/id6497229487), dictée vocale.
-- #10 voyage Going (7 150 avis) : [lien](https://apps.apple.com/us/app/going-find-flight-deals/id6443738607), alertes de vols.
-- #4 voyage ATC Live Air Traffic Radio (4 885 avis) : [lien](https://apps.apple.com/us/app/atc-live-air-traffic-radio/id6755132266), radio de contrôle aérien.
-- #27 utilitaires SmartClean AI (7 416 avis, +119 notes/j) : [lien](https://apps.apple.com/us/app/smartclean-ai-storage-cleaner/id6759697123), nettoyage de stockage.
-- Mouvements : business Smart Printer App iPrint 61→28, health Wellmy 66→34, voyage Nebuluxe 59→27.
+- #7 shopping, [HotStock](https://apps.apple.com/us/app/hotstock-in-stock-alerts/id1257690900), 15 737 avis : alertes de réassort + AutoBuy payant.
+- #8 shopping, [Double Holo: Card Scanner](https://apps.apple.com/us/app/double-holo-card-scanner/id6759494054), 2 919 avis : scan de cartes à collectionner.
+- #3 shopping, [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226), 11 993 avis : suivi de colis.
+- #20 santé, [Heart Beat](https://apps.apple.com/us/app/heart-beat-heart-rate-monitor/id6744920106), 8 718 avis : pouls par caméra + journal, abonnement hebdo.
+- #11 santé, [MacroFactor](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471), 25 516 avis : suivi de macros.
+- #5 sports, [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971), 13 285 avis : prix de cartes de sport.
+- #9 shopping, [Scavenger: Penny Deal Finder](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165), 745 avis : bons plans en magasin.
+- #26 productivité, [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487), 22 125 avis : dictée (vocal, pour mémoire).
+- Mouvements notables : sports DAZN 45→19 en 9 j ; éducation WordPal nouveau→85 ; shopping Plum nouveau→35.
 
-**Jeunes apps qui gagnent déjà (sorties < 365 j)**
-- TapCook, #5 food, 154 j, repas sous budget. Potto, #15, 189 j. Whipp, #4, 189 j. mise #6, 191 j.
-- Silbo (#57 éducation, 9 j, 11 avis, 1,27★) : widgets de langue, classement fragile.
-- MyPlateGuard (#50 food, 204 j, 24 avis). Foodie: Recipe Organizer (#92, 107 j).
-- Leaders sans mise à jour > 180 j (places à prendre) : aucun relevé dans les listes du jour. Cooklist (pantry) en est à 172 j.
+**Jeunes apps qui gagnent déjà (< 365 j)**
+- #74 shopping, [Package Tracker - MyTracker](https://apps.apple.com/us/app/package-tracker-mytracker/id6826610658), 9 j : suivi de colis.
+- #53 shopping, [YellowTagFinder](https://apps.apple.com/us/app/yellowtagfinder/id6839189979), 24 j : alertes de soldes en magasin.
+- #35 shopping, [Plum: Deals and Coupons](https://apps.apple.com/us/app/plum-deals-and-coupons/id6833301729), 36 j, 3 avis à 2,67★ : coupons.
+- #99 shopping, [FilaFetch](https://apps.apple.com/us/app/filafetch-3d-filament-prices/id6824219475), 42 j : prix de filament d'impression 3D.
+- #54 shopping, [Outpost Alerts](https://apps.apple.com/us/app/outpost-alerts/id6777955638), 80 j : alertes de stock.
+- #94 shopping, [JDMarket](https://apps.apple.com/us/app/jdmarket-marketplace-alerts/id6779777748), 176 j, 0 avis : alertes de marketplace.
+- #83 shopping, [Thrifty Joe](https://apps.apple.com/us/app/thrifty-joe/id6762083255), 235 j : friperie.
+- **Places à prendre (leader sans MAJ > 180 j)** : HotStock (shopping #7, MAJ il y a 221 j) ; sur « heart rate variability », Elite HRV (1 143 j), Instant Heart Rate (344 j) et Heartify (348 j).
 
-## 🔬 App creusée #1 : TapCook (food & drink)
-1. **Identification** : [TapCook: Budget Meal Plans](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354), éditeur TestMaxx, sortie App Store 2026-07-17 (154 j), dernière MAJ 2026-12-15, food & drink, #5 top grossing US, 10 328 avis, 4,78★. Fondateurs non trouvés. Pubs via TikTok (selon les avis).
-2. **Valeur** : plan de dîners de la semaine + liste de courses chiffrée au magasin choisi, sous un budget. Cible : foyers qui veulent baisser la facture de courses. Paiement : abonnement ; un avis parle de « 30 dollars » et un autre de « 10 dollars par mois » ; essai 7 jours.
-3. **3 décisions** : onboarding long (ZIP, magasin, personnes, soirs, budget) ; paywall juste après le questionnaire, avant de voir le plan (point d'émotion maximal, mais perçu comme piège) ; retour par la liste de courses chaque semaine (estimation).
-4. **3 traits** : ✅ émotion (peur du ticket de caisse, économiser) ; ❌ résultat visible en secondes (le plan est caché derrière le paywall) ; ✅ distribution par TikTok (les avis citent des vidéos).
-5. **Ce qui manque** (200 avis Apple, 116 à 1-2★) : sur les 30 pires affichés, ~60 % paywall non annoncé (« je remplis tout puis je paie »), ~15 % facturation après annulation, ~10 % recettes répétitives. Citations : « Terrible app. Just use ChatGPT for free » ; « I have to pay the subscription just to see my meal plan ». MAJ il y a 3 j : pas d'abandon.
-6. **Acquisition** : pubs Meta non trouvées (aucune page sûre). Canal : TikTok (d'après les avis).
-7. **Stack** : estimation : app native/React Native, prix de magasins par ZIP (source de données à vérifier), IA de recettes.
-8. **Réplication** : 5/10. Verticaux : repas pour 1 personne, protéines. Niche : les 4 apps « budget meal planner » prenables ont 0 à 17 avis. Angle Kyle : plan visible avant paiement, FR. Temps : 4-5 semaines.
+## 🔬 App creusée #1 : HotStock (shopping)
+1. **Identification** : [HotStock](https://apps.apple.com/us/app/hotstock-in-stock-alerts/id1257690900), éditeur Litebox Ltd, sortie App Store 2017-09-21, MAJ 2026-05-12 (« bug fix »), shopping, 4,69★ sur 15 737 notes, gratuit avec achats. Buzz : top grossing shopping #7 le 2026-12-20. Fondateurs : non trouvés.
+2. **Proposition de valeur** : suivre le stock de produits rares (consoles, jouets, cartes) et notifier au retour. USP : bouton « ALERT ME » + AutoBuy. Cible : parents et acheteurs de cadeaux en période de fêtes. Prix : Premium 5,49 $/mois, AutoBuy 10,99 $/mois (fiche App Store, recoupé par [Peekly](https://peekly.app/apps/6338c1eb-83a0-43ae-a68c-871247278dce)).
+3. **3 décisions qui font l'argent** : onboarding gratuit à l'alerte (estimation) ; paywall au moment où l'utilisateur rate un article, avec la promesse d'alertes « prioritaires » ; retour par la saison des sorties rares (les avis récents parlent de PS5 Pro, Switch 2, Xbox 25e).
+4. **3 traits** : émotion pour une action ✅ (peur de rater le cadeau) ; résultat en quelques secondes ✅ (notification) ; distribution intégrée ❌ (aucun partage visible).
+5. **Ce qui manque** : sur 200 avis US récents (source apple), 19 sont à 1-2★ (9,5 %). Parmi eux, environ 16 (84 %) : alertes tardives sauf paiement ou AutoBuy qui échoue ; 2 (11 %) : déconnexions des revendeurs ; 1 : spam. Citation : « By the time the app notifies you, it's already gone. » App sans MAJ depuis 221 jours (> 180).
+6. **Acquisition** : pubs Meta 0 actives, 0 lancées depuis 7 jours (page « Hotstock », 9 140 likes, à vérifier). Canal probable : ASO et bouche-à-oreille (les 5★ nomment la console obtenue).
+7. **Stack** : estimation : app iOS native, scrutation de pages de revendeurs côté serveur, notifications push, connexion aux comptes revendeurs pour l'AutoBuy.
+8. **Réplication** : complexité 6/10 (anti-bot des revendeurs). Niche à prendre : « restock alert », 5/10 places prenables, ou « toy restock alert », 4/10. Angle pour Kyle : alertes sans AutoBuy, vitesse identique gratuit et payant, anglais puis français. Temps de dev : 5 à 6 semaines.
 
-## 🔬 App creusée #2 : TalkingParents (productivité)
-1. **Identification** : [TalkingParents: Co-Parent App](https://apps.apple.com/us/app/talkingparents-co-parent-app/id1092220726), Monitored Communications LLC, sortie 2016-04-29, MAJ 2026-12-15, productivité, #25 top grossing, 28 762 avis, 4,38★, page Facebook 26 644 likes.
-2. **Valeur** : messages non modifiables, appels vidéo, calendrier, paiements, dossier recevable au tribunal. Cible : parents séparés, souvent obligés par un juge. Prix : abonnement, passé de 12 à 19 $ puis 27 à 39-40 $/mois selon les avis ; export PDF payant à part.
-3. **3 décisions** : onboarding par invitation de l'autre parent (effet réseau) ; paywall depuis juin 2026 après un palier gratuit supprimé (avis) ; retour forcé par ordonnance du juge.
-4. **3 traits** : ✅ émotion (conflit, preuve) ; ❌ résultat en secondes ; ✅ distribution intégrée (l'autre parent doit s'inscrire, tribunaux).
-5. **Ce qui manque** (200 avis, 168 à 1-2★, 30 pires affichés) : ~45 % prix et fin du gratuit (« Preying on vulnerable people ») ; ~25 % support injoignable ; ~25 % bugs de connexion et vidéo. Citation : « Too expensive for a service you can zoom and text for free ». Pas d'export de dossier simple (AppClose en a un).
-6. **Acquisition** : 30 pubs Meta actives (plafond), 0 lancées depuis 7 jours ; formats : 17 DCO, 6 image, 5 vidéo, 2 carrousel. Accroches : « Gaslighting doesn't work when there's a transcript » ; « Stop the arguing. Move everything to TalkingParents ». Autre canal : prescription par les tribunaux.
-7. **Stack** : estimation : chat horodaté immuable, WebRTC, paiements.
-8. **Réplication** : 6/10 (dossier recevable, chiffrement, support). Niche : « visitation log » (8/10 prenables). Risque : recevabilité juridique à vérifier. Temps : 8-10 semaines.
+## 🔬 App creusée #2 : Heart Beat: Heart Rate Monitor (santé)
+1. **Identification** : [Heart Beat: Heart Rate Monitor](https://apps.apple.com/us/app/heart-beat-heart-rate-monitor/id6744920106), éditeur TAPSUITE YAZILIM HIZMETLERI A.S. (Turquie), sortie 2025-06-05, MAJ 2026-12-01, santé, 4,58★ sur 8 718 notes. Buzz : top grossing santé #20.
+2. **Proposition de valeur** : mesurer le pouls avec la caméra, garder l'historique, saisir à la main tension, oxygène, stress, VRC. Cible : tout adulte curieux de son pouls. Prix : 12,99 $/semaine et 39,99 $/an (avis), essai à 0,49 $ pour 7 jours (avis).
+3. **3 décisions qui font l'argent** : écran de paiement dès l'ouverture, avant la première mesure (avis : « try to trick you into using their premium ») ; paywall à l'émotion de curiosité sur sa propre santé ; retour par l'historique et les badges ajoutés à la dernière MAJ.
+4. **3 traits** : émotion ✅ (inquiétude pour le cœur) ; résultat en quelques secondes ✅ (mesure par caméra) ; distribution ❌ (aucun partage).
+5. **Ce qui manque** : sur 200 avis US (source apple), 46 sont à 1-2★ (23 %). Sur les 30 1★ affichés : 19 (63 %) facturation hebdo, résiliation impossible ou essai trompeur ; 8 (27 %) mesure fausse ou caméra non détectée ; 3 (10 %) tension artérielle promise mais seulement saisie. Citations : « Will still charge you after canceling. » ; « Doesn't want to include data from the Apple Watch? ». MAJ récente (18 jours).
+6. **Acquisition** : pubs Meta 0 actives, 0 lancées en 7 jours (page « Heart Beat Monitor, Pulse Rate », 3 410 likes, à vérifier). Un avis dit « Don't fall for ads », donc de la pub a existé, hors Meta ou hors fenêtre.
+7. **Stack** : estimation : app iOS, traitement du signal par photopléthysmographie (caméra + flash), stockage local, RevenueCat probable.
+8. **Réplication** : complexité 4/10 pour un journal sans caméra (import Apple Santé), 7/10 avec mesure par caméra. Niche à prendre : « heart rate variability », 8/10 prenables, Elite HRV sans MAJ depuis 1 143 jours. Angle pour Kyle : journal qui lit Apple Santé, prix annuel visible, pas de promesse médicale. Temps de dev : 3 à 4 semaines.
 
-## 🔬 App creusée #3 : Going (voyage)
-1. **Identification** : [Going: Find Flight Deals](https://apps.apple.com/us/app/going-find-flight-deals/id6443738607), Scott's Cheap Flights Inc. (DBA Going), sortie App Store 2024-03-25, MAJ 2026-12-07 (11 j), voyage, #10 top grossing, 7 150 avis, 4,77★.
-2. **Valeur** : alertes de vols en promotion et « mistake fares » depuis les aéroports de l'utilisateur. Prix : premium environ 49 $ (avis) ; essai 14 jours.
-3. **3 décisions** : onboarding par choix d'aéroports ; paywall dès la première recherche (« Every time I search I get prompted to start a free trial ») ; retour par alertes push (certains les jugent trop fréquentes).
-4. **3 traits** : ✅ émotion (bon plan) ; ❌ résultat en secondes (verrouillé) ; ❌ distribution intégrée (e-mails historiques de Scott's Cheap Flights).
-5. **Ce qui manque** (200 avis, 129 à 1-2★, 30 pires affichés) : ~35 % tout est verrouillé derrière le premium ; ~20 % facturation et annulation ; ~25 % app cassée ou connexion ; ~10 % aéroports US seulement (« As expats… unable to set an airport abroad »). Citation : « Always pushes paying even for basic deals ». MAJ récente.
-6. **Acquisition** : pubs Meta non trouvées (pages homonymes écartées). Canal : liste e-mail héritée (estimation).
-7. **Stack** : estimation : flux de tarifs aériens, notifications push.
-8. **Réplication** : 6/10 (données de tarifs payantes). Niche : alertes hors US/FR (« vols pas chers » 5/10 prenables, 880 recherches). Mais les tests Classable et Argent sont faibles pour l'anglais. Temps : 6-8 semaines.
+## 🔬 App creusée #3 : WordPal - Vocabulary Builder (éducation)
+1. **Identification** : [WordPal - Vocabulary Builder](https://apps.apple.com/us/app/wordpal-vocabulary-builder/id1418579583), éditeur Dynamic Apps Ltd, sortie 2019-04-30, MAJ 2026-11-23 (widget écran verrouillé), éducation, 4,73★ sur 10 945 notes. Buzz : nouveau dans le top grossing éducation, #85.
+2. **Proposition de valeur** : enrichir son vocabulaire anglais avec répétition espacée, quiz et jeux de mots. Cible : adultes anglophones et apprenants. Prix : 59,99 $/an ou 9,99 $/mois après essai de 7 jours (avis).
+3. **3 décisions qui font l'argent** : questionnaire d'onboarding puis paywall avec essai avant tout usage (avis : « NOTHING you can do on the app without signing up ») ; remises successives si l'on refuse (avis) ; retour par la répétition espacée et le widget.
+4. **3 traits** : émotion ✅ (« quel est ton niveau de vocabulaire ? ») ; résultat en quelques secondes ✅ (score au quiz) ; distribution ❌ (aucun partage de score vu).
+5. **Ce qui manque** : sur 200 avis US (source apple), 91 sont à 1-2★ (45,5 %). Sur les 30 1★ affichés : 25 (83 %) essai gratuit opaque, facturation 59,99 $ non attendue, remboursement refusé ; 4 (13 %) contenu : synonymes faux, mots répétés. Citations : « NOTHING you can do on the app without signing up for a subscription » ; « Your synonyms are wrong ». MAJ récente (26 jours).
+6. **Acquisition** : 30 pubs Meta actives (plafond atteint), 0 lancées depuis 7 jours, toutes en vidéo. Accroche ×29 : « How big is your vocabulary? Find out now with fun quizzes and games. » (page « WordPal Vocabulary », 860 likes, à vérifier).
+7. **Stack** : estimation : app iOS, algorithme de répétition espacée, widget, abonnement.
+8. **Réplication** : complexité 3/10. Niche à prendre : un trial honnête sur « vocabulary builder » (4/10 prenables) ; Magoosh Vocabulary Builder sans MAJ depuis 2 540 jours. Les recherches « gre vocabulary » et « sat vocabulary » portent des marques d'autrui : à ne pas viser. Angle pour Kyle : prix visible avant l'inscription. Temps de dev : 2 à 3 semaines.
 
 ## 📈 Tendances Émergentes
-1. **Accroches qui reviennent** : « preuve / transcript » (TalkingParents : « Gaslighting doesn't work when there's a transcript ») ; « le coût avant de partir » (TapCook, via TikTok : « plan your week under budget »). Les avis se plaignent que la pub ne dit pas qu'il faut payer : c'est la plainte n°1 des deux apps.
-2. **Le paywall avant le résultat est la plainte dominante** : TapCook (~60 % des pires avis), Going (~35 %), @xMattDemon (60-70 % d'annulations d'essai à cause d'une promesse de pub trompeuse). Un résultat visible avant paiement est un angle récurrent.
-3. **Planification de repas** : vague de clones (5 apps dans le top 15 food, sorties entre juin et juillet 2026), 8 recherches testées toutes À CREUSER, aucune BUILD.
-4. **Essai sur l'annuel** : @adityamitrax décrit un doublement du revenu en passant l'essai du mensuel à l'annuel (déclaré, non vérifié).
-5. **Outils IA** : HN dominé par les modèles (Gemini Helium, GPT-Live-1.2, Muse), GitHub Trending par des agents ; peu de signal grand public. Product Hunt : agents et vidéo IA (Wandeo, Agentcall), rien de grand public gagnant.
-6. **Les revenus sur X** : @MomenBuilds rappelle que 100 k$/mois de revenu peut cacher 80 k$ de publicité.
+**Accroches publicitaires** : seule WordPal a des pubs Meta lisibles (30 vidéos, 29 avec la même accroche de quiz « How big is your vocabulary? »). HotStock et Heart Beat : 0 pub Meta trouvée sur la page identifiée. Le quiz de niveau comme appât est la seule accroche récurrente de ce run.
+
+**Autres signaux**
+- Les trois apps creusées ont le même défaut : des avis furieux contre la facturation (trial opaque, résiliation, prix hebdo). Le trou récurrent est « prix visible avant paiement ».
+- Alertes de réassort : « in stock alert » passe de 390 à 1 300 recherches/mois en 12 mois, et une dizaine de petites apps lancées en 2026 se disputent « restock alert » (Restockd, TYPA, TrackaLacker, Pingr, MagicMerch).
+- Revenus déclarés de la semaine : apps mobiles à 5k MRR et 32k MRR grâce à l'ASO et au SEO (non vérifié).
+- HN : aucune app grand public ; sujets dominants : modèles IA et licences (MIT + NO CLAUDE, 1 776 points). GitHub Trending : agents IA et outils de développement, rien de réplicable en app grand public.
+- Product Hunt du jour : outils pour agents et développeurs ; rien en grand public.
