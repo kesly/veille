@@ -1,207 +1,196 @@
-# 🔥 Market Scan — 2026-12-21
+# 🔥 Market Scan — 2026-12-22
 
-> Collecte : treg 4/5 sources (X en erreur), 24 tests App Store (source apple ou treg), 11 recherches extended, GitHub Trending ok, 0 pages lues (lecture de sites non lancée, fiches App Store lues à la place), 3 candidats creusés.
+> Collecte : treg 4/5 sources (X en erreur, Reddit vide), 18 tests App Store (source apple et treg), 4 recherches extended, GitHub Trending ok, 0 page lue (lecture de sites non lancée), 3 candidats creusés (fiches App Store lues).
 
 ## 📊 Résumé Exécutif
-- Apps au radar : 15 · creusées : 3 (PennyGuard, Hearing Buddy, ToyWorth)
-- Mon pari : Pari #1 Suivi d'abonnements sans lien bancaire (BUILD, 7.0/10)
-- Twist Lab : 18 twists testés, 6 BUILD, 8 À CREUSER, 4 ÉCARTÉS
+- Apps au radar : 15 · creusées : 3
+- Mon pari : Pari #1 Fax à la page, prix visible avant l'envoi (BUILD, 7,4/10)
+- Twist Lab : 16 twists testés, 6 BUILD, 9 À CREUSER, 1 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
-Bloc « Où l'argent bouge » présent. Demande : tableau `demand` du jour (Google US).
-
-| Niche (catégorie) | Mouvement | Demande | Leaders et faiblesse | Part à prendre |
+| Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Suivi/résiliation d'abonnements (finance) | PennyGuard 44→#19 (9 j), Subpilot #21, MonoBoost entre #86 utilities | « subscription tracker app » 1 300/mois, CPC 12,59 $, baisse (880→590 sur 12 mois, pic 3 600) ; « cancel subscriptions app » 1 600, CPC 15,85 $ | Rocket Money #3 (417k avis, 4.5★) ; PennyGuard : 2 des 10 avis à 1★ (« scam », ne voit pas Apple) | **oui** : 7/10 places prenables, CPC élevé |
-| Sous-titres et audition (medical) | Hearing Buddy 49→#6, Deaf Live Transcribe 36→#17, hearingOS 80→#37 | « live captions app » 390, CPC 10,70 $, stable ; « hearing aid app » 2 900, CPC 2,99 $ | Hearing Buddy 4.22★, 12 plaintes sur 33 avis à ≤2★ (précision, prix) | à creuser : niche vocale, précision dure à tenir |
-| Valeur de collectibles (reference) | ToyWorth 73→#40, iCollect #74 (nouveau), Stamp Value #94, TCG Identifier 90→#78 | « hot wheels value » 2 900, CPC 0,92 $ (marque) ; « antique value app » 590, CPC 3,40 $ ; « stamp value app » 320 | ToyWorth 4.69★ mais 19 avis 1★ sur 50 ; MAJ il y a 154 j | **oui** : leader imprécis et sans MAJ, petit CPC |
-| Ecards saisonnières (lifestyle) | Jacquie Lawson 87→#50, Blue Mountain et American Greetings entrent #95/#96 | « christmas ecards » 2 900 (pic 33 100 en déc. 2025) ; « ecard app » 140, CPC 3,39 $ | JL 4.9★ sur 117 k avis, 4 des 100 derniers à 1★ | non : saisonnier, leader aimé |
-| Suivi bébé et grossesse (medical) | Baby Tracker & Newborn Log 84→#51, Cubtale 74→#52, Happiest Baby 64→#47 | « baby tracker app » 0 (non mesuré) | Huckleberry #1, 81 786 avis, 4.9★ | non : leader très installé |
-| Budget et factures IA (finance) | Bord 61→#41, Blaire 67→#42, PocketPinch entre #34 | « budget app for couples » 1 300, CPC 8,81 $ ; « bill reminder app » 320, CPC 5,20 $ | Copilot, YNAB, EveryDollar au sommet | à creuser : « couples » stable, tenu par YNAB |
-| Aidants et soins (medical/health) | Caring Village #82, Kidney Pal 57→#42 | « caregiver app » 1 600, CPC 6,45 $, stable ; « medication reminder app » 3 600, CPC 2,52 $ | Caring Village 4.38★, 37 avis | à creuser : demande stable, règles santé |
-| Suivi GLP-1 (health) | MeAgain 60→#49 | « glp1 tracker » 480, +23 % sur 12 mois (marque Ozempic à éviter) | — | à creuser : demande qui monte, règles santé |
+| Fax mobile (business) | FaxFlow 54→32, Faxer 55→35, Fax Free of ad 81→59, Genius Fax nouveau→85, 2 autres entrées (9 j) | « fax from iphone » 5 400/mois, CPC 6,05 $ ; « e-fax » 5 400, CPC 14,94 $ ; « fax app » 4 400, CPC 8,75 $ ; courbe stable à haussière | FAX from iPhone 382k avis, MAJ 35 j ; FaxFlow 4,85★ mais 60 1★/200 (prix caché) ; JotNot sans MAJ depuis 2 273 j | **oui** : CPC élevé, plainte unique et claire, 7/10 prenables sur « fax no subscription » |
+| Sourdough et pain (food) | Loaflo #48 ; RecipeVault 61→43, Recipe Keeper 72→47 | « sourdough calculator » 2 400, CPC 0 ; « gluten free sourdough » 8 100, CPC 0,69 ; « sourdough starter app » 50 | Loaflo 599 avis, 14 1★/30 : un seul scan gratuit, abonnement hebdo | **à creuser** : peu d'argent direct (CPC faible), demande surtout web |
+| Peur de l'avion et turbulences (travel) | Flying Calmly #80, Flight Buddy #69, Sky Guru #67, FlyNest nouveau→62 | « turbulence forecast » 49 500, CPC 0 ; « travel anxiety » 1 600, +50 % sur 12 mois ; « fear of flying app » 40, CPC 1,05 $ | Sky Guru 52 % des 1★ : l'app ne marche pas ; 9/10 prenables | **oui** sur la prévision de turbulences ; faible sur « fear of flying » (demande 0) |
+| Planificateur de repas (food) | Bunlo 83→56, Whipp #3, NeatEat #4, TapCook #6 | « meal planner app » 6 600, CPC 5,13 $, courbe en baisse (12 100 → 4 400) | marché encombré de petites apps neuves | **non** pour l'instant : déjà vu, la demande baisse |
+| Enregistreurs de recettes (food) | RecipeVault 61→43, Recipe Keeper 72→47, Dishly 71→53 | « recipe keeper app » 2 900, CPC 2,61 $, baisse | Recipe Keeper 2 826 avis | à creuser, pas de test lancé |
+| Co-parentalité (productivity) | OurFamilyWizard 40→25 | non mesurée ce run | TalkingParents 4,4★ | déjà vu, à reprendre |
+| Études : bourses et échecs (education) | Scholarly 78→60, Chessreps 86→71 | non mesurée | déjà proposés dans les rapports précédents | à creuser |
+| Cartes et e-cartes (lifestyle) | Jacquie Lawson 87→44, Blue Mountain nouveau→85 | non mesurée | leaders anciens, 117k avis | à creuser (saison de Noël, effet de saison probable) |
 
-Vitesse des notes : Gizmo AI Tutor +122 notes/j (education #37), BitePal +109/j (health #20), SmartClean +132/j (utilities #28). Aucune app des niches ci-dessus ne figure dans le bloc.
+Vitesse des notes : MyRecipes +184 notes/j (258→1 916), Package Tracker +130/j. Aucune app fax ou turbulence n'est dans ce bloc. Plus de 180 j sans MAJ pour les petits fax et SOAR : ce sont des places à prendre.
 
 ## 🧪 Twist Lab
-**PennyGuard**
+**FaxFlow**
 
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Tracker qui voit les abonnements Apple, sans banque | subscription tracker no bank | ✅ 4 apps ≥1 000 avis | ✅ 6/10 | ✅ Rocket Money #3, Subpilot #21 | BUILD | — |
-| Niche plus étroite | Essais gratuits seulement | free trial tracker | ✅ 7 apps ≥1 000 avis | ✅ 6/10 | ✅ TrackaLacker #22 shopping (hors sujet) | BUILD | — |
-| Nouveau public | Abonnements de la famille | family subscription tracker | ✅ 5 apps | ✅ 5/10 | ✅ MonoBoost #76 | BUILD | — |
-| Nouveau format | Résiliation guidée | cancel subscriptions | ✅ 22 200 | ✅ 4/10 | ✅ Rocket Money, Subpilot, MonoBoost | BUILD | — |
-| Nouveau marché | Version française | resilier abonnement (FR) | ❌ 0 app ≥1 000 | ✅ 10/10 | ✅ Subpilot #21 | À CREUSER | Aucune demande mesurée en France |
-| Nouveau marché | Suivi d'abonnements FR | suivi abonnements (FR) | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Pas d'argent, marché vide |
+| Plainte n°1 corrigée | prix par page visible avant le scan | fax pay per page | ✅ | ✅ 6/10 | ✅ FaxFlow #26, Fax Send Docs #85 | BUILD | — |
+| Sans abonnement (format) | un fax = un achat | fax no subscription | ✅ | ✅ 7/10 | ✅ | BUILD | — |
+| Niche plus étroite | fax de documents fiscaux | fax tax documents | ✅ | ✅ 3/10 | ✅ | BUILD | — |
+| Nouveau public | patients et médecins | fax for doctor | ✅ | ✅ 6/10 | ✅ | ÉCARTÉ | données de santé (HIPAA, accord) : hors d'une personne seule |
+| Nouveau marché | fax en français | fr:envoyer fax | ❌ | ✅ 10/10 | ✅ petites apps #31 et #16 | À CREUSER | demande trop faible |
 
-**Hearing Buddy**
-
-| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
-|---|---|---|---|---|---|---|---|
-| Nouveau public | Sous-titres simples pour seniors | captions for seniors | ✅ 9 apps | ✅ 5/10 | ✅ Hearing Buddy #6 | BUILD | — |
-| Niche plus étroite | Église et sermons | church captions | ✅ 5 apps | ✅ 8/10 | ❌ | À CREUSER | Aucune petite app qui gagne |
-| Nouveau format | Restaurant et repas | restaurant captions | ✅ 6 apps | ✅ 4/10 | ❌ | À CREUSER | Aucun gagnant, résultats hors sujet |
-| Nouveau marché | Français | sous-titres en direct (FR) | ❌ | ✅ 9/10 | ✅ Téléprompteur #68 (hors sujet) | À CREUSER | Demande FR faible |
-| Plainte n°1 corrigée | Précision par appel | phone call captions | ❌ 880/mois | ❌ 2/10 | ✅ Beside #98 | ÉCARTÉ | Leaders installés (Rylo, InnoCaption), licence d'appel |
-| Nouveau format | Recherche large | live captions | ❌ | ✅ 8/10 | ❌ | ÉCARTÉ | Demande trop faible, aucune app qui gagne |
-
-**ToyWorth**
+**Loaflo**
 
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau format | Suivi de collection de miniatures | collection tracker toys | ✅ 6 apps | ✅ 5/10 | ✅ Toyzie #98, Brickify #40, ToyWorth #40 | BUILD | — |
-| Plainte n°1 corrigée | Valeur par fourchette réelle | hot wheels scanner | ✅ 4 apps | ✅ 7/10 | ✅ Toyzie #98 | ÉCARTÉ | Recherche portée par une marque déposée |
-| Niche plus étroite | Miniatures 1/64 génériques | diecast scanner | ✅ 4 apps | ✅ 9/10 | ❌ | À CREUSER | Aucun gagnant sur ce mot |
-| Nouvelle saison | Vide-greniers | garage sale scanner | ✅ 8 apps | ✅ 8/10 | ❌ | À CREUSER | Aucune app qui gagne |
-| Nouveau public | Revendeurs brocante | thrift store scanner | ❌ 0 | ✅ 8/10 | ✅ ThriftAI #14 shopping | À CREUSER | Leader gros acteur |
-| Nouveau marché | Français | scanner jouets (FR) | ❌ | ✅ 10/10 | ✅ ToyWorth #40 | À CREUSER | Demande nulle en France |
+| Niche plus étroite | levain sans gluten | gluten free sourdough | ✅ 8 100 | ✅ 8/10 | ✅ Loaflo #48, Gluten Dude #100 | BUILD | — |
+| Nouveau format | calculateur d'hydratation | sourdough calculator | ✅ 2 400 | ✅ 10/10 | ✅ Loaflo #48 | BUILD | — |
+| Plainte n°1 corrigée | planning de nourrissage | sourdough schedule | ❌ | ✅ 10/10 | ✅ | À CREUSER | demande trop faible dans le Store |
+| Nouvelle saison | rappels de nourrissage | sourdough feeding reminder | ❌ | ✅ 10/10 | ✅ | À CREUSER | demande trop faible |
+| Nouveau marché | levain en français | fr:levain | ❌ | ✅ 10/10 | ✅ Loaflo FR #48, 0 note | À CREUSER | aucune app française qui gagne |
 
-Variantes testées en plus (non comptées) : diecast value (À CREUSER, 50/mois), toy car value (À CREUSER), die cast collection (À CREUSER), toy value scanner (À CREUSER, 30/mois, courbe 0→40).
-18 twists testés : 6 BUILD, 8 À CREUSER, 4 ÉCARTÉS
+**Sky Guru**
+
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+|---|---|---|---|---|---|---|---|
+| Niche plus étroite | prévision de turbulences | turbulence forecast | ✅ 49 500 | ✅ 9/10 | ✅ Flying Calmly #80 | BUILD | — |
+| Plainte n°1 corrigée | app qui marche sans crédits | fear of flying | ❌ | ✅ 10/10 | ✅ 3 petites apps | À CREUSER | demande Store nulle |
+| Nouveau public | passagers nerveux | nervous flyer | ❌ | ✅ 10/10 | ✅ | À CREUSER | demande faible |
+| Nouveau format | rassurance en vol | turbulence | ❌ | ✅ 10/10 | ✅ Flying Calmly | À CREUSER | demande faible |
+| Nouveau marché | peur de l'avion en français | fr:peur de l'avion | ❌ | ✅ 10/10 | ✅ Sky Guru FR | À CREUSER | demande faible |
+| Niche plus étroite | anxiété de vol | flight anxiety | ❌ | ✅ 9/10 | ✅ | À CREUSER | demande faible |
+
+16 twists testés : 6 BUILD, 9 À CREUSER, 1 ÉCARTÉS
 
 ## 🎯 Quoi builder
-### Pari #1 : Suivi d'abonnements qui voit les abonnements Apple, sans lien bancaire (déjà vu 1 fois ; nouveau : avis de PennyGuard lus, 30 pubs, 4 recherches BUILD)
-- **L'idée** : pour les adultes US qui oublient leurs abonnements ; import par reçus et partage d'écran Réglages, rappels avant renouvellement, 29,99 $/an. Twist sur PennyGuard : plainte n°1 corrigée (« only works with Gmail », ne voit pas Apple).
-- **Les 3 tests** : « subscription tracker no bank » ✅ 4 apps ≥1 000 avis · ✅ 6/10 prenables · ✅ Rocket Money #3, Subpilot #21 · BUILD. « free trial tracker » : BUILD. « subscription tracker » (1 900) : BUILD, 7/10 prenables.
-- **Preuve d'argent** : [Rocket Money](https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675) #3 finance ; [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) #21 finance ; [PennyGuard](https://apps.apple.com/us/app/pennyguard/id6818531544) #19. Demande : 1 300/mois, CPC 12,59 $, tendance en baisse (880→590 sur 12 mois).
-- **Le trou** : 2 avis à 1★ sur 10 (100 % des 1-2★) : « it can't even check any Apple/iCloud » (fiche App Store, litescrape). Échantillon petit. Leader Bobby sans MAJ depuis 376 j (recherche apple).
-- **Pièges** : pas de marque dans les mots-clés (Apple, Netflix, Spotify). Règles finance : aucun conseil financier, pas de stockage de données bancaires. Pas de licence si import local. Résiliation : renvoyer vers Réglages Apple.
-- **Fiche App Store** : nom `SubVault: Subscription Tracker` (30) · sous-titre `Apple subs, no bank link` (24) · mots-clés `renewal,reminder,free trial,bill,cancel,recurring,budget,monthly,spending,manager,money` (86).
-- **Pourquoi Kyle** : full-stack SaaS, import de reçus et e-mails sans banque, déjà proche des abonnements ; version FR possible plus tard.
-- **MVP** : import par capture d'écran de Réglages, rappels avant renouvellement, total mensuel et annuel ; 3 semaines.
-- **Argent** : paywall après l'affichage du total annuel gaspillé ; 29,99 $/an, essai 7 jours visible.
-- **Acquisition** : TikTok/Reels « combien tu paies sans le savoir ? » ; accroche testée : « Still paying for that app you forgot about? ».
-- **Test en 48 h** : landing + vidéo ; go si 5 % d'inscrits sur 200 visites, stop sinon.
+### Pari #1 : Fax à la page, prix visible avant l'envoi
+- **L'idée** : pour quiconque doit envoyer un fax une fois (impôts, location, administration), un achat de 2 à 5 $ par envoi, prix affiché avant le scan. Twist sur FaxFlow : plainte n°1 corrigée.
+- **Les 3 tests** : « fax pay per page » : Demande ✅, Classable 6/10 prenables, Argent ✅ (FaxFlow #26, Fax Send Docs #85), BUILD. « fax no subscription » : ✅, 7/10, ✅, BUILD. « fax tax documents » : ✅, 3/10, ✅, BUILD.
+- **Preuve d'argent** : [FaxFlow](https://apps.apple.com/us/app/faxflow-send-fax-from-iphone/id6479331793) #26 business ; [FaxFree](https://apps.apple.com/us/app/faxfree-send-fax-from-iphone/id1151406354) #16. Demande Google : « fax from iphone » 5 400/mois, CPC 6,05 $, stable.
+- **Le trou** : sur 200 avis FaxFlow (source apple), 64 sont des 1-2★, environ 70 % pour le prix caché ; « Need a one time payment option. » Leaders pay-per-page non mis à jour : FAX for iPhone (830 j), JotNot (2 273 j).
+- **Pièges** : marques : ne pas écrire FaxFlow, iFax, MetroFax ni « eFax » ; Apple : crédits consommables en achat intégré, pas de lien hors Store ; fournisseur de fax et numéros : contrat à vérifier, pas de fax santé (HIPAA) ; aucune licence propre à la catégorie identifiée.
+- **Fiche App Store** : nom « Fax Once: Pay Per Page » (24) ; sous-titre « Price shown before you send » (27) ; mots-clés `scan,pdf,documents,send,tax,sign,receipt,mobile,paper,iphone,ipad,one time,pages,cover` (< 100).
+- **Pourquoi Kyle** : produit SaaS simple (scan, paiement, API), vendable en SEO et en pub Meta, version française possible ensuite.
+- **MVP** : scan et import PDF ; prix par page visible ; confirmation et suivi. 3 à 4 semaines.
+- **Argent** : paywall après l'aperçu, 1 fax de 3 pages à 3,99 $ ; packs de 5 à 14,99 $.
+- **Acquisition** : Meta et Google sur « fax from iphone ». Accroche : « Un fax, 3,99 $. Pas d'abonnement. »
+- **Test en 48 h** : landing + pub à 30 $ sur « fax without subscription » ; go si 20 inscriptions à la liste d'attente, stop sous 8.
 
-### Pari #2 : Suivi de collection de miniatures 1/64 avec fourchettes de prix honnêtes (nouveau)
-- **L'idée** : pour les collectionneurs de voitures miniatures ; catalogue + fourchette de prix sur ventes conclues, 24,99 $/an. Twist sur ToyWorth : plainte n°1 corrigée (même valeur « 18-32 $ » pour tout).
-- **Les 3 tests** : « collection tracker toys » ✅ 6 apps ≥1 000 avis · ✅ 5/10 prenables · ✅ Toyzie #98, Brickify #40, ToyWorth #40 · BUILD. « diecast scanner » : À CREUSER (9/10 prenables, aucun gagnant).
-- **Preuve d'argent** : [ToyWorth](https://apps.apple.com/us/app/toyworth-scan-value-toys/id6783354435) #40 reference ; [Toyzie AI](https://apps.apple.com/us/app/toyzie-ai-toy-value-scanner/id6753714328) #98 reference. Demande « diecast value » 50/mois, CPC 0,85 $, courbe 30→110 : petite demande.
-- **Le trou** : 19 avis 1★ sur 50 pour ToyWorth, valeurs identiques (~55 % des 1-2★, estimation) ; MAJ il y a 154 j. Source : fiche App Store.
-- **Pièges** : marques (Hot Wheels, Matchbox, Mattel) interdites partout, y compris dans la recherche visée ; données de prix à obtenir sans scraping interdit (API de ventes conclues à vérifier).
-- **Fiche App Store** : nom `Diecast Log: Collection Value` (29) · sous-titre `Track 1/64 cars and prices` (26) · mots-clés `scanner,model car,miniature,collector,price,catalog,inventory,sold,worth,toy,hobby` (80).
-- **Pourquoi Kyle** : dev full-stack, pipeline de prix simple, marché collectionneurs FR/US.
-- **MVP** : ajout manuel/scan, fourchette de prix, valeur totale ; 5 semaines.
-- **Argent** : paywall après la valeur totale de la collection ; 24,99 $/an.
-- **Acquisition** : r/diecast, TikTok « combien vaut mon étagère ? » ; accroche : « Scan any toy to instantly estimate its market value ».
-- **Test en 48 h** : post Reddit + landing ; go à 30 inscrits à la liste d'attente.
+### Pari #2 : Levain sans gluten, calculateur et planning
+- **L'idée** : pour les boulangers sans gluten, calculateur d'hydratation et planning de nourrissage, 24,99 $/an après un essai honnête de 3 scans. Twist sur Loaflo : niche plus étroite et plainte « un seul scan gratuit ».
+- **Les 3 tests** : « gluten free sourdough » : Demande ✅ (8 100/mois), Classable 8/10, Argent ✅ (Loaflo #48, Gluten Dude #100), BUILD. « sourdough calculator » : ✅ 2 400, 10/10, ✅, BUILD.
+- **Preuve d'argent** : [Loaflo](https://apps.apple.com/us/app/loaflo-sourdough-starter/id6736766728) #48 food ; [Gluten Dude](https://apps.apple.com/us/app/gluten-dude-gf-restaurants/id1500865981) #100 food.
+- **Le trou** : 30 avis lus (source apple) : 15 des 1-2★, 40 % pour le paywall et le scan unique ; « You get one single scan. » Un avis cite l'absence de réglage sans gluten.
+- **Pièges** : aucune marque d'autrui (pas « Loaflo ») ; Apple : pas de conseil médical sur la maladie cœliaque ; recettes : écrire les siennes, sans licence nécessaire.
+- **Fiche App Store** : nom « GF Sourdough Calculator » (23) ; sous-titre « Hydration, schedule, no gluten » (28) ; mots-clés `bread,starter,baking,feeding,flour,levain,dough,recipe,timer,bake`.
+- **Pourquoi Kyle** : calculs sans IA lourde, SEO des calculateurs, version française (levain).
+- **MVP** : calculateur ; planning avec rappels ; journal. 3 semaines.
+- **Argent** : paywall après le troisième calcul enregistré, 24,99 $/an.
+- **Acquisition** : TikTok pain sans gluten. Accroche : « Ton levain sans gluten, calculé en 10 secondes. »
+- **Test en 48 h** : page web calculateur gratuite ; go si 100 visites avec 10 % d'inscriptions e-mail.
 
-### Pari #3 : Sous-titres en direct simples pour seniors, prix unique (déjà vu 1 fois ; nouveau : avis de Hearing Buddy lus, 12 plaintes sur 33 avis)
-- **L'idée** : pour les 65 ans et plus malentendants ; un bouton, grand texte, sans compte, 29,99 $/an. Twist sur Hearing Buddy : nouveau public.
-- **Les 3 tests** : « captions for seniors » ✅ 9 apps ≥1 000 avis · ✅ 5/10 prenables · ✅ Hearing Buddy #6 medical · BUILD. « church captions » : À CREUSER.
-- **Preuve d'argent** : [Hearing Buddy](https://apps.apple.com/us/app/hearing-buddy-speech-to-text/id6747363502) #6 medical ; [Deaf Live Transcribe](https://apps.apple.com/us/search?term=Deaf%20Live%20Transcribe) #17 medical (hausse 45→17). Demande « live captions app » 390/mois, CPC 10,70 $.
-- **Le trou** : ~33 % des 1-2★ pour le prix, ~17 % pour la complexité : « Way too complicated », « Sometimes (as an elder) you just want a simple click-and-go App » (fiche).
-- **Pièges** : pas de promesse médicale ; marque Apple Watch/AirPods interdite en mots-clés ; précision de la reconnaissance vocale, plainte n°1.
-- **Fiche App Store** : nom `Easy Captions: Hear Every Word` (30) · sous-titre `One tap live captions, 55+` (26) · mots-clés `seniors,hearing loss,speech to text,deaf,transcribe,conversation,dinner,large text,offline` (89).
-- **Pourquoi Kyle** : produit vocal à construire seul sur la reconnaissance du téléphone.
-- **MVP** : sous-titres plein écran, texte réglable, mode hors ligne ; 3 semaines.
-- **Argent** : paywall après 20 minutes gratuites par jour ; 29,99 $/an.
-- **Acquisition** : Facebook/Meta ciblant les aidants ; accroche : « He read every word on his phone ».
-- **Test en 48 h** : pub à 50 $, go à 20 inscrits.
+### Pari #3 : Prévision de turbulences pour passagers
+- **L'idée** : pour les voyageurs qui veulent savoir avant le vol, une carte et un score de turbulence simples, 19,99 $/an. Twist sur Sky Guru : plainte n°1 corrigée, une app qui marche.
+- **Les 3 tests** : « turbulence forecast » : Demande ✅ (49 500/mois), Classable 9/10, Argent ✅ (Flying Calmly #80, Flightradar24 #3 gros acteur), BUILD. Les recherches « fear of flying » et « turbulence » : Demande ❌, À CREUSER.
+- **Preuve d'argent** : [Flying Calmly](https://apps.apple.com/us/app/flying-calmly/id1042610682) #80 travel ; [Flight Buddy](https://apps.apple.com/us/app/flight-buddy-turbulence/id1458505675) #69 travel.
+- **Le trou** : Sky Guru, 63 avis lus (source apple), 34 1-2★, ~60 % « ne marche pas » ; « Regret buying 10 flights. » Au moins 6 apps jeunes sans avis.
+- **Pièges** : marque « Turbli » à ne pas utiliser ; données météo aviation et droits d'usage à vérifier ; Apple : pas de promesse de sécurité ni de soin ; fiabilité des prévisions.
+- **Fiche App Store** : nom « Bumpy Air: Flight Forecast » (27) ; sous-titre « Know the ride before you go » (28) ; mots-clés `turbulence,flight,nervous,flyer,weather,map,airline,pilot,calm,travel`.
+- **Pourquoi Kyle** : produit de données, sans voix, vendable en SEO.
+- **MVP** : numéro de vol → score ; carte ; alerte. 4 semaines.
+- **Argent** : paywall après la première prévision, 19,99 $/an.
+- **Acquisition** : SEO « turbulence forecast ». Accroche : « Ce vol sera-t-il secoué ? »
+- **Test en 48 h** : landing + post Reddit r/FearOfFlying ; go si 50 inscriptions.
 
-**Mon pari : #1 — Suivi d'abonnements sans lien bancaire**, car il cumule 4 recherches BUILD, 7 places prenables sur 10 et le CPC le plus élevé (12,59 $).
+**Mon pari : #1 — Fax à la page** : il a le meilleur score, trois tests BUILD, un CPC jusqu'à 14,94 $ et une plainte claire dans 200 avis.
 
 ## 🧮 Scorecard des paris
-| Rang | Pari | 📊 Marché | ⚙️ Complexité | ⏱️ Time-to-market | 🏟️ Concurrence | 💰 Revenu | 🧑‍💻 Fit Kyle | Score | 3 traits | Verdict |
+| # | Pari | Marché 20 % | Complexité 15 % | Délai 15 % | Concurrence 15 % | Revenu 20 % | Fit Kyle 15 % | 3 traits | Score | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | #1 Suivi d'abonnements sans banque | 7 | 7 | 8 | 5 | 7 | 8 | **7.0** | 2 | BUILD |
-| 2 | #3 Sous-titres seniors | 6 | 6 | 7 | 5 | 6 | 7 | **6.15** | 2 | BUILD |
-| 3 | #2 Collection de miniatures | 5 | 6 | 6 | 6 | 5 | 7 | **5.75** | 2 | BUILD |
+| 1 | Fax à la page | 8 | 7 | 7 | 6 | 8 | 8 | 2 | 7,4 | BUILD |
+| 2 | Levain sans gluten | 5 | 8 | 8 | 7 | 4 | 8 | 1 | 6,3 | BUILD |
+| 3 | Prévision de turbulences | 6 | 6 | 6 | 7 | 5 | 6 | 1 | 5,9 | BUILD |
 
-Scores estimés par le modèle, pas mesurés. Le pari #1 sert de repère de classement, le verdict vient des 3 tests. Les pondérations : marché 20 %, complexité 15 %, délai 15 %, concurrence 15 %, revenu 20 %, fit 15 %. Les 3 traits : émotion (économie visible) ✅, résultat en secondes ✅, distribution ❌ pour #1.
+Les scores sont des estimations honnêtes. Le pari #1 est en tête.
 
-## 💰 Unit Economics — Pari #1 : Suivi d'abonnements sans lien bancaire
-Tout est `estimation`, sans source directe de revenus pour les comparables (Rocket Money, Subpilot, PennyGuard : seulement le rang top grossing). Hypothèses pour un solo à 29,99 $/an.
-
-| Mesure | Estimation |
-|---|---|
-| Users payants à 12 mois | 1 500 |
-| ARPU annuel (après commission Apple 15 %) | ~25 $ |
-| ARR | ~37 k$ |
-| CAC (pubs Meta, ~5 % essai → payant) | ~18 $ |
-| LTV (rétention 1,6 an) | ~40 $ |
-| LTV/CAC | ~2,2 |
-| Payback | ~9 mois |
-| Burn | ~1,5 k$/mois (pubs + outils) |
-| Runway | 12 mois si 18 k$ de trésorerie |
-| Rev/Employee | ~37 k$ (1 personne) |
-| Rule of 40 | ~40 (croissance + marge, estimation) |
-
-Verdict santé : 🟡. LTV/CAC court, CPC Google élevé (12,59 $) donc acquisition organique et TikTok d'abord. Sources non consultées : Crunchbase, Tracxn, SimilarWeb, LinkedIn.
+## 💰 Unit Economics — Pari #1 : Fax à la page
+Toutes les valeurs sont des `estimation`, partant d'apps comparables (FaxFlow, FaxFree) sans source directe de revenu.
+- ARR visé à 12 mois : 120 k$ (estimation). ARPU : 6 $ par achat, ~1,2 achat par utilisateur et par an.
+- Users payants : environ 17 000 sur l'année. CAC : 5 à 9 $ (CPC Google 6 $). LTV : ~7 $. LTV/CAC : 0,8 à 1,4, donc fragile.
+- Payback : immédiat à l'achat (paiement à l'envoi). Burn : ~1,5 k$/mois (pubs + API). Runway : dépend de la mise, 12 mois avec 18 k$.
+- Rev/Employee : 120 k$ (1 personne). Rule of 40 : non applicable à ce stade.
+- Verdict santé : 🟡 le modèle à l'usage a un LTV court ; le trou est réel, mais il faut un second achat (re-fax, fax reçu) pour que la pub soit rentable. Sources à consulter ensuite : Sensor Tower, SimilarWeb.
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [PennyGuard](https://apps.apple.com/us/app/pennyguard/id6818531544) | #19 finance (44→19), 167 avis | 52 j | Trouve et résilie des abonnements, gratuit + Premium | Ne voit pas les abonnements Apple, avis « scam » |
-| [Hearing Buddy](https://apps.apple.com/us/app/hearing-buddy-speech-to-text/id6747363502) | #6 medical (49→6), 271 avis | 460 j | Sous-titres en direct, Buddy+ 59,99 $/an | Trop complexe pour seniors, prix « caché » |
-| [ToyWorth](https://apps.apple.com/us/app/toyworth-scan-value-toys/id6783354435) | #40 reference (73→40), 2 275 avis | 174 j | Scan et valeur de jouets, 39,99 $ | Même prix pour tout, pas de MAJ 154 j |
-| [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) | #14 finance, 5 824 avis | ~2 ans | Remboursement de dettes | Déjà exploré (pari carte de crédit) |
-| [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) | #21 finance, 7 351 avis | 462 j | Résiliation d'abonnements | Seule app FR du segment avec 15 avis |
-| [Jacquie Lawson Ecards](https://apps.apple.com/us/app/jacquie-lawson-ecards/id1538019085) | #50 lifestyle (87→50), 117 703 avis | 5,7 ans | E-cartes animées, 36 $/an | Carnet d'adresses et cartes « trop féminines » (peu de 1★) |
-| [Blue Mountain Ecards](https://apps.apple.com/us/search?term=Blue%20Mountain%20Ecards) | lifestyle #95 (nouveau) | — | E-cartes, bundle 53,99 $/an | Saisonnier (pic Noël), demande « christmas ecards » 33 100 → 1 600 |
-| [Gravl: AI Personal Trainer](https://apps.apple.com/us/search?term=Gravl) | #45 health (62→45), 7 140 avis | — | Coach muscu IA | Concurrence grosse (Runna, Bevel) |
-| [MeAgain: GLP-1 Tracker](https://apps.apple.com/us/search?term=MeAgain) | #49 health (60→49) | — | Suivi GLP-1 | Règles santé, demande 480/mois |
-| [Wellspoken: Articulation Coach](https://apps.apple.com/us/search?term=Wellspoken) | #93 education (nouveau), 8 365 avis | — | Coach de diction (voix) | App vocale |
-| [Ziggy: Learn ASL](https://apps.apple.com/us/search?term=Ziggy%20ASL) | #65 education (77→65), 8 779 avis | — | Langue des signes | Déjà proposé (LSF) |
-| [Silbo: Daily Language Widgets](https://apps.apple.com/us/search?term=Silbo) | #73 education, 2 avis | très jeune | Widgets de langue | Preuve faible (2 avis) |
-| [Caring Village](https://apps.apple.com/us/app/caring-village-caregiver-app/id1093814557) | #82 medical, 37 avis, 4.38★ | 10,5 ans | Coordination d'aidants | Demande « caregiver app » 1 600/mois, CPC 6,45 $ |
-| [Exposr: Food Scanner](https://apps.apple.com/us/search?term=Exposr) | #97 health (nouveau), 5 830 avis | — | Scanner de produits | Déjà proposé (additifs) |
-| [TopShort](https://apps.apple.com/us/app/topshort-shorts-remixes/id6827997660) | #97 entertainment, 23 avis | 39 j | Drames courts | Catégorie saturée, ReelShort #7 |
+| [FaxFlow](https://apps.apple.com/us/app/faxflow-send-fax-from-iphone/id6479331793) | #26 business, 11 393 avis | 1 011 j | fax iPhone, 14,99 $/sem | prix caché : 60 1★ sur 200 |
+| [FAX from iPhone](https://apps.apple.com/us/app/fax-from-iphone-send-doc-app/id978931264) | #6 business, 382k avis | 4 233 j | fax iPhone par abonnement | leader gros, pas de pay-per-page |
+| [FaxFree](https://apps.apple.com/us/app/faxfree-send-fax-from-iphone/id1151406354) | #16 business, 177k avis | 3 748 j | fax iPhone | — |
+| [Loaflo](https://apps.apple.com/us/app/loaflo-sourdough-starter/id6736766728) | #48 food, 599 avis | 789 j | scan IA de levain, 6,99 $/sem à 39,99 $/an | un seul scan gratuit, pas de planning |
+| [Whipp](https://apps.apple.com/us/app/whipp-meal-planner-recipes/id6778126199) | #3 food, 1 957 avis | jeune (estimation) | planificateur de repas | déjà exploré, pas de nouveauté |
+| [TapCook](https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354) | #6 food, 10 460 avis | — | repas petit budget | vu dans les rapports précédents |
+| [Bunlo](https://apps.apple.com/us/app/bunlo-meal-planner-recipes/id6800858599) | #56 food, 25 avis | 80 j | planificateur + recettes | jeune, peu d'avis |
+| [Flying Calmly](https://apps.apple.com/us/app/flying-calmly/id1042610682) | #80 travel, 863 avis | 3 841 j | calme en vol, prévisions | une des deux seules à gagner dans la niche |
+| [Sky Guru](https://apps.apple.com/us/app/sky-guru-fear-of-flying-help/id1382240614) | #67 travel, 12 avis | 3 105 j | pilote + thérapeute, 59,99 $/an | 32 1★ sur 63 : ne marche pas |
+| Chessreps | #71 education (86→71), 3 140 avis | — | ouvertures d'échecs | déjà proposé (pari précédent) |
+| Scholarly | #60 education (78→60), 5 752 avis | — | candidature aux bourses | déjà proposé |
+| [OurFamilyWizard](https://apps.apple.com/us/app/ourfamilywizard-co-parent-app/id497405393) | #25 productivity (40→25), 59 845 avis | — | co-parentalité | déjà proposé |
+| Gravl | #40 health (62→40), 7 152 avis | — | coach de muscu IA | — |
+| Country Days Tracker | #59 travel, 436 avis | — | compteur de jours par pays | déjà proposé |
+| [Take Take Take](https://www.producthunt.com/products/take-take-take) | 217 votes Product Hunt | jour | réseau d'échecs | buzz seul, sans preuve d'argent |
 
-Catégories : finance, medical, reference, lifestyle, health, education, entertainment (7). Apps vocales : 2 (Hearing Buddy, Wellspoken). Revenus déclarés : voir « Apps qui font du cash ». Les liens `search?term=` sont des recherches, pas des fiches.
+Remarque : 6 catégories couvertes (business, food, travel, education, productivity, health). Moins de 3 revenus déclarés trouvés ce run.
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (déclaré, non vérifié ; X était en erreur, donc peu de sources)
-- Micro-SaaS à 610 $/mois, offre de rachat à 18 k$ : [r/microsaas](https://www.reddit.com/r/microsaas/comments/1ym6bw1/), 1327 pts, semaine du 21/12/2026. Produit non nommé dans le titre.
-- Personal Best, app mobile ~5 k$ MRR (date non précisée) : [Indie Hackers](https://www.indiehackers.com/post/tech/building-a-5k-mrr-app-while-freelancing-to-keep-the-lights-on-JhX6p14De0nagI0j1Xg1).
-- Un indie à 6 772 $ MRR avec 20 $/jour de pubs Meta (date non précisée) : [mrrstory](https://www.mrrstory.com/stories/this-indie-hacker-reached-6772-mrr-with-just-20day-meta-ads).
-- Habit Pixel, 407 $ MRR fin 2025, objectif 5 k$ mi-2026 : [Indie Hackers](https://www.indiehackers.com/post/from-0-to-1k-mrr-in-8-months-bootstrapping-habit-pixel-as-a-solo-dev-684b6c056d).
-- ToyWorth : l'agrégateur [screensdesign](https://screensdesign.com/apps/toyworth-scan-value-toys/) titre « 40k/mo » (estimation d'un tiers, non vérifié).
+**Revenus déclarés** (1 seul trouvé ce run : la recherche extended n'a renvoyé aucun post daté de décembre, X en erreur, Reddit vide)
+- Dev Laravel, portefeuille iOS + web : ~6 772 $ de MRR en semaine 21, dont 6 512 $ pour l'app, pubs Meta à 20 $/jour, RevenueCat. Date du post non précisée. Déclaré, non vérifié. https://www.mrrstory.com/stories/this-indie-hacker-reached-6772-mrr-with-just-20day-meta-ads
 
-**App Store US, top grossing, moins de 100k avis (un rang n'est pas un revenu)**
-- #19 finance [PennyGuard](https://apps.apple.com/us/app/pennyguard/id6818531544) : 167 avis, annule des abonnements, 52 jours d'âge.
-- #14 finance [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) : 5 824 avis, remboursement de dettes.
-- #6 medical [Hearing Buddy](https://apps.apple.com/us/app/hearing-buddy-speech-to-text/id6747363502) : 271 avis, sous-titres en direct, abonnement Buddy+.
-- #6 reference [AntiqSnap](https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120) : 31 626 avis, valeur d'antiquités.
-- #21 finance [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) : 7 351 avis, résiliation d'abonnements.
-- #34 finance PocketPinch (nouveau, 46 avis, 4.9★) et #41 Bord (159 avis) : budget et factures IA.
-- #40 reference [ToyWorth](https://apps.apple.com/us/app/toyworth-scan-value-toys/id6783354435) : 2 275 avis, valeur de jouets/miniatures.
-- #34 education [Solid Starts](https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151) (education) : 48 991 avis, premiers aliments bébé.
+**App Store US** (rang, pas revenu ; moins de 100k avis, hors jeux)
+- #26 business | FaxFlow | 11 393 avis | envoie des fax par abonnement hebdo | https://apps.apple.com/us/app/faxflow-send-fax-from-iphone/id6479331793
+- #32 / #35 / #59 business | FaxFlow, Faxer, Fax from iPhone: Free of ad : toute la niche fax monte (14 apps entrées ou montées en 9 j)
+- #3 / #4 / #6 food | Whipp (1 957 avis), NeatEat (1 990), TapCook (10 460) | planificateurs de repas
+- #48 food | Loaflo | 599 avis | suivi de levain par photo IA | https://apps.apple.com/us/app/loaflo-sourdough-starter/id6736766728
+- #80 travel | Flying Calmly | 863 avis | aide contre la peur de l'avion | https://apps.apple.com/us/app/flying-calmly/id1042610682
+- #69 travel | Flight Buddy: Turbulence | 133 avis | https://apps.apple.com/us/app/flight-buddy-turbulence/id1458505675
+- #25 productivity | OurFamilyWizard (40→25) | 59 845 avis | co-parentalité
+- Estimation tierce (Sensor Tower, un palier, non vérifié) : « FAX from iPhone » entre 1 et 10 M$ de revenu le dernier mois : https://app.sensortower.com/overview/978931264?country=US
 
-**Jeunes apps qui gagnent déjà (< 365 j)** : PennyGuard (sortie 2026-10-29, 52 j, finance #19) ; ToyWorth (2026-06-29, 174 j, reference #40) ; Hearing Buddy (2025-09-16, 460 j, medical #6, hors seuil mais jeune) ; TopShort (2026-11-11, 39 j, entertainment #97, 23 avis, drames courts). Leaders sans MAJ > 180 j : aucun dans la liste d'âge (AnSo medical #99 : 156 j).
-Places à prendre côté recherche : « subscription tracker » a 7 places prenables sur 10 (voir Twist Lab).
+**Jeunes apps qui gagnent déjà** (< 365 jours)
+- #56 food | Bunlo: Meal Planner & Recipes | 80 j, 25 avis, 4,56★ | planificateur de repas | https://apps.apple.com/us/app/bunlo-meal-planner-recipes/id6800858599
+- #84 travel | DockTalk: Marine Radio | 45 j, 3 avis | radio marine
+- #95 food | Balanced Roots Nutrition | 245 j, 12 avis, 2,75★ | nutrition
+- #55 / #61 travel | Havasu Custom Boats, Dial A Pilot | 5 à 6 j, 1 avis : sorties de cette semaine, preuve faible (un rang sans avis)
+- Leaders sans mise à jour > 180 j (places à prendre) : JotNot Fax (2 273 j, 9 945 notes), FAX for iPhone (830 j, 13 474), Fax from iPhone free from Ads (1 000 j), SOAR Conquers Fear of Flying (2 497 j), West Coast Sourdough (809 j), MyPilot Turbulence (523 j).
 
-## 🔬 App creusée #1 : PennyGuard (finance)
-1. **Identification** : [PennyGuard](https://pennyguard.com/) (Pennyguard Ltd), lancement annoncé 5 nov. 2026 ([Yahoo Finance](https://finance.yahoo.com/small-business/articles/pennyguard-launches-subscription-cancellation-app-072400592.html)), sortie App Store 2026-10-29, MAJ 2026-12-19. Finance, iOS. Fondateurs : non trouvés. Buzz : #19 finance (44→19 en 9 j), 167 avis 4.9★, 30 pubs Meta actives.
-2. **Valeur** : retrouve les abonnements via Plaid (banque) ou Gmail/Outlook, alerte renouvellements et hausses de prix, envoie une demande de résiliation, négocie des factures. Cible : adultes US qui oublient des abonnements. Prix : gratuit + Premium ; l'App Store roumain affiche 49,99 et 129,99 lei (pas de prix US lu).
-3. **3 décisions** (estimation, appuyée sur fiche et notes de version) : onboarding guidé « lie banque ou mail, valide les abonnements trouvés, fixe un budget » ; paywall à l'instant où la liste d'abonnements perdus s'affiche (moment d'émotion) ; retour par alertes de renouvellement et suivi de remboursement.
-4. **3 traits** : émotion ✅ (« Found Money : I had no idea how much money was going out »). Résultat visible en secondes ✅ (liste après liaison). Distribution intégrée ❌ (aucun partage ou code relevé).
-5. **Ce qui manque** : 10 avis lus (source litescrape), 2 à 1★ = 100 % des 1-2★ : l'app ne voit ni Apple ni iCloud (« only works with Gmail ») et ne trouve rien (« SCAM »). « SCAM : it can't even check any Apple/iCloud » (14 déc.). Échantillon trop petit pour des parts fiables. MAJ il y a 2 j.
-6. **Acquisition** : 30 pubs Meta actives (plafond), 17 lancées depuis 7 jours, 29 vidéos et 1 image. Accroches : « Still paying for that app you forgot about? We find the subscriptions you don't use, cancel them for you » (×23) ; « Cancel old subscriptions. Claim your refunds. » (×7). Pas d'autre canal trouvé.
-7. **Stack** (estimation) : app iOS native, Plaid, lecture d'e-mails OAuth, back-end de règles de résiliation.
-8. **Réplication** : complexité 7/10 pour copier Plaid + négociation ; 4/10 pour une version manuelle sans banque. Niche : tracker sans lien bancaire qui lit les abonnements Apple. Angle Kyle : saisie par reçus et partage d'écran, version FR. Temps : 3-4 semaines.
+## 🔬 App creusée #1 : FaxFlow (business)
+1. **Identification** : [FaxFlow](https://apps.apple.com/us/app/faxflow-send-fax-from-iphone/id6479331793), sortie App Store 2024-03-15, dernière MAJ 2026-12-18, éditeur Mobile Flow Ltd, Business. #26 top grossing business, 11 393 notes, 4,85★. Gratuit au téléchargement, abonnement.
+2. **Valeur** : envoyer et recevoir des fax depuis l'iPhone (scan, PDF, page de garde, numéro de fax US). Prix : hebdo, mensuel, annuel ; les avis citent 14,99 $/sem, 8,99 $/sem, et un plan à 199 $ (source : avis).
+3. **3 décisions** : onboarding qui laisse tout préparer sans montrer de prix ; paywall au moment de l'envoi, juste après la demande de note (avis cités par plusieurs utilisateurs) ; retour par aperçu page par page et suivi sur l'écran verrouillé (notes de version).
+4. **3 traits** : ✅ émotion pour une action (urgence d'envoyer un document) ; ✅ résultat en quelques secondes (confirmation d'envoi) ; ❌ pas de distribution intégrée.
+5. **Ce qui manque** (200 avis US, source apple : 60 1★, 4 2★) : environ 70 % des 1-2★ portent sur le prix caché et « pas gratuit » (surtout 1★), ~10 % sur des envois qui échouent, ~8 % sur le plan hebdo trop cher pour un seul fax. « Nothing is free. $15 to send one fax. » « Need a one time payment option. » MAJ il y a 3 jours.
+6. **Acquisition** : pubs Meta non trouvées (aucune page sûre). Les avis évoquent une pub Google « free app ».
+7. **Stack** : estimation : iOS natif, API d'un fournisseur de fax, abonnement via StoreKit.
+8. **Réplication** : complexité 4/10 (le fournisseur de fax fait le gros du travail), verticaux adjacents : fax fiscal, fax pour locataires. Niche : un leader qui déçoit, avec 7/10 places prenables sur « fax no subscription ». Angle Kyle : prix par page visible avant le scan. Temps de dev : 3 à 4 semaines.
 
-## 🔬 App creusée #2 : Hearing Buddy (médical)
-1. **Identification** : [Hearing Buddy](https://hearingbuddyapp.com/) (Krager Labs LLC), sortie App Store 2025-09-16, MAJ 2026-12-17. Médical. Fondateur : une personne malentendante (site de l'app). Buzz : #6 medical (49→6), 271 avis 4.22★, finaliste Apple Design Award Inclusivité 2026 (selon la fiche), 3 470 likes sur la page Meta.
-2. **Valeur** : sous-titres en direct illimités et gratuits, hors ligne ; Buddy+ ajoute alertes Watch, résumés, étiquettes de locuteur, traduction. Prix lu sur l'App Store : 59,99 $/an, 9,99 $/mois, 7,99 $/semaine (un avis cite 89,99 $). Cible : malentendants et familles de seniors.
-3. **3 décisions** (estimation) : onboarding long (« setup ridiculously complicated ») ; paywall après quelques usages, essai sans carte annoncé ; retour par réunions, église, repas (sermons, dîners).
-4. **3 traits** : émotion ✅ (« I used to miss 60 % of the conversation »). Résultat en secondes ✅ (texte en direct). Distribution ❌ (pubs payantes, pas de partage intégré).
-5. **Ce qui manque** : 33 avis lus (source litescrape), 12 à 1-2★. Thèmes : précision des mots (~50 % des 1-2★, estimation) « barely recognized the words either of us were speaking » ; prix et paywall (~33 %) « Free buddy only to find it costs $59 a year » ; complexité (~17 %). Demandes : Bluetooth/prothèses, appels. MAJ il y a 3 j (pas d'abandon).
-6. **Acquisition** : 10 pubs Meta, 9 lancées depuis 7 jours, vidéos. Accroches : « A hearing buddy is the person who helps you hear without judging you » ; « He always laughed a beat too late… he read every word on his phone ». Canaux : Instagram @hearingbuddy.
-7. **Stack** (estimation) : SwiftUI, reconnaissance vocale sur appareil, Apple Watch, app Mac.
-8. **Réplication** : 6/10 (qualité de reconnaissance, accessibilité). Niche : captions simples « un bouton » pour seniors, sans compte, prix unique. Angle Kyle : web + iOS, marché FR (« sous-titres en direct » à creuser). Temps : 4 semaines. App vocale : une seule dans les paris.
+## 🔬 App creusée #2 : Loaflo: Sourdough Starter (food & drink)
+1. **Identification** : [Loaflo](https://apps.apple.com/us/app/loaflo-sourdough-starter/id6736766728), sortie 2024-10-23, MAJ 2026-12-12, éditeur No Worries! Lifestyle, LLC, Food & Drink. #48 top grossing food, 599 notes, 4,69★.
+2. **Valeur** : suivi de levain, analyse IA d'une photo de pain ou de levain, recettes, calculateurs, journal. Prix relevé par un comparateur tiers : 6,99 $/sem, 19,99 $/mois, 39,99 $/an.
+3. **3 décisions** : démarrage sans compte ; paywall dès le deuxième scan (« une seule analyse gratuite » dans plusieurs avis) ; retour par rappels de nourrissage et journal (estimation, d'après la description).
+4. **3 traits** : ✅ émotion (la peur de tuer son levain) ; ✅ photo analysée en secondes ; ❌ pas de partage intégré (un avis parle de TikTok comme source de découverte).
+5. **Ce qui manque** (30 avis, source apple : 14 1★, 1 2★ ; échantillon petit) : 40 % des 1-2★ : paywall et un seul scan gratuit ; 33 % : le scan ne marche pas ou donne toujours la même réponse ; 13 % : pas de planning. « You get one single scan, everything else is locked. » « Make me a schedule I can put in my phone. » Une plainte demande les grammes (3★). MAJ il y a 10 jours.
+6. **Acquisition** : 0 pub Meta (page peu sûre). Source citée dans un avis : TikTok.
+7. **Stack** : estimation : mobile, vision par IA, abonnement.
+8. **Réplication** : complexité 3/10. Niche à prendre : sourdough sans gluten (8 100/mois, 8/10 prenables) et calculateur (2 400/mois, 10/10 prenables). Angle Kyle : calculateur et planning d'abord, IA ensuite. Temps de dev : 3 semaines.
 
-## 🔬 App creusée #3 : ToyWorth (référence)
-1. **Identification** : [ToyWorth](https://apps.apple.com/us/app/toyworth-scan-value-toys/id6783354435) (Next Vision Limited), sortie 2026-06-29, MAJ 2026-07-19 (154 j, aucune depuis). Référence. Buzz : #40 reference (73→40), 2 275 avis 4.69★. Estimation tierce « 40k/mo » ([screensdesign](https://screensdesign.com/apps/toyworth-scan-value-toys/), non vérifié).
-2. **Valeur** : photo d'un jouet, identification, valeur estimée, collection sauvegardée. Cible : collectionneurs de miniatures (avis centrés sur les voitures à l'échelle 1/64). Prix : gratuit, Premium 39,99 $ (l'avis cite 15,89 $ en essai 7 jours).
-3. **3 décisions** (estimation) : 57 écrans d'onboarding (selon screensdesign) ; paywall dès le premier scan (« Way to hide a paywall », 1★) ; retour par la collection et la valeur totale.
-4. **3 traits** : émotion ✅ (« combien vaut ma collection ? »). Résultat en secondes ✅. Distribution ❌.
-5. **Ce qui manque** : 50 avis lus (source apple), 27 à 1-2★. Thèmes : valeurs fausses ou identiques (« everything you scan is $18-$32 ») ~55 % ; mauvaise identification des variantes rares (chasse au trésor) ~25 % ; facturation d'essai et support ~20 % (parts estimées). « Scanned 40-50 hot wheels… same estimated value of $18-$32 ». Pas de MAJ depuis 154 j.
-6. **Acquisition** : 30 pubs Meta actives, 0 lancée depuis 7 jours (campagne stable), 17 DCO, 13 vidéos. Accroche : « Scan any toy to instantly identify it, estimate its market value, and discover hidden treasures ».
-7. **Stack** (estimation) : modèle de vision, base d'objets, prix de ventes conclues.
-8. **Réplication** : 7/10 (données de prix et modèle). Niche : miniatures 1/64, fourchettes de prix sur ventes conclues, suivi de collection. Marques (Hot Wheels, Matchbox, Mattel) interdites dans nom, sous-titre et mots-clés. Temps : 6 semaines.
+## 🔬 App creusée #3 : Sky Guru: Fear of Flying Help (travel)
+1. **Identification** : [Sky Guru](https://apps.apple.com/us/app/sky-guru-fear-of-flying-help/id1382240614), sortie 2018-06-22, MAJ 2026-12-21, éditeur SkyGuru, Travel. #67 top grossing travel, 12 notes seulement (les avis anciens sont dans un autre pays ou supprimés), 5,0★.
+2. **Valeur** : un pilote et un thérapeute décodent bruits et mouvements ; plus de 50 outils avant et pendant le vol. Prix (App Store, autre storefront) : 59,99 $/an, 12,99 $/mois, 24,99 $ les 10 vols ; site : 14,99 $/mois (sources divergentes).
+3. **3 décisions** : discussion qui demande le vol ; paiement par vol ou par abonnement avant le départ (les avis évoquent des crédits de vol) ; retour par notifications pendant le vol.
+4. **3 traits** : ✅ émotion forte (la peur) ; ❌ résultat pas en quelques secondes (les avis disent « ne trouve pas le vol ») ; ❌ pas de distribution.
+5. **Ce qui manque** (63 avis US, source apple, 32 1★, 2 2★) : 60 % des 1-2★ : l'app ne marche pas (vol introuvable, connexion) ; 20 % : pas de support ; 15 % : crédits perdus ou prélevés deux fois. « Regret buying 10 flights. » « No humans to contact. » Dernier avis il y a 7 mois : base d'avis ancienne.
+6. **Acquisition** : pubs Meta non trouvées (page « SKY Guru », 1 like, non vérifiée). Canaux : presse (Fox News), comparateurs SEO.
+7. **Stack** : estimation : app mobile, données météo, chat guidé.
+8. **Réplication** : complexité 5/10. Niche : « turbulence forecast » 49 500/mois, 9/10 prenables, mais demande App Store « fear of flying » à 0. Angle Kyle : prévision de turbulence honnête sans thérapie. Temps de dev : 4 semaines.
 
 ## 📈 Tendances Émergentes
-**Accroches de pubs qui reviennent** : (1) la promesse « on trouve ce que tu as oublié » (PennyGuard ×23 : « Still paying for that app you forgot about? ») ; (2) la valeur cachée « scanne et découvre ce que ça vaut » (ToyWorth ×30) ; (3) la scène émotionnelle courte (Hearing Buddy : « he read every word on his phone »). Chaque accroche promet un résultat en une action.
-**Autres signaux** : les sous-titres et l'audition montent dans le top medical (Hearing Buddy, Deaf Live Transcribe, hearingOS). Les scanners de valeur se multiplient (ToyWorth, Toyzie, Carlect, Hunt64, AntiqSnap). Les e-cartes de Noël entrent dans le top lifestyle, mais la demande retombe vite (33 100 → 1 600). Les drames courts (BlinkDrama, VibeShort, ReelShort #7) dominent entertainment : catégorie fermée aux solos. Côté dev, GitHub Trending est dominé par les outils d'agents de code (claude-code-best-practice, context-mode) ; Product Hunt par les outils pour agents et les barres Mac « notch ». Buzz HN : tensions autour d'Anthropic, sans lien direct avec un produit à copier.
+- **Accroches publicitaires** : aucune pub Meta trouvée pour les 3 apps creusées (pages non sûres). Seule accroche relevée par les avis : « free app » dans une pub Google de fax.
+- **Le paywall surprise** revient dans les 3 apps : prix révélé après la demande de note (FaxFlow), un seul scan gratuit (Loaflo), crédits par vol (Sky Guru). La plainte « pas gratuit » est le trou le plus net du run.
+- **Saturation de la niche fax** : 14 apps entrées ou montées en 9 jours dans business, CPC jusqu'à 14,94 $.
+- **Prévision de turbulences** : au moins 6 apps de moins de 12 mois dans le top 10 (Jetcalm, Smooth, Stillair, Turbulence Tracker…), toutes sans avis : course ouverte.
+- **Planificateurs de repas** : la demande baisse (12 100 → 4 400 sur 12 mois) alors que les petites apps se multiplient.
+- **Signaux tech** : GitHub Trending (Decepticon, claude-code-best-practice, skills) et Hacker News dominés par les modèles IA ; rien de grand public à copier.
+- **Limites du run** : X en erreur, Reddit vide, aucune page de site lue, un seul revenu déclaré.
