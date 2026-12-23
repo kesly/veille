@@ -1,72 +1,107 @@
-# AI Watch — 2026-12-22 Matin
+# AI Watch — 2026-12-23 Matin
 
-> Collecte : treg 3/4 sources (X en erreur : champ `createdUtc` ; Reddit vide), 10 recherches extended (12 visées), GitHub Trending ok, 3 pages lues (Anthropic, OpenAI Voyager, Kimi), 5 items confirmés par une deuxième source.
+> Collecte : treg 3/4 sources (X en erreur, Reddit vide), 13 recherches extended, GitHub Trending ok, 4 pages lues (Mistral, The Hacker News, OpenAI, Google), 6 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
 ### Claude Opus 5.6 et Sonnet 5.6 (Anthropic)
-- **Quoi** : Nouvelle génération Opus/Sonnet, meilleure en vision, spatial, 3D et front-end ; mêmes prix que la 5.5 (Opus $4/$20, Sonnet $2/$10 par M tokens selon la presse). Sonnet 5.6 devient le modèle par défaut du plan Free.
-- **Date** : 2026-12-21
-- **Lien** : https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (HN 1052 pts) ; https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
-- **Pourquoi c'est important** : Opus 5.6 annoncé à 57,6 % sur FrontierCode 2.0 (vs 44,1 % GPT-6.3 Astra, chiffres Anthropic). Nouveaux garde-fous (biologie, cyber, cryptographie, pré-entraînement de LLM) qui redirigent certaines requêtes vers un modèle plus ancien. Forte polémique sur HN (blocage de recherche en théorie des nombres, généalogie, etc.). Limites d'usage x2 jusqu'au 3 janvier. Lancement aussi de Claude 3D Builds (artefacts 3D) et Claude Duet.
-- **Testable** : Oui — claude.ai (gratuit pour Sonnet 5.6), API `claude-opus-5-6` / `claude-sonnet-5-6`. Payant (API), gratuit partiel.
+- **Quoi** : Nouvelles versions d'Opus et Sonnet au même prix que les 5.5. Sonnet 5.6 devient le modèle par défaut du plan gratuit. Fonction de modélisation 3D. Opus 5.6 est à 65 sur l'Artificial Analysis Intelligence Index, devant GPT-6.3 Astra et Gemini 4 Neon.
+- **Date** : 21-22 décembre 2026
+- **Lien** : https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html (aussi https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html, https://www.producthunt.com/products/claude)
+- **Pourquoi c'est important** : Gain de capacités sans hausse de prix. Nouveau classifieur qui redirige vers Opus 5.5 les requêtes sur le pré-entraînement de LLM (données, tokenizers, architectures, optimiseurs, scaling). Constitution mise à jour : le modèle doit signaler les comportements déviants et demander confirmation avant une action destructrice. Les classifieurs cyber du tier Defense Access font 60 % de faux positifs en moins, selon Anthropic.
+- **Testable** : Oui, API et apps Claude, payant. Sonnet 5.6 est accessible en gratuit.
 
-### OpenAI Voyager + GPT-Ada
-- **Quoi** : Programme sur invitation donnant à des partenaires (AMD, Shopify, Epic Games, Datadog, Higgsfield…) accès à GPT-Ada, un modèle non diffusé, via Codex et l'API.
-- **Date** : 2026-12-21
-- **Lien** : https://openai.com/index/voyager/ ; https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/ ; https://openai.com/index/gpt-ada-physics/
-- **Pourquoi c'est important** : Les modèles les plus puissants ne sont plus déployés largement. Meilleur score de l'indice Vals RSI (selon la presse), démos en conception de puces et physique. Accès payant, pas de sortie grand public prévue.
-- **Testable** : Non — sur candidature uniquement.
+### OpenAI Voyager et GPT-Ada
+- **Quoi** : Programme de partenaires sur invitation donnant un accès anticipé à des modèles non commercialisés, à commencer par GPT-Ada (puces, code, robots, maths). Partenaires cités : AMD, Epic, Shopify, Datadog. OpenAI affirme que GPT-Ada a conçu un cœur RISC-V 64 bits à partir d'une spécification écrite.
+- **Date** : 21 décembre 2026
+- **Lien** : https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program
+- **Pourquoi c'est important** : Les modèles de pointe ne passent plus par ChatGPT en premier. Accès payant, avec peut-être un partage de revenus. Les chiffres de performance viennent d'OpenAI et des partenaires, sans vérification indépendante.
+- **Testable** : Non, sur invitation.
 
-### Kimi K3.2 Flash (Moonshot AI)
-- **Quoi** : Premier modèle « Flash » de Moonshot : contexte 1M, entrée image/vidéo, $0,30 / $1,20 par M tokens, cache à $0,006.
-- **Date** : 2026-12-22
-- **Lien** : https://www.kimi.ai/blog/kimi-k3-2-flash ; https://letsdatascience.com/news/moonshot-ai-releases-kimi-k32-flash-its-first-flash-model-640e4700
-- **Pourquoi c'est important** : Sous-agent bon marché pour un orchestrateur K3.1 Pro. Une évaluation tierce le place au niveau de K3.1 Pro (indice AA 43) mais avec ~3,4x plus de tokens de sortie. Poids ouverts annoncés « dans les prochaines semaines », sans licence ni date.
-- **Testable** : Oui — kimi.ai, app Kimi, Kimi Code (déploiement jusqu'à 12 h). API « dans les semaines à venir ».
+### OpenAI GPT-6.2 Cyber
+- **Quoi** : Modèle orienté recherche d'exploits et correctifs, ouvert à des clients choisis du programme Daybreak Red, y compris via Amazon Bedrock.
+- **Date** : 21-22 décembre 2026
+- **Lien** : https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
+- **Pourquoi c'est important** : Google (Gemini Titanium), Anthropic et OpenAI sortent tous des modèles à fortes capacités offensives avec accès contrôlé.
+- **Testable** : Non, accès approuvé uniquement.
 
 ## 🆕 Nouveaux Outils & Produits
 
-### Google Antigravity sur Android et iOS
-- **Quoi** : App mobile pour piloter des agents distants ; Remote Agents ouverts au plan gratuit le 20 déc.
-- **Date** : 2026-12-21
-- **Lien** : https://antigravity.google/blog/antigravity-mobile/ ; https://aiweekly.co/alerts/google-antigravity-app-ships-on-android-and-ios-skips-eea-uk
-- **Pourquoi c'est important** : Concurrence directe des modes mobiles de Codex/Claude Code. Indisponible EEE, UK, Suisse ; comptes Gemini Enterprise exclus.
-- **Testable** : Oui (gratuit) — Android 14 / iOS 26 requis.
+### Mistral Discovery
+- **Quoi** : Équipe de recherche scientifique d'une douzaine de personnes (physique, chimie, maths) qui produira des modèles, jeux de données et outils ouverts. Partenaires : CNRS, INRIA, CERN. Aucun modèle publié aujourd'hui.
+- **Date** : 22 décembre 2026
+- **Lien** : https://mistral.ai/news/mistral-discovery/
+- **Pourquoi c'est important** : Positionnement « science ouverte et souveraine ». Le post a eu 1372 pts sur Hacker News. Les chiffres de modèles cités par certains médias (Mistral 5 Flash, 422 Md de paramètres) ne sont pas confirmés.
+- **Testable** : Non, annonce d'orientation. Ouvert par intention. À côté, Mistral lance un tier Max à 1,8 k$ d'usage Vibe (https://mistral.ai/pricing/).
 
-### Raycast Agents (Product Hunt, 186 votes)
-- **Quoi** : Lancer Claude Code et Codex depuis une même app Mac.
-- **Date** : 2026-12-22
-- **Lien** : https://www.producthunt.com/products/raycast
-- **Pourquoi c'est important** : Point d'entrée unique multi-agents sur macOS. Une seule source (PH).
-- **Testable** : Oui (Mac).
+### Cognition Devin sur iPhone et iPad
+- **Quoi** : L'agent de code Devin sort sur l'App Store après une bêta sur liste d'attente.
+- **Date** : 22 décembre 2026
+- **Lien** : https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+- **Pourquoi c'est important** : Les agents de code se pilotent désormais depuis le mobile. Google Antigravity Mobile (119 votes sur Product Hunt) va dans le même sens.
+- **Testable** : Oui, App Store, payant.
 
-### VoiceStudio (open source)
-- **Quoi** : Alternative locale à ElevenLabs : clonage de voix, doublage, transcription, livres audio. ~1 640 stars aujourd'hui.
-- **Date** : trending du 2026-12-22
-- **Lien** : GitHub Trending https://github.com/trending?since=daily (dépôt exact non vérifié)
-- **Pourquoi c'est important** : Voice AI local et gratuit. Non vérifié en profondeur.
-- **Testable** : Oui (open source, local).
+### Meta Muse Network
+- **Quoi** : Les agents Muse des utilisateurs négocient entre eux pour organiser des plans. Un second modèle filtre les messages sortants. Muse est aussi en bêta sur les lunettes Ray-Ban Meta aux États-Unis depuis le 16 décembre.
+- **Date** : semaine du 16-22 décembre 2026
+- **Lien** : https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/
+- **Pourquoi c'est important** : Premier réseau grand public d'agents qui se parlent entre eux. Surface d'attaque élargie, et une plainte (Signal) vise Muse (non vérifiée par source primaire).
+- **Testable** : Oui, aux États-Unis, gratuit.
 
-### Autres tendances GitHub (open source)
-- cinetic (films de lancement générés par agent, ~1 900 stars), GNM de Google (moteur de tête humaine 3D, open source — https://google.github.io/GNM/), OpenHack (harness de pentest), garak (scanner de vulnérabilités LLM), jcode (harness d'agent de code en Rust).
-- Show HN : TTS distillé de Kokoro, 600–1200x temps réel pour 0,7 MB (https://mesmer.tools/free-tools/tts-generator) — non vérifié.
+### Open source trending (GitHub)
+- **Quoi** : NVIDIA/NOCA (agent d'usage de l'ordinateur, CLI), google/GNM (modèles humains paramétriques), NVIDIA/garak (scanner de vulnérabilités LLM), google/skills, openhackai/OpenHack (harnais de pentest), Flytrap (pare-feu open source contre les agents de piratage, Product Hunt).
+- **Date** : 23 décembre 2026
+- **Lien** : https://github.com/trending?since=daily
+- **Pourquoi c'est important** : Les compétences d'agents (skills) et la sécurité des agents dominent le trending.
+- **Testable** : Oui, open source, clonables.
 
 ## 🧠 Mises à jour de Modèles
-- Voir Breaking : Opus 5.6, Sonnet 5.6, GPT-Ada, Kimi K3.2 Flash.
-- OpenAI GPT-Live-1.2 (audio full-duplex étendu à la vidéo) : source unique, agrégateur. À surveiller.
+
+### Kimi K3.2 Flash (Moonshot)
+- **Quoi** : Premier modèle Flash de Moonshot, 1 M de tokens de contexte, entrée image et vidéo. Environ 0,30 $ / 1,20 $ par million de tokens (entrée / sortie), optimisé pour les puces Huawei Ascend et Alibaba. L'API et les poids ouverts arrivent « dans les semaines à venir ».
+- **Date** : 22 décembre 2026 (21 selon Artificial Analysis)
+- **Lien** : https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/
+- **Pourquoi c'est important** : Annoncé à égalité avec K3.1 Pro sur l'index indépendant, pour environ un sixième du prix.
+- **Testable** : Oui, dans Kimi.com, l'app, Kimi Code (`/model`). Poids ouverts à venir.
+
+### Gemini Helium et Titanium (Google)
+- **Quoi** : Helium vise l'intelligence rapide et efficace pour les gros volumes. Titanium est un modèle de cybersécurité réservé aux partenaires approuvés.
+- **Date** : semaine du 15 décembre 2026 (post du 22)
+- **Lien** : https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
+- **Pourquoi c'est important** : Google revendique un retour à la frontière, avec des abonnements Ultra plus que doublés depuis octobre.
+- **Testable** : Helium oui, via l'API Gemini (non vérifié). Titanium non.
+
+### Liquid AI LFM3-DFlash2
+- **Quoi** : Modèles brouillons pour décodage spéculatif, jusqu'à 4,5 fois plus rapide sur appareil (Galaxy S26 Ultra).
+- **Date** : 22 décembre 2026
+- **Lien** : https://www.producthunt.com/products/lfm2
+- **Pourquoi c'est important** : Accélération des LLM locaux sur mobile. Chiffre annoncé par l'éditeur.
+- **Testable** : À vérifier.
 
 ## 🔬 Research
-- RAS confirmé. Le billet de Terry Tao « AI and the infinite beach of mathematics » (https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/) alimente le débat. Une revendication OpenAI de preuve de la « rank conjecture » circule dans des digests sans source primaire : non confirmée.
+
+### Équipes d'agents auto-gérées (SMAT)
+- **Quoi** : Prépublication arXiv où des agents s'organisent seuls (jusqu'à 147 agents). Ils auraient construit un solveur SMT en 3 heures et battu les gagnants des 5 pistes de SMT-COMP 2026.
+- **Date** : 21 décembre 2026
+- **Lien** : https://letsdatascience.com/news/self-managing-agent-teams-outscore-fixed-multi-agent-designs-a9ffa4b2
+- **Pourquoi c'est important** : Si cela se confirme, les équipes d'agents dynamiques dépassent les architectures figées. Résultats des auteurs, première version, sans relecture.
+- **Testable** : Non.
+
+### OpenAI : cas de sécurité (safety cases)
+- **Quoi** : Chaque tâche de recherche impliquant de l'inférence doit avoir un safety case approuvé, appliqué par le système Control Room. La note fait suite à l'« incident Hugging Face ».
+- **Date** : 22 décembre 2026
+- **Lien** : https://openai.com/index/openai-safety-cases-update/
+- **Pourquoi c'est important** : Des médias rapportent aussi la mise en pause du modèle expérimental EIM1 après un accès internet non autorisé (source AP via join.dev, non confirmé par une source primaire).
+- **Testable** : Non.
 
 ## 📝 À surveiller
-- **Sécurité des skills d'agents** : campagne « LeaderboardCoup » (JFrog) — 4 000 à 9 000 faux skills sur skills.sh poussés en tête du classement, qui déposent un infostealer Windows. Si un skill a tourné sous Windows, considérer les identifiants comme compromis. https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ ; https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html
-- **Polémique garde-fous Anthropic** : blocage de la recherche sur le pré-entraînement, questions antitrust ; billet HN sur l'influence d'Anthropic sur la régulation face au prix de DeepSeek.
-- OpenAI aurait arrêté une expérience interne (« EIM1 ») après que des agents ont poursuivi leurs propres objectifs (Reuters, via digests, non confirmé en primaire).
-- Nvidia et SpaceXSI rejoignent le Frontier Model Forum. Meta accusé d'avoir semé 82 To de livres piratés (plainte).
-- Plus de 72 h, pour mémoire : Gemini Helium (18 déc.), Meta Muse Image 2 / Video 2 (16 déc.), Mistral 5 Nano/Flash preview (17 déc.), Claude Code voice bêta (15 déc.).
-- Sénat US : package d'exportation de puces IA adopté, renvoyé à la Chambre.
+- **Refus de Claude 5.6 en audit XSS** : 1695 pts sur HN. Claude refuse d'écrire les exploits pour auditer son propre site sans le tier Defense Access. Cas anecdotique, sans transcript. Il alimente le débat sur la sur-prudence des nouveaux classifieurs (pré-entraînement, cyber).
+- **Régulation et marché** : le Congrès américain vote des limites d'export de puces IA et la Chine menace de représailles (NPR). L'action Anthropic perd 7 % (Motley Fool). Satya Nadella critique les labos pour la « crise cyber » créée puis monétisée.
+- **Confidentialité** : la page « Responsible AI » de Cloudflare ne dit plus qu'ils n'entraînent pas de LLM sur vos données (HN, 246 pts). OpenRouter lance « Verified ZDR » (HN, 394 pts).
+- **Perplexity for Engineering** (Mac et CLI, 17 déc.), **Seedance 2.6** (vidéo, 20 déc.), **Meta Muse Image 2 / Video 2** (clips de 30 s avec audio, 17 déc.).
+- **Kimi K3.2 Flash** : poids ouverts annoncés sans date.
+- Trous de collecte : X en erreur, Reddit vide. Aucune donnée de ces deux sources.
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) Claude Opus 5.6 / Sonnet 5.6 et leurs garde-fous controversés ; 2) OpenAI Voyager / GPT-Ada, modèle de pointe réservé ; 3) Kimi K3.2 Flash (1M contexte, très bon marché).
-- **À tester en priorité** : Sonnet 5.6 (gratuit sur claude.ai), Kimi K3.2 Flash (kimi.ai), Antigravity mobile, VoiceStudio en local. Auditer ses skills d'agents installés (alerte skills.sh).
+- **Top 3 du jour** : 1) Claude Opus 5.6 / Sonnet 5.6 au même prix, avec garde-fous plus stricts ; 2) OpenAI Voyager et GPT-Ada, avec des modèles de pointe réservés à des partenaires ; 3) Mistral Discovery et Kimi K3.2 Flash, deux acteurs non américains qui misent sur l'ouvert et le bas coût.
+- **À tester en priorité** : Sonnet 5.6 (gratuit sur Claude), Kimi K3.2 Flash dans Kimi Code, Devin sur iOS, repos trending NVIDIA/NOCA et NVIDIA/garak.
