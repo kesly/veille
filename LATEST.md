@@ -1,73 +1,71 @@
-# AI Watch — 2026-12-25 Matin
+# AI Watch — 2026-12-26 Matin
 
-> Collecte : treg 3/4 sources (X en erreur, Reddit vide), 12 recherches extended, GitHub Trending ok, 4 pages lues, 4 items confirmés par une deuxième source.
+> Collecte : treg 3/4 sources (X en erreur, Reddit vide), 12 recherches extended, GitHub Trending ok, 2 pages lues, 5 items confirmés par une deuxième source. Veille de Noël : actualité calme.
 
 ## 🔥 Breaking
 
-### Nvidia se déclare « frontier AI model company »
-- **Quoi** : Jensen Huang (podcast No Priors, 1re interview depuis sa réintégration) annonce cinq familles de modèles ouverts : Nemotron, Cosmos, Groot, Alpamayo, BioNeMo. Nvidia ne vise pas la tête en langage, mais le frontier en IA physique, robotique, bio et conduite. Il évoque aussi de louer des puces au lieu de les vendre là où l'usage final pose question.
-- **Date** : interview publiée le 22/12/2026 (HN 1100+ pts le 24/12)
-- **Lien** : https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
-- **Pourquoi c'est important** : le principal fournisseur de GPU devient aussi un concurrent des labs sur les modèles ouverts, dans un contexte d'enquêtes et de scrutin du Congrès.
-- **Testable** : Oui, modèles Nemotron/Cosmos déjà publiés (open-weight, Hugging Face). Les annonces du jour sont des déclarations, pas une release.
+### Claude Opus 5.6 et Sonnet 5.6 (Anthropic)
+- **Quoi** : Nouvelles versions des modèles phares. Opus 5.6 prend la 1re place de l'Artificial Analysis Intelligence Index (65, +3 points sur Fable 5.2), pour un coût par tâche très inférieur.
+- **Date** : 21 déc. 2026 (le plus récent de la semaine, encore très discuté sur HN le 25-26)
+- **Lien** : https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6 ; https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/
+- **Pourquoi c'est important** : Records en coding (Terminal-Bench 4.1 : 73 %, FrontierCode-AA 2.0 : 51 %). Prix inchangés : Opus 4 $/20 $, Sonnet 2 $/10 $ par million de tokens. Contreparties : garde-fous renforcés (biologie, cryptographie), blocage de l'usage d'Opus 5.6 pour le pré-entraînement de LLM, et AA-Briefcase en recul sur le travail agentique. Débat sur l'excès de prudence du modèle (HN, 260 pts).
+- **Testable** : Oui. API et Claude Code (Opus 5.6 par défaut) ; Sonnet 5.6 est le défaut en offre gratuite. Payant.
 
-### Thinking Machines — Inkling Interaction (modèle temps réel)
-- **Quoi** : modèle toujours actif (audio/vidéo) qui écoute, regarde et parle tout en lançant des tâches agentiques en parallèle (branches fusionnées dans le flux principal).
-- **Date** : 17/12/2026 (HN 224 pts le 24/12)
-- **Lien** : https://thinkingmachines.ai/news/inkling-interaction/
-- **Pourquoi c'est important** : approche « interactivité dans le modèle » plutôt que scaffolding externe, concurrent direct des modes voix live (latence annoncée 0,55 s au 1er audio, chiffres constructeur).
-- **Testable** : Oui, playground gratuit (US, 18+, sessions de 6 min) ; API sur liste d'attente. Propriétaire.
+### Tencent Hy4.1 Flash (poids ouverts)
+- **Quoi** : MoE de 220 Mds de paramètres (12 Mds actifs), contexte 1M, entrées texte + image. 74,9 % sur OSWorld 2.1 (chiffre du constructeur).
+- **Date** : 23-24 déc. 2026 (les sources divergent d'un jour)
+- **Lien** : https://github.com/Tencent-Hunyuan/Hy4.1-flash ; https://huggingface.co/tencent/Hy4.1-flash
+- **Pourquoi c'est important** : Modèle de computer-use à poids ouverts, bon marché. Licence « Tencent Hy License 1.0 », pas Apache/MIT.
+- **Testable** : Oui. Poids sur Hugging Face, API compatible OpenAI, GGUF communautaire. Gratuit (licence restrictive).
 
 ## 🆕 Nouveaux Outils & Produits
+
+### Sound Generation dans ChatGPT et Codex (OpenAI)
+- **Quoi** : Génération d'effets sonores, ambiances, musique instrumentale et voix à partir de texte, via un nouveau modèle audio.
+- **Date** : 23 déc. 2026 (notes officielles ; certains médias disent le 24)
+- **Lien** : https://www.androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html ; https://www.producthunt.com/products/chatgpt
+- **Pourquoi c'est important** : Utile pour jeux, vidéo et animation depuis l'éditeur. Pas de chant, pas d'API pour l'instant.
+- **Testable** : Oui, sur tous les plans ChatGPT payants.
+
 ### Neutrino-2 (Fermion Research)
-- **Quoi** : modèle de raisonnement 26,4B quantifié à 4,8 Go, basé sur Inkling-2-Mini, ~102 tok/s sur MacBook Air M5, contexte 131K en 6,3 Go (Fermion-KV).
-- **Date** : 24/12/2026 (HN 719 pts)
-- **Lien** : https://www.fermionresearch.com/research/neutrino-2/
-- **Pourquoi c'est important** : raisonnement local sur laptop sans ventilateur. Chiffres issus du labo (98,8 % de la précision officielle), pas de test indépendant ; testeurs signalent des boucles et une licence commerciale restreinte.
-- **Testable** : Oui, poids sur le site/HF, licence limitée.
+- **Quoi** : Modèle de raisonnement « looped » de 26,4 Mds de paramètres compressé à 4,8 Go, avec pip, API compatible OpenAI et CLI d'agent Apache-2.0.
+- **Date** : 25 déc. 2026 (Product Hunt, 151 votes)
+- **Lien** : https://www.producthunt.com/products/neutrino-2 ; https://www.fermionresearch.com/models/neutrino-2/
+- **Pourquoi c'est important** : Si les chiffres se confirment (98,8 % de la précision, plus de 100 tok/s sur MacBook 16 Go), c'est un raisonnement de pointe en local. Chiffres du constructeur, statut open source ambigu (le CLI l'est, les poids restent à confirmer).
+- **Testable** : Oui, avec prudence (`pip`, à tester sur machine à faible mémoire).
 
-### Product Hunt du jour
-- 21st (228 votes) : apprendre son goût design à son agent de code — https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers
-- n8n Werk (150) : espace open source pour agents/bots de code — https://www.producthunt.com/products/n8n-io
-- Railway Express (100) : une copie de la stack cloud par agent — https://www.producthunt.com/products/railway-2
-- Fastdive (108) : agent vocal qui voit l'écran du Mac — https://www.producthunt.com/products/fastdive
-- ChatGPT Dot for Meetings (103) : assistant de réunion qui agit sur les prochaines étapes — https://www.producthunt.com/products/openai
-- Roblox Build (83) : décrire un jeu, Roblox le construit — https://www.producthunt.com/products/roblox
+### Autres lancements Product Hunt du jour
+- **LangChain raven-1** (116 votes) : évaluation de trajectoires d'agents. https://www.producthunt.com/products/langchain
+- **Vercel Drives** (89 votes) : stockage de fichiers persistant pour agents, sans sandbox. https://www.producthunt.com/products/vercel
+- **HeyMint** (87 votes, open source) : assistant vocal dans le notch du Mac. https://www.producthunt.com/products/hey-mint
+- **Apps in ElevenCreative** (107 votes) : outils en un clic dans ElevenLabs. https://www.producthunt.com/products/elevencreative-by-elevenlabs
+- **Bun 1.5** (184 votes, open source) : compilation TS/JS en exécutables natifs. https://www.producthunt.com/products/bun-4
 
-### GitHub Trending (open source)
-- NVIDIA/NOCA : agent computer-use (desktop/navigateur/terminal) sur machines isolées — https://github.com/NVIDIA/NOCA
-- stablyai/orca : flotte de bots sur vos abonnements Claude Code/Codex — https://github.com/stablyai/orca
-- pingdotgg/t3code : piloter Claude Code/Codex depuis n'importe où — https://github.com/pingdotgg/t3code
-- anthropics/sandbox-runtime : sandbox OS léger fichiers/réseau sans conteneur — https://github.com/anthropics/sandbox-runtime
-- alibaba/open-code-review : revue de code pipeline déterministe + agent LLM — https://github.com/alibaba/open-code-review
-- google/skills, anthropics/skills, nextlevelbuilder/ui-ux-pro-max-skill : tendance « Agent Skills »
-- Tous testables (open source).
+### GitHub Trending (open source, 26 déc.)
+- `ccch1mneyyy/dsh-Go` : pilote Claude Code/Codex depuis un téléphone (+2 375 étoiles).
+- `nextlevelbuilder/ui-ux-pro-max-skill` : skill de design UI/UX (+1 962).
+- `kalil0321/reverse-api-engineer` : sites web vers clients API typés (+1 504).
+- `pingdotgg/t3code` (+1 281), `alibaba/open-code-review` (+469), `pydantic/monty` (sandbox Python pour code généré, +294).
+- Lien : https://github.com/trending?since=daily
 
 ## 🧠 Mises à jour de Modèles
-### Mistral 5 Nano & Flash (previews open-weight)
-- **Quoi** : Nano ~95B (≈7B actifs, tient sur un GPU Hopper), Flash ~422B (≈24B actifs) ; construits avec Nvidia ; licence « open-weight » modifiée MIT (non OSI). API Flash 0,21 $/M entrée, 0,60 $/M sortie.
-- **Date** : 17/12/2026 (hors fenêtre 72 h, relayé par la presse du 24/12)
-- **Lien** : https://mistral.ai/news/mistral-5/
-- **Pourquoi c'est important** : annoncé au-dessus du précédent flagship à une fraction de la taille.
-- **Testable** : Oui (Hugging Face, OpenRouter, API Mistral).
-
-### Autres (agrégateurs, non vérifiés à la source)
-- Kimi K3.2 Flash (Moonshot, 22/12), Claude Opus/Sonnet 5.6 (21/12), Mistral Voxtral 3.1 audio (21/12), Seedance 2.6 (ByteDance, dispo VideoGen 20/12), Actively AI ACT-1 (24/12, modèle ventes, claims non vérifiés).
+- Voir Breaking (Opus/Sonnet 5.6, Hy4.1 Flash).
+- Autres sorties récentes, hors fenêtre de 72 h, listées par des trackers non officiels : GPT-6.3 Astra (11 déc.), Gemini Helium et Meta Muse Glimmer 1.5 (18 déc.). Voir « À surveiller ».
 
 ## 🔬 Research
-- RAS confirmé. Mention non vérifiée : audit METR des mécanismes de supervision d'agents chez Anthropic (rapports contradictoires), agents d'optimisation de kernels GPU (+13 à +42 % vs SGLang) — voir À surveiller.
+RAS de majeur. Article BAIR « Hardening Neural Networks for Space » (22 déc.) : https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/
 
 ## 📝 À surveiller
-- Open source AI et Washington : coalition (Hugging Face, Mozilla, etc.) pour peser sur le Congrès — https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
-- Codex refuse de composer de la musique originale (MIDI/notation/code) : issue GitHub, 467 pts HN — https://github.com/openai/codex/issues/70477
-- Sécurité : campagne de ~10 000 faux « skills » dans un annuaire d'agents de code ; rachat de Terra Security par Palo Alto (~550 M$) — source agrégateur unique.
-- Claude 5.6 et sortie JSON structurée facturée en cas d'échec : une seule source, contradictoire.
-- Backdoor dans anacron amont (depuis déc. 2025) : sécurité générale, https://www.openwall.com/lists/oss-security/2026/12/24/12
-- Standards agents : engagement du 7/12 OpenAI/Notion/Microsoft/NVIDIA ; registre MCP ~94 000 serveurs (chiffre non vérifié).
-- Meta Muse Video 2 / Image 2 (16/12), Muse Realtime Voice (17/12, 0,02 $/min).
-- Dutch court vs Meta smart glasses (hors IA pure).
-- Limites de la collecte : X en erreur (champ createdUtc), Reddit sans résultat.
+- **Cohere × Aleph Alpha** : fusion finalisée le 23 déc. (marque Cohere, sièges Toronto et Berlin, plus de 1 000 employés). Financement de 7 Mds $ à 35,7 Mds $ de valorisation annoncé comme prévu, non confirmé. https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains
+- **Sam Altman propose une agence fédérale de l'IA** (limites de capacités) : source agrégateur uniquement, à vérifier.
+- **Open-source AI : lobbying à Washington** (Semafor, 23 déc., 1 903 pts sur HN) : https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+- **Sécurité** : environ 10 000 « skills » d'agents malveillants (JFrog) et fermeture de PromptLayer après un vol de clés API : agrégateurs uniquement. Backdoor sur un service de mise à jour NixOS (HN) : https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
+- **OpenAI GPT-Ada** (accès partenaires, programme Voyager) et EIM-1 : non confirmés.
+- **Standards agents** : engagement du 7 déc. (OpenAI, Notion, Microsoft, NVIDIA) pour MCP, AGENTS.md, Agent Skills. Prochaine spec MCP visée pour mars 2027. Frameworks : CrewAI 1.15.x, LangChain 1.6.
+- **Voix** : 60db (TTS 30 langues, 23 déc.), Gradium. Rien de majeur ce jour.
+- **Image/vidéo** : Meta Muse Video 2 / Image 2 (16 déc.), Midjourney V9 (9 déc.). Rien de nouveau dans les dernières 24 h.
+- Dutch court : arrêt des ventes des lunettes IA de Meta (agrégateur, non confirmé).
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) Nvidia « frontier model company » ; 2) Inkling Interaction (Thinking Machines) ; 3) Neutrino-2, raisonnement 26B en 4,8 Go sur laptop.
-- **À tester en priorité** : playground Inkling Interaction, Mistral 5 Nano/Flash via OpenRouter, Neutrino-2 en local, NVIDIA/NOCA et anthropics/sandbox-runtime sur GitHub.
+- **Top 3 du jour** : 1) Claude Opus 5.6 / Sonnet 5.6 en tête de l'AA Index, à prix constant ; 2) Tencent Hy4.1 Flash en poids ouverts (220B, 1M de contexte) ; 3) Sound Generation dans ChatGPT/Codex.
+- **À tester en priorité** : Opus 5.6 dans Claude Code, Hy4.1 Flash (GGUF ou API), Neutrino-2 (avec prudence), Sound Generation (plans payants).
