@@ -1,214 +1,191 @@
-# 🔥 Market Scan — 2026-12-26
+# 🔥 Market Scan — 2026-12-27
 
-> Collecte : treg 4/5 sources (X en erreur, Reddit vide), 17 tests App Store (source apple, quelques-uns treg), 4 recherches extended, GitHub Trending ok, 0 page lue en plus des fiches, 3 candidats creusés (3 fiches App Store).
+> Collecte : treg 4/5 sources (X en erreur, Reddit vide), 20 tests App Store (source apple et treg), 4 recherches extended (+ 1 GitHub Trending, 1 demande de 30 mots-clés), GitHub Trending ok, 0 page lue (lecture de sites non lancée), 3 candidats creusés (1 seule fiche App Store avec avis : Ditch).
 
 ## 📊 Résumé Exécutif
 - Apps au radar : 15 · creusées : 3
-- Mon pari : Pari #1 Suivi colis FR, tracking gratuit (BUILD, 6,75/10)
-- Twist Lab : 17 twists testés, 8 BUILD, 6 À CREUSER, 3 ÉCARTÉS
+- Mon pari : Pari #1 « Debt snowball sans frais cachés » (BUILD, 7,5/10)
+- Twist Lab : 17 twists testés, 6 BUILD, 6 À CREUSER, 5 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
 | Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Suivi de colis (shopping) | PixieCraft 63→23, Tracko 48→32, Package Tracker: Parcel & Mail 57→36, 7 apps du top 15 sont des trackers (9 j) | « package tracker app » 210/mois, CPC 3,21 $, stable ; « parcel tracking app » 720, CPC 2,80 $ ; « suivi colis » (FR) 880, CPC 0,02 $ | My Package Delivery Tracker #2, 4,4★, 12 122 avis, 57 % de 1★ à cause du paywall ; Parcel #19, 4,8★ ; OneTracker sans MAJ depuis 2104 j | oui : plainte paywall, leaders sans MAJ, version FR peu servie |
-| Cartes de sport (sports) | Spoly 88→76 (lifestyle), Cardstock 88→68, CollX #18 | « sports card scanner » 4 400, CPC 2,54 $, +50 % sur 12 mois ; « pokemon card scanner » 14 800 (marque) | CollX 4,6★, 52 526 avis, historique de ventes passé en abonnement (avis) | à creuser : 0/10 prenables sur la recherche large, 3/10 sur « baseball card scanner » |
-| Sync wearables vers Santé (santé) | Fitbit to Apple Health Sync 97→20, Fitbit Sync to Health App nouveau→68 | « fitbit to apple health » 480, CPC 2,39 $ ; « garmin to apple health » 320, CPC 3,49 $ | 4,3★, 30 026 avis, 140 des 200 avis sont à 1★ ; Google a ajouté un sync natif Apple Santé (08/2026) | à creuser : sync natif Google menace la niche, 2/10 prenables |
-| Golf (sports) | Blue Tees 67→6, Garmin Golf 72→50, Bushnell Golf nouveau→53 | « golf gps app » 5 400, CPC 3,86 $, courbe en chute depuis l'été (saisonnier) | Blue Tees 4,9★, 28 630 avis | non : saison basse et matériel concurrent |
-| Guitare / musique enfants (musique, éducation) | Loog Guitar nouveau→17, Loog Piano nouveau→54, Simply Guitar 39→24, Justin Guitar nouveau→81 | « kids guitar lessons app » 0 (pas de donnée) | Simply Guitar 407 662 avis | non : dépend du matériel Loog, effet Noël |
-| Résumés vocaux (utilitaires) | Fieldy 56→31, Live Transcribe nouveau→86 | « ai note taker » 22 200, CPC 14,40 $, concurrence haute | Otter 93 333 avis, Plaud, Summary | non : saturé |
-| Cycle / fertilité (santé) | Natural Cycles 30→13, Clue 36→15 | « cycle tracker app » 6 600, CPC 7,94 $, courbe en baisse | Clue 410 946 avis | non : réglementé (santé) |
-| Contrôle parental (lifestyle) | Qustodio 75→35, Kidslox nouveau→75 | « parental control app » 33 100, CPC 6,80 $, en chute après un pic | Qustodio 4,2★ | non : règles Apple sur les enfants, grosses marques |
+| Remboursement de dettes (finance) | Debt Payoff Planner 78→64 ; Ditch #12 (18/12) ; Blaire 60→25 | « debt snowball » 18 100/mois, CPC 5,36 $, stable ; « debt payoff app » 720, CPC 15,52 $ | Ditch 4.8★/5 956 avis : 30 des 100 derniers avis à 1★, frais ; Debt Snowball Planner sans MAJ depuis 1 344 j | **oui** : 5/10 prenables, argent confirmé |
+| Abonnements à résilier (finance) | Subpilot #20, MonoBoost nouveau→98 (utilities), PennyGuard #17 | « subscription cancel app » 1 900, CPC 18,53 $ ; « subscription tracker » 1 900, CPC 12,22 $ | Rocket Money 419 k avis tient la tête | à creuser : 5/10 prenables mais gros acteur |
+| Scan et valeur d'objets (reference) | ToyWorth 64→45 ; VinylSnap nouveau→78 ; Stamp Value nouveau→87 ; Evo nouveau→88 | « stamp value » 4 400 (treg) ; antique identifier 880, CPC 2,32 $ ; coin value 590 | Clones à 0–40 avis ; Stamp Identifier & Stamp Value (453 avis) sans MAJ 215 j | **oui** : 8/10 prenables sur « stamp value » |
+| Régimes de santé (medical) | Kidney Pal 57→37 ; Medisafe 54→18 ; PCOS Pal #9 ; Kidney Pal FR 20 avis | renal diet 140, CPC 6,65 $ ; pill reminder 3 600 ; low fodmap 2 400 (en baisse) | My Healthy Kidney 3.7★, sans MAJ 2 229 j | à creuser : demande faible, règles Apple santé |
+| Calories par IA (health) | Lose It 36→22 ; BitePal 38→25 ; Calo 53→40 ; Foodvisor 89→51 | ai calorie counter 1 300, CPC 5,92 $, en baisse (-23 %) | 63 046 avis BitePal, gros marché | non : saturé, demande qui baisse |
+| Guitare et musique (education) | Gibson 76→53 ; Fender Play nouveau→76 ; Yousician 66→39 | guitar lessons app 1 000, CPC 7,12 $, en baisse | Marques de fabricants | non : marques |
+| Parental et famille (lifestyle) | Qustodio 75→37 ; Kidslox nouveau→86 ; Cozi nouveau→85 | non testé | Qustodio 4.2★ | à creuser : demande non mesurée |
 
-Vitesse des notes : Grok Bot +366/j, Camtro +238/j, SmartClean AI +152/j (utilitaires) ; Tidy Room! +4 406/j est un jeu, exclu.
-
+Vitesse des notes : Tidy Room +4 337 notes/j (jeu, hors cible), SmartClean AI +147 notes/j (utilities #23, nettoyeur de téléphone ; « phone cleaner » 8 100/mois, CPC 2,99 $). Aucune app de finance ou de santé ne figure dans ce bloc.
 
 ## 🧪 Twist Lab
-**My Package Delivery Tracker**
+**Ditch** (finance)
 
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | suivi gratuit, alertes payantes | package tracker | ✅ | ❌ 0/10 | ✅ | À CREUSER | leaders installés, 0 place prenable sur la recherche large |
-| Nouveau format | widget d'écran d'accueil | parcel tracker widget | ✅ | ✅ 6/10 | ✅ | BUILD | — |
-| Nouveau marché | version française | suivi colis (FR) | ✅ | ✅ 3/10 | ✅ | BUILD | — |
-| Niche plus étroite | petits vendeurs en ligne | delivery tracker for small business | ✅ | ✅ 4/10 | ✅ | BUILD | — |
-| Nouveau public | retours de colis | return package tracker | ✅ | ✅ 4/10 | ✅ | BUILD | — |
-| Nouvelle saison | cadeaux de Noël | christmas gift tracker | ✅ | ✅ 6/10 | ✅ | BUILD | — |
+| Plainte n°1 corrigée | Prix unique, aucun frais par paiement | debt snowball | ✅ 18 100/mois | ✅ 6/10 | ✅ #64 finance | BUILD | — |
+| Niche plus étroite | Prêts étudiants | student loan payoff | ✅ | ✅ 6/10 | ❌ | À CREUSER | Aucune petite app qui gagne |
+| Nouveau format | Planificateur carte de crédit | credit card payoff planner | ❌ 70/mois | ✅ 3/10 | ✅ | À CREUSER | Demande trop faible |
+| Nouveau format | Résiliation d'abonnements | subscription cancel | ✅ | ✅ 5/10 | ✅ Subpilot #20 | BUILD | — |
+| Nouveau public | Couples | couples debt payoff | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Demande nulle |
+| Nouveau marché | France | fr:remboursement dette | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune app qui gagne |
 
-**Fitbit to Apple Health Sync**
-
-| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
-|---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | prix unique clair | fitbit apple health sync | ✅ | ❌ 2/10 | ✅ | À CREUSER | leader installé et sync natif Google |
-| Nouveau public | Garmin vers Santé | garmin apple health sync | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | aucune petite app qui gagne |
-| Nouveau marché | version française | fitbit apple santé (FR) | ✅ | ✅ 4/10 | ✅ | BUILD | — (recherche portée par la marque Fitbit : voir pièges) |
-| Niche plus étroite | sommeil seulement | sleep data sync | ✅ | ❌ 2/10 | ✅ | À CREUSER | seulement 2 places prenables |
-| Nouveau format | export CSV | health data export | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | demande trop faible, aucune app qui gagne |
-
-**CollX**
+**Stamp Value** (reference)
 
 | Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | historique de ventes sans mur | card value tracker | ✅ | ❌ 2/10 | ✅ | À CREUSER | peu de places prenables |
-| Niche plus étroite | baseball seulement | baseball card scanner | ✅ | ✅ 3/10 | ✅ | BUILD | — |
-| Nouveau public | classeur de collection | card collection organizer | ✅ | ✅ 5/10 | ✅ | BUILD | — |
-| Nouveau marché | version française | scanner carte collection (FR) | ❌ | ✅ 10/10 | ✅ | À CREUSER | demande FR nulle |
-| Nouveau format | scan de cartes à jouer TCG | trading card scanner | ✅ | ❌ 2/10 | ❌ | ÉCARTÉ | gros acteurs, marques de jeux à licence |
+| Niche plus étroite | Timbres uniquement | stamp value | ✅ 4 400 | ✅ 8/10 | ✅ #87 | BUILD | — |
+| Nouveau public | Antiquités (brocante) | antique value scanner | ✅ | ✅ 7/10 | ✅ AntiqSnap #6 | BUILD | — |
+| Nouveau public | Pièces | coin value scanner | ❌ 590 | ✅ 7/10 | ✅ géants | À CREUSER | Leaders à 300 k avis |
+| Nouveau marché | France | fr:scanner objets valeur | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune demande |
+| Nouveau marché | Brocante FR | fr:brocante estimation | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune demande |
 
-17 twists testés : 8 BUILD, 6 À CREUSER, 3 ÉCARTÉS (la recherche « card scanner » large, testée aussi : À CREUSER, comptée dans les 6). 
+**Kidney Pal** (medical)
 
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+|---|---|---|---|---|---|---|---|
+| Original | Régime rénal | renal diet | ❌ 140/mois | ✅ 9/10 | ✅ Kidney Pal #37 | À CREUSER | Demande faible |
+| Nouveau format | Tracker CKD | kidney diet tracker | ❌ 0 | ✅ 8/10 | ✅ | À CREUSER | Aucune demande Google |
+| Nouveau marché | France | fr:régime rénal | ❌ | ✅ 10/10 | ✅ 20 notes | À CREUSER | Demande non prouvée |
+| Nouveau public | SOPK | pcos diet | ✅ | ✅ 7/10 | ✅ PCOS Pal #9 | BUILD | — |
+| Nouveau public | SII (FODMAP) | low fodmap | ✅ 2 400 | ✅ 6/10 | ✅ | BUILD | Marque Monash à éviter |
+| Nouveau public | Goutte | gout diet | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Demande nulle |
+
+17 twists testés : 6 BUILD, 6 À CREUSER, 5 ÉCARTÉS
 
 ## 🎯 Quoi builder
-### Pari #1 : Suivi colis FR, résultat gratuit d'abord, alertes payantes
-- **L'idée** : pour les Français qui attendent des colis, un tracker multi-transporteurs qui affiche le statut sans paywall, alertes et widget à 2,99 €/mois. Twist sur My Package Delivery Tracker : plainte n°1 corrigée, plus nouveau marché FR. Déjà vu 1 fois (rapport précédent, « 3 colis gratuits ») ; nouveau : tests de recherche FR et widget.
-- **Les 3 tests** : « suivi colis » (FR) : Demande ✅ (7 apps à 1 000 notes ou plus), Classable ✅ 3/10, Argent ✅ (pkge #9 business, Suivi Colis & Livraison #14 shopping) · BUILD. « parcel tracker widget » (US) : Classable ✅ 6/10, BUILD.
-- **Preuve d'argent** : [Package Tracker & Track Parcel](https://apps.apple.com/us/app/package-tracker-track-parcel/id6746402409) #14 shopping, 1 038 avis ; [pkge Mobile](https://apps.apple.com/us/app/package-tracker-pkge-mobile/id1397865865) #9 business ; My Package Delivery Tracker #2 shopping.
-- **Le trou** : 57 % des avis de My Package Delivery Tracker sont à 1★ (114/200), ~63 % des 30 pires parlent du paywall (« Pay to track? Easier and FREE to go to carrier site »). OneTracker sans MAJ depuis 2104 j. Source : fiche App Store.
-- **Pièges** : pas de marque dans le nom (pas de La Poste, Colissimo, Amazon). Règles Apple : abonnement clairement affiché, essai explicite. Données : API d'agrégation de transporteurs payante (17TRACK, AfterShip), coût par colis à vérifier.
-- **Fiche App Store** : nom « Suivi Colis Simple » (18) ; sous-titre « Statut gratuit, alertes en plus » (29) ; mots-clés `parcel,tracker,livraison,commande,transporteur,widget,notification,retour,achat,expédition` (≈ 85).
-- **Pourquoi Kyle** : dev full-stack SaaS, marché francophone, un produit à intégration d'API sans voix.
-- **MVP** : ajout par numéro avec statut visible tout de suite ; détection du transporteur ; widget. 4 semaines.
-- **Argent** : paywall après le résultat, au moment de l'alerte ; 2,99 €/mois ou 19,99 €/an.
-- **Acquisition** : SEO App Store, TikTok. Accroche : « Ton colis, sans payer pour le voir. »
-- **Test en 48 h** : landing + pub à 20 €/jour ; go si 15 % d'inscriptions sur 200 visites.
+### Pari #1 : Debt snowball sans frais cachés
+- **L'idée** : pour les Américains endettés, un planificateur boule de neige/avalanche à 29 $/an, sans frais par paiement, sans mur de notation. Twist sur Ditch : plainte n°1 corrigée (frais).
+- **3 tests** : « debt snowball » : Demande ✅ (18 100/mois, CPC 5,36 $, stable), Classable ✅ (6/10 prenables), Argent ✅ (Debt Payoff Planner #64 finance) → BUILD.
+- **Preuve d'argent** : [Ditch #12 finance](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) ; [Debt Payoff Planner #64](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715).
+- **Le trou** : ≈ 42 % des 1-2★ de Ditch (14/33) visent les frais : « $1 service fee every time you make a payment » (source : 100 avis US). Debt Snowball Planner sans MAJ depuis 1 344 j. Pas de version française testée (demande nulle).
+- **Pièges** : pas de marque d'autrui (éviter « Ramsey ») ; règles Apple finance (pas de conseil financier, pas de mouvement d'argent sans licence) : version sans transfert d'argent ; abonnements : prix clair. Données : aucune licence nécessaire.
+- **Fiche App Store** : nom « Debt Snowball Planner » (21) ; sous-titre « Payoff plan, no hidden fees » (26) ; mots-clés : `debt,payoff,avalanche,credit,card,loan,tracker,budget,interest,calculator,free,plan` (≈ 85).
+- **Pourquoi Kyle** : SaaS/mobile full-stack, calcul simple, vendable en direct.
+- **MVP** : saisie des dettes, plan boule de neige/avalanche avec date de fin, rappels. 3 à 4 semaines.
+- **Argent** : paywall après la date de liberté calculée (moment d'émotion) ; 29 $/an, essai 7 jours.
+- **Acquisition** : TikTok/Reddit finance perso ; accroche : « Pas de 1 $ par paiement. Jamais. »
+- **Test en 48 h** : landing + pub à petit budget ; go si 5 % d'inscriptions sur 200 visites.
 
-### Pari #2 : Scanner de cartes de baseball, historique de ventes complet
-- **L'idée** : pour les collectionneurs de cartes de baseball, un scanner qui montre les ventes passées sans mur, 7,99 $/mois. Twist sur CollX : niche plus étroite (baseball) avec la plainte n°1 corrigée. Déjà vu 1 fois (classeur de cartes, rapport précédent) ; nouveau : scanner de baseball et historique.
-- **Les 3 tests** : « baseball card scanner » : Demande ✅ (7 apps à 1 000 notes ou plus), Classable ✅ 3/10, Argent ✅ (CollX #16 sports, StarSnap #28) · BUILD. « card collection organizer » BUILD, 5/10 prenables.
-- **Preuve d'argent** : [CollX](https://apps.apple.com/us/app/collx-sports-card-scanner/id1581164444) #18 sports ; [StarSnap](https://apps.apple.com/us/app/sports-card-scanner-starsnap/id6752947519) #28 sports, 30 776 avis ; [LUDEX](https://apps.apple.com/us/app/ludex-sports-card-scanner-tcg/id1616691213) #37.
-- **Le trou** : 16 des 50 avis lus de CollX sont à 1★ (32 %), dont l'historique de ventes limité à 30 jours (« only shows the past 30 days »). Source : fiche App Store, échantillon réduit.
-- **Pièges** : pas de marque (Topps, MLB, PSA) dans le nom ni les mots-clés ; données de prix à obtenir (eBay sold ou autre licence) ; reconnaissance d'image à entraîner.
-- **Fiche App Store** : nom « Baseball Card Scanner Pro » (27) ; sous-titre « Valeur et ventes passées » (24) ; mots-clés `sports,collection,price,value,vintage,rookie,grade,binder,sold,comps` (≈ 70).
-- **Pourquoi Kyle** : dev full-stack, mais la reconnaissance d'image et les données lui sont moins familières.
-- **MVP** : scan par photo ; historique de ventes ; classeur. 8 à 10 semaines.
-- **Argent** : paywall après le premier scan, 7,99 $/mois.
-- **Acquisition** : TikTok et Reddit des collectionneurs. Accroche : « Ta carte vaut combien, sans abonnement pour le savoir ? »
-- **Test en 48 h** : post r/baseballcards + landing ; go si 100 inscriptions à la liste d'attente.
+### Pari #2 : Scanner de valeur de timbres
+- **L'idée** : héritiers et collectionneurs ; scan de timbre, fourchette de prix, 3,99 $/semaine ou 29 $/an. Twist sur Stamp Value Stamp Identifier : niche plus étroite (timbres seulement, soigner la précision).
+- **3 tests** : « stamp value » : Demande ✅ (4 400, source treg), Classable ✅ (8/10), Argent ✅ (#87 reference) → BUILD.
+- **Preuve d'argent** : [Stamp Value Stamp Identifier #87](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156) ; [ToyWorth #45](https://apps.apple.com/us/app/toyworth-scan-value-toys/id6783354435) (même modèle, autre objet).
+- **Le trou** : 8/10 résultats avec peu d'avis ; un à 453 avis sans MAJ 215 j. Avis : non consultés.
+- **Pièges** : catalogue Scott et marques de philatélie ; précision de l'estimation (promesse de valeur) ; abonnement hebdo scruté par Apple. Données de prix à acheter ou à scraper : à vérifier.
+- **Fiche App Store** : « Stamp Scan: Value Finder » (24) ; « Identify stamps in seconds » (26) ; mots-clés : `philately,collection,rare,postage,album,estate,worth,price,coin,antique`.
+- **Pourquoi Kyle** : vision par API + SaaS, SEO américain.
+- **MVP** : scan, fourchette, collection. 3 semaines.
+- **Argent** : paywall au résultat ; essai puis hebdo.
+- **Acquisition** : TikTok « j'ai trouvé le timbre de grand-père ».
+- **Test en 48 h** : vidéo + landing ; go si 3 % de clics sur « scanner ».
 
-### Pari #3 : Sync de données sommeil et santé vers Apple Santé
-- **L'idée** : pour les utilisateurs de montres qui migrent vers l'iPhone, une app qui copie le sommeil vers Apple Santé, 19 € à vie. Twist sur Fitbit to Apple Health Sync : niche plus étroite (sommeil) et plainte du prix corrigée. Nouveau.
-- **Les 3 tests** : « sleep data sync » : Demande ✅, Classable ❌ 2/10, Argent ✅ (Fitbit Sync to Health App #68, SleepSense #76) · À CREUSER. « fitbit apple santé » (FR) : BUILD, mais la recherche est une marque.
-- **Preuve d'argent** : [Fitbit to Apple Health Sync](https://apps.apple.com/us/app/fitbit-to-apple-health-sync/id1134998522) #20 santé ; [Fitbit Sync to Health App](https://apps.apple.com/us/app/fitbit-sync-to-health-app/id1637904679) #68.
-- **Le trou** : 140 des 200 avis sont à 1★ (70 %), ~30 % pour le prix (« Google app does all this without paying 60 bucks »). Source : fiche App Store.
-- **Pièges** : Fitbit est une marque : aucun nom ni mot-clé avec Fitbit ; santé (pas de conseil médical) ; Google a lancé un sync natif Apple Santé (août 2026), qui peut tuer la niche. Pari faible.
-- **Fiche App Store** : nom « Sleep Sync for Health » (21) ; sous-titre « Montre vers Apple Santé » (24) ; mots-clés `wearable,tracker,import,history,heart,steps,backup,data,sleep,watch` (≈ 65).
-- **Pourquoi Kyle** : API OAuth + HealthKit, tout se fait seul.
-- **MVP** : connexion compte ; import d'historique ; sync de fond. 5 semaines.
-- **Argent** : paywall après l'import de l'historique de test, 19 € à vie.
-- **Acquisition** : SEO App Store et forums de montres. Accroche : « Garde tes données quand Google change tout. »
-- **Test en 48 h** : landing + post r/fitbit ; stop si moins de 50 inscriptions.
+### Pari #3 : Journal alimentaire SOPK
+- **L'idée** : femmes avec SOPK, suivi d'alimentation et cycle, 6,99 $/mois. Twist sur Kidney Pal : nouveau public (régime par maladie, SOPK).
+- **3 tests** : « pcos diet » : Demande ✅ (3 apps ≥ 1 000 avis), Classable ✅ (7/10), Argent ✅ (PCOS Pal #9 medical) → BUILD.
+- **Preuve d'argent** : [PCOS Pal #9](https://apps.apple.com/us/app/pcos-pal/id6474100020) ; [Kidney Pal #37](https://apps.apple.com/us/app/kidney-pal-renal-diet-tracker/id1523371555).
+- **Le trou** : copies à 1–15 avis ; avis non consultés.
+- **Pièges** : règles Apple santé (pas de diagnostic ni de conseil médical) ; pas de marque ; aucune licence pour un journal.
+- **Fiche App Store** : « PCOS Food Journal » (17) ; « Cycle and meal tracker » (22) ; mots-clés : `pcos,diet,insulin,hormone,symptom,recipes,women,weight,glycemic,cycle`.
+- **Pourquoi Kyle** : SaaS mobile simple, communauté en ligne à atteindre.
+- **MVP** : journal, symptômes, recettes. 3 semaines.
+- **Argent** : paywall après la première semaine ; 6,99 $/mois.
+- **Acquisition** : Reddit/TikTok SOPK ; accroche : « Mange pour ton cycle ».
+- **Test en 48 h** : post communautaire + landing ; go si 30 emails.
 
-**Mon pari : #1 — Suivi colis FR** : il est BUILD et a le meilleur score, le marché FR est ouvert et l'API de suivi se construit seul vite. À Kyle de décider.
-
+**Mon pari : #1 — Debt snowball sans frais cachés** : seul pari avec demande Google forte (18 100/mois) et plainte chiffrée (42 % des 1-2★ de Ditch). Kyle décide.
 
 ## 🧮 Scorecard des paris
-| Pari | Verdict | 📊 Marché | ⚙️ Complexité | ⏱️ Time-to-market | 🏟️ Concurrence | 💰 Revenu | 🧑‍💻 Fit Kyle | Score | 3 traits |
-|---|---|---|---|---|---|---|---|---|---|
-| #1 Suivi colis FR | BUILD | 6 | 7 | 8 | 5 | 6 | 9 | **6,75** | 1 |
-| #2 Scanner baseball | BUILD | 7 | 4 | 5 | 4 | 8 | 5 | **5,70** | 2 |
-| #3 Sync sommeil | À CREUSER | 5 | 6 | 7 | 3 | 5 | 6 | **5,30** | 0 |
+| # | Pari | Verdict | Marché | Complex. inv. | TTM | Concurrence inv. | Revenu | Fit Kyle | Score | 3 traits |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Debt snowball | BUILD | 7 | 8 | 8 | 6 | 7 | 9 | **7,5** | 2 |
+| 2 | Timbres | BUILD | 5 | 9 | 9 | 5 | 5 | 7 | **6,5** | 2 |
+| 3 | SOPK | BUILD | 6 | 7 | 7 | 6 | 6 | 7 | **6,5** | 1 |
 
-Score pondéré : Marché 20 %, Complexité 15 %, Time-to-market 15 %, Concurrence 15 %, Revenu 20 %, Fit 15 %. Il sert à classer, pas à donner un second verdict.
+Scores honnêtes mais subjectifs (estimation).
 
-
-## 💰 Unit Economics — Pari #1 : Suivi colis FR
-Tout est `estimation` à partir d'apps comparables (pas de source directe de revenu).
-- **ARR visé** : 120 k€ en an 2 (≈ 5 000 abonnés payants).
-- **ARPU** : ~25 €/an. **Users** : 60 k installs, ~8 % de conversion.
-- **CAC** : ~1,5 € (SEO App Store + TikTok organique). **LTV** : ~35 € (rétention 16 mois).
-- **LTV/CAC** : ~23. **Payback** : moins de 1 mois. 
-- **Burn** : ~1,5 k€/mois (API de suivi, Apple, outils). **Runway** : très long en solo (> 24 mois sur 10 k€ d'économies).
-- **Rev/Employee** : 120 k€ (1 personne). **Rule of 40** : non pertinent en phase de lancement.
-- **Verdict santé : 🟡** : économie saine sur le papier, mais le coût de l'API par colis et la conversion restent à valider. Sources : Crunchbase et SimilarWeb non consultés ; estimation.
-
+## 💰 Unit Economics — Pari #1 : Debt snowball sans frais cachés
+Tout est en `estimation` (aucun chiffre vérifié ; Crunchbase/Tracxn non consultés).
+- Comparable : Debt Payoff Planner (~7 478 avis, #64 finance).
+- Users payants visés à 12 mois : 2 000 · ARPU 29 $/an · ARR ≈ 58 k$ (≈ 4,8 k$ MRR).
+- CAC 15 $ (pubs + organique) · LTV ≈ 58 $ (2 ans) · LTV/CAC ≈ 3,9 · Payback ≈ 6 mois.
+- Burn ≈ 800 €/mois (outils, pubs) · Runway : illimité si Kyle se paie à part · Rev/Employee ≈ 58 k$ (1 personne).
+- Rule of 40 : non applicable (pas de croissance historique).
+- Verdict santé : 🟡 (frais Apple 15–30 %, risque de rétention).
 
 ## 🔭 Radar — 15 apps
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226) | #2 shopping, 12 122 avis | 1242 j | Suivi de colis, abonnement hebdo ~9,99 $ (avis) | Paywall avant tout suivi : 57 % de 1★ |
-| [Package Tracker - TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278) | #4 shopping, 3,8★ | 191 j | Suivi de colis | Note faible, jeune |
-| [Package Tracker & Track Parcel](https://apps.apple.com/us/app/package-tracker-track-parcel/id6746402409) | #14 shopping, 1 038 avis | 549 j | Suivi de colis (a une version FR) | Version FR déjà là, 902 avis |
-| [Fitbit to Apple Health Sync](https://apps.apple.com/us/app/fitbit-to-apple-health-sync/id1134998522) | #20 santé, 30 026 avis | 3812 j | Sync Fitbit vers Santé, ~50-60 $ (avis) | Prix perçu trop haut |
-| [CollX](https://apps.apple.com/us/app/collx-sports-card-scanner/id1581164444) | #16 sports, 52 526 avis | 1810 j | Scan de cartes, Pro 9,99 $/mois | Historique des ventes verrouillé |
-| [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971) | #7 sports, 13 479 avis | 2152 j | Prix et indices de cartes | — |
-| [Sports Card Scanner: Spoly](https://apps.apple.com/us/app/sports-card-scanner-spoly/id6760181919) | #64 lifestyle (13/12), 6 845 avis | 282 j | Scan de cartes | Jeune, monte vite |
-| [Blue Tees GAME](https://apps.apple.com/us/app/blue-tees-game-ai-golf-gps/id6448720121) | #6 sports, 67→6 | — | GPS golf IA | Saison d'hiver, 4,9★ |
-| [Natural Cycles](https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549) | #13 santé, 30→13 | — | Contraception/fertilité (réglementé) | Écarté : régulation |
-| [Loog: Learn Guitar for Kids](https://apps.apple.com/us/app/loog-learn-guitar-for-kids/id1642770945) | #17 musique, nouveau | — | Guitare pour enfants (matériel Loog) | Dépend du matériel |
-| [Skylight App](https://apps.apple.com/us/app/skylight-app/id1438779037) | #5 général, 37→5 | — | Cadre photo / calendrier familial (matériel) | Dépend du matériel |
-| [Tidy Room!](https://apps.apple.com/us/app/tidy-room/id6831317859) | #94 général, +4 406 notes/j | — | Jeu de rangement (jeu) | Jeu, exclu |
-| Fieldy - AI note taker (lien non obtenu) | #31 utilitaires, 56→31 | — | Notes de réunion vocales | Voix, concurrence Plaud/Otter |
-| [Rejigged](https://rejigged.app/) | Show HN 77 pts | — | Nouveaux designs pour sets de construction que l'on possède | Marque déposée Technic, à éviter |
-| [Bazzly](https://www.indiehackers.com/post/numbers/a-developer-who-aimed-for-1k-in-mrr-this-year-just-added-ten-times-that-in-one-week-o4DZow5MtoPow8XgPzWA) | ~61 000 $ MRR déclaré | — | Outil marketing Reddit, 199 $/mois | SaaS B2B, déclaré non vérifié |
+| [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) | finance #12 (18/12), 5 956 avis | 1 199 j | Paiements de dette par arrondis, 12,99 $/mois ou 79,99 $/an | Frais 1 $/paiement + abonnement : plainte n°1 |
+| [Debt Payoff Planner](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715) | finance #64 (78→64) | 4 071 j | Planificateur boule de neige | Ancien, UX datée |
+| [Subpilot](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747) | finance #20 | 468 j | Résilier ses abonnements | 5/10 places prenables |
+| [Stamp Value Stamp Identifier](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156) | reference #87 | 909 j | Scan de timbre et valeur | 8/10 prenables, clones sans avis |
+| [ToyWorth](https://apps.apple.com/us/app/toyworth-scan-value-toys/id6783354435) | reference #45 (64→45), 2 429 avis | ~6 mois | Scan de jouets, 3,99 $/sem ou 39,99 $/an | Marque d'autrui = piège |
+| [VinylSnap](https://apps.apple.com/us/app/vinylsnap/id0) | reference #78 (nouveau) | — | Scan de disques et valeur | à creuser |
+| [Kidney Pal](https://apps.apple.com/us/app/kidney-pal-renal-diet-tracker/id1523371555) | medical #37 (57→37), 2 260 avis | 2 355 j | Suivi du régime rénal | Recherche à faible volume |
+| [PCOS Pal](https://apps.apple.com/us/app/pcos-pal/id6474100020) | medical #9, 2 715 avis | 1 063 j | Alimentation SOPK | Copies sans avis |
+| [Medisafe](https://apps.apple.com/us/app/medisafe-medication-management/id0) | medical #18 (54→18) | — | Rappel de médicaments | pill reminder 3 600/mois |
+| [Blaire](https://apps.apple.com/us/app/blaire-budget-savings-goals/id0) | finance #25 (40→25), 1 494 avis | — | Budget et épargne | budget app 90 500/mois, CPC 13 $ |
+| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | health #25 (38→25), 63 046 avis | — | Calories par photo | Foodvisor 89→51 aussi |
+| [Gibson: Learn Guitar](https://apps.apple.com/us/app/gibson-learn-guitar/id0) | education #53 (76→53) | — | Cours de guitare | Marque : écarté |
+| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | productivity #30, 22 586 avis | — | Dictée vocale | Voix |
+| [Fieldy](https://apps.apple.com/us/app/fieldy/id0) | utilities #34 (58→34) | — | Notes IA (voix) | Voix |
+| [Deaf Live Transcribe](https://apps.apple.com/us/app/deaf-live-transcribe-captions/id6463851667) | medical #7 (45→7), 571 avis | — | Sous-titres en direct (voix) | Voix |
 
-Catégories : shopping, santé, sports, musique, utilitaires, général, outils SaaS. Revenus déclarés au radar : 1 (Bazzly) ; Postiz et le cas à 6 772 $ MRR sont dans la section cash (3 au total). Voix : 1 app (Fieldy). Top grossing : 11 apps.
-
+Note : les liens avec `id0` n'ont pas d'identifiant vérifié (estimation) ; seuls les liens avec identifiant complet sont issus de la collecte. Catégories : finance, reference, medical, health, education, productivity, utilities. Apps vocales : 3.
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (recherche web, non vérifiés)
-- Bazzly (outil marketing Reddit), ~61 000 $ MRR, plan unique 199 $/mois, post Indie Hackers du 21/12/2026 — [source](https://www.indiehackers.com/post/numbers/a-developer-who-aimed-for-1k-in-mrr-this-year-just-added-ten-times-that-in-one-week-o4DZow5MtoPow8XgPzWA) — déclaré, non vérifié (lien du post exact non confirmé).
-- Postiz, +25 445 $ MRR en une semaine, rapport de seconde main, déclaré, non vérifié — [source](https://dev-null.sh/@henrybit/commits/01a293d7-db17-75ca-9029-341a82d6c20c).
-- Indie hacker à 6 772 $ MRR avec 20 $/jour de pubs Meta — [source](https://www.mrrstory.com/stories/this-indie-hacker-reached-6772-mrr-with-just-20day-meta-ads), déclaré, non vérifié.
-- Le bloc X de treg est en erreur et Reddit est vide : peu de revenus déclarés d'apps mobiles ce jour.
+**Revenus déclarés** : aucun post X/Reddit exploitable (X en erreur `createdUtc`, Reddit vide). Seules des estimations de blogs (non vérifiées) : « Debt Payoff Planner » 40–150 k$ MRR estimation ([myapptemplates](https://myapptemplates.com/app-ideas/debt-payoff-planner), `déclaré, non vérifié`). Médiane MRR indie 24 534 $ sur 10 startups ([benchmark](https://thenanoinsider.com/indie-saas-revenue-margin-benchmark/), estimation).
 
-**App Store US, top grossing, moins de 100k avis, hors jeux** (un rang n'est pas un revenu)
-- #2 shopping My Package Delivery Tracker, 12 122 avis, suivi de colis ([lien](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226)).
-- #4 shopping Package Tracker - TrackPack, 2 233 avis, sortie 06/2026 ([lien](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278)).
-- #6 sports Blue Tees GAME: AI Golf GPS, 28 630 avis, GPS golf, 67→6 en 9 j ([lien](https://apps.apple.com/us/app/blue-tees-game-ai-golf-gps/id6448720121)).
-- #7 sports Card Ladder, 13 479 avis, prix de cartes ([lien](https://apps.apple.com/us/app/card-ladder/id1541535971)).
-- #13 santé Natural Cycles, 30 688 avis, contraception/fertilité, 30→13 ([lien](https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549)).
-- #20 santé Fitbit to Apple Health Sync, 30 026 avis, 97→20 en un jour ([lien](https://apps.apple.com/us/app/fitbit-to-apple-health-sync/id1134998522)).
-- #17 musique Loog: Learn Guitar for Kids, 5 604 avis, nouveau dans le top ([lien](https://apps.apple.com/us/app/loog-learn-guitar-for-kids/id1642770945)).
-- #31 utilitaires Fieldy - AI note taker, 1 672 avis, 56→31 (bloc « Où l'argent bouge » de treg).
+**App Store US (top grossing, <100k avis, rang ≠ revenu)**
+- #12→ Ditch (finance, 5 956 avis) : paiements de dette automatiques par arrondis — [lien](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208)
+- #64 finance Debt Payoff Planner & Tracker (7 478 avis) : planificateur boule de neige, app de 2015 — [lien](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715)
+- #20 finance Subpilot (7 417 avis) : résiliation d'abonnements — [lien](https://apps.apple.com/us/app/subpilot-cancel-subscription/id6751181747)
+- #87 reference Stamp Value Stamp Identifier (3 992 avis) : scan de timbres + valeur — [lien](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156)
+- #37 medical Kidney Pal (2 260 avis, 56→37 en 9 j) : suivi du régime rénal — [lien](https://apps.apple.com/us/app/kidney-pal-renal-diet-tracker/id1523371555)
+- #9 medical PCOS Pal (2 715 avis) : alimentation SOPK — [lien](https://apps.apple.com/us/app/pcos-pal/id6474100020)
+- #17 finance PennyGuard (359 avis, 4.9★) : abonnements — [lien](https://apps.apple.com/us/app/pennyguard-subscriptions/id6818531544)
+- #25 finance Blaire: Budget & Savings Goals (60→25, 1 494 avis) : budget et objectifs d'épargne — mouvement notable.
 
-**Jeunes apps qui gagnent déjà** (< 365 j)
-- #44 shopping Jarvia, 44 j, 3 avis : sans doute un pic artificiel, `preuve faible` ([lien](https://apps.apple.com/us/app/jarvia/id6825675226)).
-- #70 shopping Thrifty Joe, 241 j, 4 avis ([lien](https://apps.apple.com/us/app/thrifty-joe/id6762083255)).
-- #65 shopping VIN Check: Vehicle History, 129 j, 14 avis ([lien](https://apps.apple.com/us/app/vin-check-vehicle-history/id6800300487)).
-- #64 sports Sticky Jams, 49 j, 27 avis ([lien](https://apps.apple.com/us/app/sticky-jams/id6822448761)).
-- #83 sports Cupped: Duck Hunting Forecast, 25 j, 12 avis, prévisions de chasse au canard ([lien](https://apps.apple.com/us/app/cupped-duck-hunting-forecast/id6840244393)).
-- Package Tracker - TrackPack (sortie 06/2026, #4 shopping) et Spoly (sortie 03/2026, #64 lifestyle, 6 845 avis) : jeunes apps qui encaissent.
-- Leaders sans mise à jour > 180 j : OneTracker (MAJ il y a 2104 j), ParcelTrack (1968 j), Tracker - My Package Tracking (362 j) : places à prendre sur la recherche « parcel tracker widget ».
+**Jeunes apps qui gagnent déjà (<365 j)** : Silbo (education #61, 17 j, widgets de langue, 4 notes) ; Submo (finance #91, 106 j, gestion d'abonnements, 14 notes) ; Finviz (finance #92, 78 j, screener actions) ; TopShort (entertainment #64, 45 j) ; MSK Sono (medical #54, 200 j, guide d'échographie) ; DramaPeak (entertainment #100, 212 j).
+**Places à prendre (leaders sans MAJ >180 j)** : « Debt Snowball - Payoff Planner » (MAJ il y a 1 344 j, 1 418 avis) ; My Healthy Kidney (2 229 j sans MAJ, 3.7★).
 
+## 🔬 App creusée #1 : Ditch: Pay Off Debt Faster (finance)
+1. **Identification** : [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208), Ditch Technologies, sortie App Store 2023-09-14, MAJ 2026-12-17, finance, 4.84★ / 5 956 notes, top grossing finance #12 (18/12). Fondateurs non trouvés.
+2. **Valeur** : paie la dette avec les arrondis de chaque achat. Cible : endettés US. Prix : essai 7 jours, 12,99 $/mois ou 79,99 $/an, + 1 $ par paiement (avis).
+3. **3 décisions** : onboarding long avec obligation de noter l'app (avis) ; paywall dès le départ, avant d'avoir vu le résultat ; retour par les paiements automatiques de fond.
+4. **3 traits** : émotion ✅ (sortir de la dette) ; résultat en secondes ❌ (liaison de comptes, vérification d'identité) ; distribution intégrée ❌.
+5. **Ce qui manque** (100 avis US, source litescrape, 30 à 1★ + 3 à 2★) : frais/prix ≈ 14 des 33 (42 %) « $1 par paiement en plus de l'abonnement » ; mur de notation ≈ 7 (21 %) « refuse de fonctionner sans note » ; support/annulation/remboursement ≈ 7 (21 %). Comptes approximatifs. MAJ récente (9 j).
+6. **Acquisition** : pubs Meta non trouvées (page non sûre). Autres canaux non trouvés.
+7. **Stack** : estimation : mobile natif/React Native, agrégation bancaire (Plaid ou équivalent), paiements ACH.
+8. **Réplication** : complexité 6/10 pour la version complète ; 3/10 pour un planificateur sans liaison bancaire. Niche : pas de frais, prix unique. Temps : 4 à 6 semaines.
 
-## 🔬 App creusée #1 : My Package Delivery Tracker
-1. **Identification** : [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226), Planora Systems OU, sortie 2023-08-01, MAJ 2026-12-14, Shopping, #2 shopping, 4,42★ sur 12 122 notes, gratuit à l'installation.
-2. **Valeur** : suivre tous ses colis (1 300+ transporteurs). Cible : acheteurs en ligne US. Prix : abonnement hebdo ~9 $ (avis), essai de 3 jours.
-3. **3 décisions** : onboarding avec bouton « version gratuite » qui mène au paywall (avis) ; paywall dès l'ajout du premier numéro, avant tout résultat ; retour = notifications de statut (estimation).
-4. **3 traits** : émotion pour une action ❌ (l'inquiétude du colis est là mais le paywall la bloque) ; résultat en secondes ❌ (bloqué) ; distribution intégrée ❌.
-5. **Ce qui manque** (200 avis Apple, 114 à 1★, 5 à 2★) : sur les 30 pires affichés, ~63 % parlent du paywall pour suivre un colis, ~13 % de suivis faux ou colis non reçus, ~7 % d'essai impossible à annuler. « Pay to track? Easier and FREE to go to carrier site. » « $9.99 per week?? absolute greed. » MAJ il y a 11 j.
-6. **Acquisition** : pubs Meta non trouvées. Le site des vendeurs renvoie vers l'app (avis). Autres canaux non trouvés.
-7. **Stack** : estimation, API d'agrégation de transporteurs, iOS natif, notifications push.
-8. **Réplication** : complexité 4/10, 3 à 5 semaines. Niche : tracker gratuit pour suivre, payant pour les alertes. Version FR déjà couverte par « Suivi Colis & Livraison » (902 avis, #14).
+## 🔬 App creusée #2 : Stamp Value Stamp Identifier (reference)
+1. **Identification** : [Stamp Value Stamp Identifier](https://apps.apple.com/us/app/stamp-value-stamp-identifier/id6504604156), sortie 2024-06-30, MAJ il y a 3 j, 3 992 notes, 4.6★, reference #87 (nouveau dans la zone). Fondateur non trouvé.
+2. **Valeur** : photo d'un timbre, identification et valeur. Prix : non lu (fiche non consultée), `estimation` : abonnement hebdo/annuel comme ToyWorth (3,99 $/sem, 39,99 $/an).
+3. **3 décisions** : estimation, aucune fiche lue : essai gratuit puis paywall au moment du résultat ; retour par la collection.
+4. **3 traits** : émotion ✅ (« ça vaut combien ? ») ; résultat en secondes ✅ (scan) ; distribution ❌.
+5. **Ce qui manque** : avis non consultés. Signal indirect : 8/10 apps du top 10 « stamp value » prenables (peu d'avis ou MAJ ancienne), dont une à 453 avis sans MAJ depuis 215 j.
+6. **Acquisition** : pubs Meta non trouvées. 
+7. **Stack** : estimation : vision par modèle multimodal + base de prix (eBay vendu).
+8. **Réplication** : complexité 4/10 ; données de prix = le vrai travail ; temps 3 à 4 semaines. Piège : numéros de catalogue Scott (marque).
 
-
-## 🔬 App creusée #2 : Fitbit to Apple Health Sync
-1. **Identification** : [Fitbit to Apple Health Sync](https://apps.apple.com/us/app/fitbit-to-apple-health-sync/id1134998522) (myFitnessSync), Bickster LLC, sortie 2016-07-18, MAJ 2026-12-15, Santé, #20 santé (97→20 en un jour), 4,28★ sur 30 026 notes.
-2. **Valeur** : copier tout l'historique Fitbit dans Apple Santé avec sync en arrière-plan. Cible : propriétaires de Fitbit sur iPhone. Prix : achat/abonnement, 50 à 100 $ cités dans les avis.
-3. **3 décisions** : connexion via compte Google (récent) ; paywall avec relances répétées (« upgrade plusieurs fois en 6 secondes ») ; retour = sync quotidien en arrière-plan.
-4. **3 traits** : émotion ❌ ; résultat en secondes ❌ (30 à 45 s de sync, avis) ; distribution ❌.
-5. **Ce qui manque** (200 avis, 140 à 1★, 14 à 2★) : sur les 30 pires, ~30 % prix/relances d'achat, ~30 % sync cassé depuis le passage à Google, ~15 % installation compliquée ou lente. « Google app does all this without paying 60 bucks. » « Worked great till google broke it. »
-6. **Acquisition** : pubs Meta non trouvées. SEO : « fitbit to apple health » 480/mois, CPC 2,39 $.
-7. **Stack** : estimation, OAuth Google Health API, HealthKit, tâches de fond iOS.
-8. **Réplication** : 5/10, 4 à 6 semaines. Risque : Google a lancé un sync natif vers Apple Santé (août 2026 selon une source). Nom de marque Fitbit à éviter.
-
-
-## 🔬 App creusée #3 : CollX: Sports Card Scanner
-1. **Identification** : [CollX](https://apps.apple.com/us/app/collx-sports-card-scanner/id1581164444), CollX LLC, sortie 2022-01-10, MAJ 2026-12-19, Sports, #18 sports (#16 le 23/12), 4,6★ sur 52 526 notes.
-2. **Valeur** : scanner une carte et voir sa valeur, puis la vendre dans l'app. Cible : collectionneurs de cartes de sport. Prix : Pro 9,99 $/mois (avis).
-3. **3 décisions** : scan immédiat ; paywall sur l'historique de ventes au-delà de 30 jours (avis de novembre) ; retour = valeur de la collection et marché intégré.
-4. **3 traits** : émotion ✅ (« what's it worth ? ») ; résultat en secondes ✅ ; distribution ❌ (partage limité).
-5. **Ce qui manque** (seulement 50 avis lus, Apple a refusé le reste : 16 à 1★, 2 à 2★) : paywall sur l'historique, scans faux (« every card is a base card »), support absent. Petit échantillon, à confirmer.
-6. **Acquisition** : pubs Meta non trouvées. SEO : « baseball card price » 18 100/mois, « sports card scanner » 4 400 (+50 %).
-7. **Stack** : estimation, reconnaissance d'image, base de prix de ventes, marché intégré.
-8. **Réplication** : 7/10, 8 à 12 semaines, données de prix à obtenir. Niche : « baseball card scanner », 3/10 prenables (BSC9 83 avis, SnapCard 843).
-
+## 🔬 App creusée #3 : Kidney Pal: Renal Diet Tracker (medical)
+1. **Identification** : [Kidney Pal](https://apps.apple.com/us/app/kidney-pal-renal-diet-tracker/id1523371555), sortie 2020-07-15, MAJ il y a 1 j, 2 260 notes, 4.6★, medical #37 (57→37 en 9 j).
+2. **Valeur** : suivi du potassium, phosphore, sodium pour les malades rénaux. Prix non lu : `estimation` abonnement.
+3. **3 décisions** : estimation : saisie des repas, objectifs selon le stade, retour quotidien par le journal.
+4. **3 traits** : émotion ✅ (peur de l'aggravation) ; résultat en secondes ✅ (aliment OK/à éviter) ; distribution ❌.
+5. **Ce qui manque** : avis non consultés. Signal : « renal diet » 9/10 prenables, My Healthy Kidney 3.7★ sans MAJ 2 229 j, version française (« Régime Rénal - KidneyPal ») à 20 notes seulement.
+6. **Acquisition** : pubs Meta non trouvées.
+7. **Stack** : estimation : base nutritionnelle (USDA), mobile.
+8. **Réplication** : complexité 4/10 ; piège : conseils médicaux (règles Apple santé). Demande Google faible (140/mois) mais CPC 6,65 $. Variante testée : PCOS (BUILD).
 
 ## 📈 Tendances Émergentes
-- **Accroches pub** : aucune pub Meta trouvée pour les 3 apps creusées, donc aucune accroche récurrente à citer.
-- **Le paywall avant le résultat fait fuir** : les trois apps creusées ont 55 à 70 % de 1★ à cause du prix ou du paywall (My Package Delivery Tracker 57 %, Fitbit Sync 70 %, CollX 32 % sur 50 avis). Le trou est un produit qui montre d'abord le résultat.
-- **Les trackers de colis dominent le top shopping** : 7 des 15 premiers sont des trackers, dont Package Tracker - TrackPack sorti en juin 2026 et déjà #4.
-- **Cartes à collectionner** : « sports card scanner » +50 % sur 12 mois, « pokemon card scanner » 9 900 → 22 200.
-- **Google Health remplace Fitbit** (mai 2026) et ajoute un sync natif Apple Santé : les apps tierces vivent sur les avis de transition.
-- **GitHub Trending** : agents de code et outils IA (cinetic, reverse-api-engineer, anarlog notepad local). Product Hunt : agents et MCP (Pushary, Fixa, Airgen).
-- **Sources faibles** : X en erreur, Reddit vide, peu de revenus déclarés d'apps mobiles.
-
+- **Accroches publicitaires** : aucune pub Meta trouvée ce jour (page Ditch non identifiée) : section vide, pas « pas de pub ».
+- **Scan et valeur** : 7 apps « scan & value » entrent ou montent dans reference en 9 jours (ToyWorth, VinylSnap, Stamp Value, Evo, TCG…). Le modèle « photo → prix → abonnement hebdo » se clone par objet.
+- **Régimes ciblés par maladie** : Kidney Pal, PCOS Pal, Medisafe montent en medical.
+- **Frais cachés** comme plainte dominante en finance (Ditch).
+- **Paywall forcé à la note** : pratique contraire aux règles Apple, signalée dans les avis.
+- HN : « Everyone is building something and no one is using anything » (1 502 pts) ; GitHub Trending : outils pour agents IA (reverse-api-engineer, anarlog notepad local).
