@@ -1,58 +1,55 @@
-# AI Watch — 2026-12-30 Matin
+# AI Watch — 2026-12-31 Matin
 
-> Collecte : treg 0/4 sources (indisponible), 18 recherches extended, GitHub Trending ok, 0 pages lues (treg down), 4 items confirmés par une deuxième source.
+> Collecte : treg 0/4 sources (HTTP 402 sur toutes), 16 recherches extended, GitHub Trending ok, 0 pages lues (lecture treg indisponible), 4 items confirmés par une deuxième source.
 
 ## 🔥 Breaking
 
-### Anthropic retire le test « Umber Finch » de Claude Desktop
-- **Quoi** : Anthropic désactive et supprime un module de « prévention de fraude » dans Claude Desktop (empreinte matérielle, ports, compteur de frappes) après une polémique « spyware », et efface les données collectées.
-- **Date** : 29 déc. 2026 (test actif du 15 au 27 déc., <10 % des comptes Free/Pro/Max/Ultra)
-- **Lien** : https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html ; https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse
-- **Pourquoi c'est important** : enjeu de confiance/vie privée pour un acteur coté ; Anthropic admet que le code était « plus large que nécessaire ». Les détails (136 ou 185 champs) viennent d'analyses tierces, pas d'une divulgation complète.
-- **Testable** : Non (mettre à jour Claude Desktop, version 20.3155.2 selon la presse)
+### Google : code de Gemini 4 volé, 8-K « material »
+- **Quoi** : Alphabet déclare à la SEC qu'un attaquant a copié le code de deux modèles Gemini (Gemini 4 Hydrogen et Carbon) via un identifiant d'employé, dans un environnement cloud de test, les 24-25 décembre. Pas de précision sur d'éventuels poids de modèles.
+- **Date** : 29-30 décembre 2026
+- **Lien** : https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html ; https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/ ; https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/
+- **Pourquoi c'est important** : première fuite de code d'un modèle frontier déclarée comme incident matériel. Risque de propagation (Anthropic aurait repoussé des tentatives d'intrusion en parallèle, selon Reuters via SiliconANGLE, non confirmé par Anthropic).
+- **Testable** : Non
 
-### Mistral : intrusion dans des sandboxes Vibe
-- **Quoi** : un intrus a accédé à des sandboxes Vibe actives les 3-4 nov. ; code source, fichiers et historiques de sessions potentiellement exposés. Rotation des secrets recommandée.
-- **Date** : clients notifiés dès le 24 déc., confirmation publique 27-28 déc.
-- **Lien** : https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ ; https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
-- **Pourquoi c'est important** : fuite possible de code client ; critiques sur le délai de notification.
-- **Testable** : Non (action : faire tourner ses clés si utilisateur Vibe)
+### Anthropic retire un test « anti-fraude » de Claude Desktop après un tollé
+- **Quoi** : un test non annoncé (15-27 déc., <10 % des comptes Free/Pro/Max/Ultra) collectait des infos appareil (réglages de sécurité, matériel, usage VPN). Anthropic l'arrête, supprime les données et admet que le code était « plus large que nécessaire ». Correctif dans le build 20.3155.2.
+- **Date** : 29-30 décembre 2026
+- **Lien** : https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash ; https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html ; https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/
+- **Pourquoi c'est important** : deuxième retrait de code de collecte en six mois, impact sur la confiance. Team, Enterprise, API et Claude Code non concernés.
+- **Testable** : Oui — mettre à jour Claude Desktop vers le build corrigé.
 
 ## 🆕 Nouveaux Outils & Produits
 
-### MAGI-2 (Sand AI) — poids ouverts audio+vidéo
-- **Quoi** : modèle de génération vidéo avec audio stéréo, 482B paramètres (~27B actifs), poids sur Hugging Face (sand-ai/MAGI-2), code sur GitHub.
-- **Date** : 28-29 déc. 2026 (sources divergentes)
-- **Lien** : https://github.com/SandAI-org/MAGI-2 ; https://explainx.ai/blog/sand-ai-magi-2-482b-open-weights-audio-video-8-gpus-non-commercial-license-december-2026
-- **Pourquoi c'est important** : plus gros modèle vidéo à poids ouverts, mais licence non commerciale et ~8 GPU de 240 Go : peu testable en pratique.
-- **Testable** : Oui, théoriquement (open-weight, non commercial, matériel très lourd)
+### Qwen-Audio-4 (Alibaba) — voix
+- **Quoi** : trois modèles : Live (full-duplex, dès ¥0,18/min ≈ 0,027 $), TTS (138 langues, annoncé n°1 au classement Artificial Analysis synthèse et clonage vocal), ASR (153 langues, séparation des locuteurs). Post-entraînement en partie sur puces T-Head Zhenwu.
+- **Date** : 30 décembre 2026
+- **Lien** : https://businessupturn.com/technology/alibaba-releases-qwen-audio-4-voice-models-and-runs-part-of-the-training-on-its-own-chips/ ; https://dev.to/paullovelace/qwen-audio-4-live-costs-27-cents-a-minute-full-duplex-voice-tops-tts-boards-but-tts-and-asr-prices-stay-unpublished
+- **Pourquoi c'est important** : concurrent direct des TTS/voice agents occidentaux. Prix TTS/ASR non publiés, pas d'API accessible aux US pour le TTS, API seulement (pas open source).
+- **Testable** : Oui — via l'API Qwen (payant), selon disponibilité régionale.
 
-### Product Hunt du 29 déc.
-- **Quoi** : Lanes by Polylane (agents qui améliorent un logiciel en continu, 108 votes), Claude Cross-Project Messaging (projets Claude qui communiquent, 169 votes), Bonekit.
-- **Date** : 29 déc. 2026
-- **Lien** : https://startupcorners.com/digest/product-digest-2026-12-29
-- **Pourquoi c'est important** : signal modeste, source agrégateur unique.
-- **Testable** : Oui (via Product Hunt)
-
-### GitHub Trending (open source)
-- Decepticon (agent red-team autonome, +2 508 ⭐), agent-sprite-forge (skills de génération d'art 2D, +2 086), agent-wechat (client WeChat pour agents, Rust, +1 877), Agent-Reach (CLI d'accès Twitter/Reddit/YouTube pour agents, +1 676), Horizon (agrégateur de news IA, +1 197), mattpocock/skills (+1 134), pbakaus/impeccable (+561), hermes-agent (NousResearch), ragflow.
+### Open source trending (GitHub, jour)
+- **Quoi** : cursor/plugins (spec de plugins Cursor), 0x0funky/agent-sprite-forge (skills d'agents pour générer de l'art 2D de jeu), mattpocock/skills, OpenBMB/VoxCPM (TTS multilingue sans tokenizer, clonage de voix), pbakaus/impeccable (vocabulaire de design pour agents), BitterSecurity/Decepticon (agent de red team autonome, usage offensif : à manier avec précaution), NousResearch/hermes-agent, firecrawl, MinerU, ragflow.
+- **Date** : 30-31 décembre 2026
 - **Lien** : https://github.com/trending?since=daily
-- **Testable** : Oui, tous open source. Decepticon : outil offensif, usage autorisé uniquement.
+- **Pourquoi c'est important** : forte dynamique « skills/plugins pour agents de code » et TTS open source.
+- **Testable** : Oui — repos open source sur GitHub.
 
 ## 🧠 Mises à jour de Modèles
-- RAS de confirmé pour le 29 déc. Récents (hors fenêtre 72 h) : Claude Opus 5.6 / Sonnet 5.6 (21-22 déc.), Gemini Helium (18 déc.), Ling 3.3 Flash (24 déc.). Google déploie depuis le 27 déc. des garde-fous anti-cryptanalyse sur Gemini Carbon et Neon (https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/).
+RAS de majeur daté du 30 décembre côté labs principaux. Agrégateurs (non vérifiés) : LLaDA3.0-Air-Preview (inclusionAI), Xing4.1-flash (China Telecom AI), Qwen-Image-3.5 (Alibaba, édition d'image, date incertaine). Sources : https://thehype.news/calendar/releases/ ; https://www.benchleader.com/releases
 
 ## 🔬 Research
-- RAS confirmé. Revendication OpenAI d'une preuve de la conjecture de Birch et Swinnerton-Dyer forte : non vérifiée, source agrégateur, voir « À surveiller ».
+RAS (rien de vérifié sur la période).
 
 ## 📝 À surveiller
-- **OpenAI** : revendication d'une preuve BSD (à valider par des mathématiciens) ; GPT-Ada en préversion privée sélective ; nouveaux resets des quotas Codex/ChatGPT ; retrait de gpt-4o, gpt-4o-mini, gpt-4.1 et gpt-4.1-mini de l'API le 14 janv. 2027. Sources : agrégateurs (https://aienews.org/digest/2026-12-29/), non confirmées par une 2e source.
-- **micro1 rachète OpenHands** (agent de code open source, >100 M$), annoncé le 21 déc. : https://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands (hors fenêtre 72 h). Palo Alto/Terra Security : non confirmé.
-- **Proofpoint finalise le rachat de Varonis** (~6,3 Md$) le 29 déc. (source unique).
-- **FCA britannique** : mise en garde contre le partage d'identifiants bancaires avec des agents IA autonomes (source agrégateur).
-- Rumeur Grok 4.8 le 29 déc. : non confirmée. Fusion SpaceX/xAI : datée de début 2026, pas une nouveauté.
+- **Oracle / OpenAI Jalapeño** : Oracle emprunterait jusqu'à ~16 Md$ (15,7 Md$ selon d'autres sources, Broadcom en soutien) pour acheter les puces d'inférence Jalapeño d'OpenAI. Rapporté par The Information, non confirmé par les entreprises. https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips
+- **Mistral** : intrusion dans des workspaces cloud Vibe, impact sur les fichiers clients inconnu (source unique, winbuzzer). https://winbuzzer.com/2026/12/30/mistral-vibe-ai-workspace-breach-customer-code-xcxwbn/
+- **Anthropic / AMD** : Claude Mythos aurait porté une partie d'une charge de travail (traitement de prompt) sur AMD MI355X en ~3 jours (via newsletters).
+- **xAI** : Grok 4.8 encore en bêta interne selon Musk (28 déc.).
+- **Audience IA** : audition de la commission Énergie et Commerce de la Chambre sur la sécurité de l'IA attendue ; deux tribunaux fédéraux divergent sur la divulgation des prompts d'experts.
+- **Contexte décembre (hors 72 h)** : Claude Opus 5.6 / Sonnet 5.6 (21 déc.), GPT-6.3 Astra (11 déc.), Voxtral 3.1 de Mistral (21 déc.), Meta Muse Video 2 / Muse Image 2, Gemini Helium.
 
 ## 📊 Résumé
-- **Top 3 du jour** : 1) Anthropic retire Umber Finch ; 2) brèche Mistral Vibe ; 3) MAGI-2 en open-weights.
-- **À tester en priorité** : repos GitHub Trending (Agent-Reach, mattpocock/skills, Horizon) ; MAGI-2 si vous avez le matériel. Utilisateurs Vibe : faire tourner les secrets.
-- **Limites** : treg indisponible, aucune lecture de page source ; la plupart des sources secondaires sont des agrégateurs.
+- **Top 3 du jour** : 1) vol de code Gemini 4 chez Google (8-K), 2) retrait du test de collecte dans Claude Desktop, 3) Qwen-Audio-4 d'Alibaba.
+- **À tester en priorité** : mise à jour de Claude Desktop ; Qwen-Audio-4 via API ; OpenBMB/VoxCPM (open source, TTS).
+
+> Note : treg a répondu HTTP 402 sur HN, Product Hunt, X et Reddit, donc ces sources manquent. Journée de fin d'année calme côté lancements.
