@@ -1,209 +1,216 @@
-# 🔥 Market Scan — 2027-01-01
+# 🔥 Market Scan — 2027-01-02
 
-> Collecte : treg 4/5 sources (X en erreur `createdUtc`, Reddit vide), 22 tests App Store (source apple ou treg), 7 recherches extended, GitHub Trending ok, 0 pages lues (`read` non lancé), 3 candidats creusés (fiches App Store : 3).
+> Collecte : treg 4/5 sources (X en erreur, Reddit vide), 18 tests App Store valides sur 24 demandés (source apple ou treg ; 6 échecs Apple 403), 5 recherches extended, GitHub Trending ok, 0 page lue via `read`, 3 candidats creusés. Les « revenus déclarés » viennent de recherches web, pas de X/Reddit.
 
 ## 📊 Résumé Exécutif
-- Apps au radar : 15 · creusées : 3 (TrackPack, TaxBird, MeAgain)
-- Mon pari : Pari #1 Suivi colis sans piège de paiement (BUILD, 6,3/10)
-- Twist Lab : 18 twists testés, 5 BUILD, 10 À CREUSER, 3 ÉCARTÉS
+- Apps au radar : 15 · creusées : 3
+- Mon pari : Pari #1 Suivi de dettes en couple (BUILD, 6,9/10)
+- Twist Lab : 14 twists testés, 7 BUILD, 5 À CREUSER, 2 ÉCARTÉS
 
 ## 🧭 Où l'argent se déplace
 | Niche (catégorie) | Mouvement | Demande (Google US) | Leaders et faiblesse | Part à prendre |
 |---|---|---|---|---|
-| Suivi de colis (shopping) | 31 apps bougent en 9 j ; TrackPack #4, Parcels Hub #8, Track Parcel #14 au top | « package tracker app » 210/mois, CPC 3,21 $, stable ; « free package tracker » 1 300, en hausse (1 000→1 900) ; « suivi colis » 880, CPC 0,02 $ | Route 523 914 avis ; TrackPack 3,8★ (83 % de 1★ sur le paywall) ; pkge 9,99 $/sem | **oui** sur « china package tracker » (6/10 prenables) et « suivi colis » (3/10) |
-| Suivi GLP-1 (santé) | MeAgain 72→37 (7 j) ; Calo 56→38 ; Foodvisor nouveau→29 | « glp-1 tracker » 480, CPC 4,06 $, 390→590 | MeAgain 4,8★, Shotsy 4,8★ ; plaintes quasi nulles | **à creuser** : pas de version FR solide, leaders bien notés |
-| Résidence fiscale (utilitaires/voyage) | TaxBird nouveau→48 utilitaires ; iReside #57 voyage | « tax residency tracker » 30, CPC 0 $ | TaxBird 3,9★, 248 avis ; 10/10 prenables | **à creuser** : classement OK, demande Google quasi nulle |
-| Golf, handicap (sports) | GHIN 42→26, GolfLogix 51→36, TheGrint 62→43 (9 j) | « golf handicap app » 2 400, CPC 3,71 $, pic 4 400 puis 720 | GHIN 4,7★, 20 959 avis ; saisonnier | **non** en janvier : demande en creux |
-| Revente et bons plans (shopping) | Offload AI 29→10 ; Thriftd 46→29 ; Scouter Pro 75→40 | non testée | Petites apps à 36-596 avis, 4,5-4,9★ | **à creuser** : peu d'avis, offre floue |
-| Montage Reels (photo et vidéo) | Reels Maker BEAT 68→21 ; ReelMe 35→17 ; Shots 41→23 | non testée | Apps à 8-19 k avis, 4,4-4,8★ | **à creuser** : concurrence IA de Big Tech |
-| Prise de notes IA (productivité, vocal) | Wave nouveau→82 ; Owll nouveau→86 ; Cue nouveau→89 | « ai note taker » 22 200, CPC 14,40 $, concurrence HIGH | Summary #15 (61 k avis, 4,7★) | **non** : concurrence HIGH, déjà saturé |
-| Musique IA (musique) | Beatron 58→42 ; MusicLab 73→57 ; Rythmix 76→60 | non testée | 436-9 885 avis, 4,4-4,5★ | **à creuser** : pas de test, licences musicales à vérifier |
+| Remboursement de dettes (finance) | Debt Payoff Planner & Tracker 78→50 (9 j), Goodbudget nouveau→49, Budget app 81→51, Ditch #17 | « debt payoff planner » 2 400/mois, CPC 14 $, stable à la hausse ; « debt payoff app » 720, CPC 15,5 $ | Ditch 4,8★ 6 093 avis ; Planner 4,74★ 7 487 avis, MAJ 15 j, 33 % 1-2★ (paiements extra, paywall) | **oui** : CPC très élevé, 4/10 places prenables, Pro en échec |
+| Suivi de temps dehors en famille (lifestyle) | 1000 Hours Outside nouveau→42, 1000 Hours 4,77★ 7 923 avis | « 1000 hours outside » 3 600 (pic 14 800 en janvier), CPC 2 $, saisonnier | Leader quasi seul (marque), 36 % 1-2★ sur paywall | **à creuser** : marque déposée, demande saisonnière de janvier |
+| Compteurs et trackers (productivity) | Tally nouveau→71 (4 119 avis), Pixa nouveau→58, Habit Tracker 100→81 | « habit tracker » 18 100, CPC 0,8 $ ; « tally counter app » 1 600 ; « counter app » 3 600 ; CPC faible | Tally 4,36★, 57 % de 1-2★ sur 100 avis : abonnement imposé aux anciens acheteurs | **oui** : 5/10 prenables, leader qui déçoit ; CPC faible donc monétisation plus dure |
+| Suivi calories IA (health) | BitePal 38→12, Numify 59→24, Foodvisor 89→26, Calo 53→35 | « calorie counter app » 40 500 (en baisse, 18 100 au dernier mois), CPC 3,7 $ | Lose It 789 k avis ; saturé | **non** : grands acteurs, demande en baisse |
+| Indemnités collectives (finance) | Settlemate #16, Collect #20, PayMe 66→48, GetPaid 90→70 | « settlement claim app » 140 → 480 en 12 mois, CPC 4 $ | Non testé (pas d'avis lus) | **à creuser** : demande multipliée par 3, pas de test App Store |
+| Identifier objets par photo (reference) | Curio 57→41, TCG Identifier nouveau→62, Antique 79→65, Coin Scanner 66→48 | « coin identifier app » 6 600 (en baisse depuis 14 800), « antique identifier app » 1 900 | Marques de cartes et licences | **non** : marques (TCG), demande en baisse |
+| Guides infirmiers et médicaux IA (medical) | NurseMind 34→12 (58 avis), PillEye 45→28, MSK Sono nouveau→43 | « symptom tracker app » 720, CPC 5,8 $ ; « pill reminder tracker » 0 | NurseMind très jeune ; règles Apple santé | **à creuser** : risque réglementaire, preuve d'argent faible |
+| Traduction en direct (reference, vocal) | Translator AI nouveau→68, Translator Live nouveau→70 | « live translator » 27 100, CPC 3,8 $, en hausse ; « translator app » 33 100 | 0 avis, Claude Live Translation (PH 193 votes) arrive | **non** : Big Tech, niche vocale |
 
-Vitesse des notes (7 j) : BlinkDrama +1 944/j et VibeShort +1 098/j (drames courts, hors cible), Claude Duet +522/j ; aucune app de colis, santé ou résidence n'y figure.
+Vitesse des notes : Tally n'est pas dans le bloc ; Claude Duet (+536 notes/j, Anthropic, non copiable), eCalendar (+411/j, productivity #75) et Imprint (+178/j) montrent l'appétit pour planners et micro-learning.
 
 ## 🧪 Twist Lab
-**TrackPack (suivi de colis)**
+**Debt Payoff Planner & Tracker**
 
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Nouveau marché (FR) | Suivi FR, résultat gratuit | `fr:suivi colis` | ✅ | ✅ 3/10 | ✅ | BUILD | — |
-| Plainte n°1 corrigée | Suivi gratuit, alertes payantes | `free package tracker` | ✅ 1 300 | ❌ 1/10 | ✅ | À CREUSER | Route (524 k avis) et AfterShip tiennent la recherche |
-| Niche plus étroite | Colis venus de Chine | `china package tracker` | ✅ | ✅ 6/10 | ✅ | BUILD | — |
-| Nouveau format | Widget et écran verrouillé | `package tracker widget` | ✅ | ✅ 5/10 | ✅ | BUILD | — |
-| Nouveau public | Vendeurs Etsy (commandes perso) | `order tracker` | ✅ | ✅ 3/10 | ❌ | À CREUSER | Seuls des gros acteurs gagnent |
-| Nouveau marché (monde) | Colis internationaux | `international package tracker` | ✅ | ❌ 2/10 | ✅ | À CREUSER | Leaders installés, 2 places prenables |
+| Plainte n°1 corrigée | Paiements extra éditables, snowball fiable | debt snowball | ✅ | ✅ 6/10 | ✅ #50 finance | BUILD | — |
+| Nouveau public | Plan de dettes à deux | debt payoff couples | ✅ | ✅ 3/10 | ✅ Ditch #13 | BUILD | — |
+| Niche plus étroite | Cartes de crédit seulement | credit card payoff | ✅ | ✅ 3/10 | ✅ Ditch, Kiwipop #97 | BUILD | — |
+| Niche plus étroite | Prêts étudiants | student loan payoff | ✅ | ✅ 6/10 | ❌ | À CREUSER | Aucune petite app n'y gagne d'argent |
+| Nouveau format | Compte à rebours « libre de dettes » | debt free countdown | ✅ | ❌ 2/10 | ✅ Ditch | À CREUSER | Leader installé, 2 places prenables |
+| Nouveau marché (FR) | Rembourser ses dettes en français | fr:rembourser dettes | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Demande trop faible |
 
-**TaxBird (résidence fiscale)**
+**1000 Hours Outside**
 
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Plainte n°1 corrigée | Saisie manuelle libre, import photos | `tax residency tracker` | ❌ 30/mois | ✅ 10/10 | ✅ | À CREUSER | Demande Google quasi nulle |
-| Nouveau public | Voyageurs européens 90/180 | `schengen calculator` | ✅ 1 900 | ✅ 10/10 | ❌ | À CREUSER | Aucune app du calcul Schengen ne gagne |
-| Niche plus étroite | Jours visa | `visa days tracker` | ❌ | ✅ 10/10 | ✅ 1 app | À CREUSER | Seul iReside gagne |
-| Nouveau format | Compteur de voyage simple | `travel days tracker` | ❌ | ✅ 9/10 | ❌ | ÉCARTÉ | Demande et argent nuls |
-| Nouvelle saison | Jours à l'étranger (expatriés) | `days abroad counter` | ❌ | ✅ 10/10 | ✅ 1 app | À CREUSER | TrackingDays seul (#98, 27 avis) |
-| Nouveau marché (FR) | Calculateur Schengen FR | `fr:calculateur schengen` | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Zéro demande et zéro app qui gagne |
+| Plainte n°1 corrigée | Minuteur avec édition gratuite et achat unique | outdoor hours tracker | ✅ | ✅ 3/10 | ✅ 1000 Hours #42 | BUILD | — |
+| Nouveau format | Défis dehors pour enfants | kids outdoor challenge | ✅ | ✅ 7/10 | ✅ 1000 Hours | BUILD | — |
+| Nouvelle saison | Défi d'hiver | winter outdoor challenge | ✅ | ✅ 7/10 | ✅ (jeu Whiteout Survival) | BUILD (outil) | Faux positif : l'argent vient d'un jeu, à traiter comme À CREUSER |
+| Niche plus étroite | Chasse au trésor nature | nature scavenger hunt kids | ✅ | ✅ 8/10 | ❌ | À CREUSER | Aucune petite app gagnante, leader à 218 k avis |
+| Nouveau public | Marche en famille | family walk tracker | ✅ | ✅ 5/10 | ❌ | À CREUSER | Aucune app d'argent |
+| Nouveau marché (FR) | Temps dehors enfants | fr:temps dehors enfants | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Demande nulle |
 
-**MeAgain (suivi GLP-1)**
+**Tally: The Anything Tracker** (4 recherches sur 6 ont échoué : Apple 403 et treg épuisé, donc 2 twists seulement)
 
-| Twist (type) | L'idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
+| Twist (type) | Idée | Recherche testée | Demande | Classable | Argent | Verdict | Pourquoi pas |
 |---|---|---|---|---|---|---|---|
-| Base | Suivi GLP-1 | `glp-1 tracker` | ❌ 480/mois | ✅ 6/10 | ✅ | À CREUSER | Volume Google bas, MeAgain et Shotsy en tête |
-| Niche plus étroite | Peptides | `peptide tracker` | ✅ | ✅ 6/10 | ✅ | BUILD | — (piège : produits non approuvés, risque Apple) |
-| Nouveau marché (FR) | Suivi GLP-1 en français | `fr:suivi glp-1` | ❌ | ✅ 10/10 | ✅ Shotsy 692 avis | À CREUSER | Aucune app FR à 1 000 avis, demande non mesurée |
-| Nouveau format | Protéines | `protein tracker` | ✅ 2 900 | ✅ 4/10 | ❌ | À CREUSER | Gros acteurs seuls (MyFitnessPal #2, Cal AI #9) |
-| Nouveau public | Compléments | `supplement tracker` | ✅ | ✅ 7/10 | ✅ (Habit Tracker, générique) | BUILD | — (l'argent vient d'une app généraliste) |
-| Niche plus étroite | Testostérone | `trt tracker` | ❌ | ✅ 10/10 | ❌ | ÉCARTÉ | Aucune app qui gagne, soin sous ordonnance |
+| Plainte n°1 corrigée | Compteur achat unique, widget direct, export CSV | tally counter | ✅ | ✅ 5/10 | ✅ Tally #71 | BUILD | — |
+| Niche plus étroite | Suivi de symptômes | symptom tracker | ✅ | ✅ 4/10 | ❌ | À CREUSER | Aucune petite app gagnante, règles santé |
 
-18 twists testés : 5 BUILD, 10 À CREUSER, 3 ÉCARTÉS
-(4 autres tests lancés, non retenus : `injection tracker` À CREUSER, `weight loss tracker` ÉCARTÉ, `suivi poids` À CREUSER, `medication tracker` À CREUSER.)
+14 twists testés : 7 BUILD, 5 À CREUSER, 2 ÉCARTÉS
 
 ## 🎯 Quoi builder
-### Pari #1 : Suivi colis sans piège de paiement (déjà vu 2 fois ; nouveau : fiche TrackPack lue, 72 avis sur 87 à 1★ pour le paywall, et 2 twists BUILD inédits)
-- **L'idée** : pour les acheteurs en ligne qui attendent un colis de Chine, un suivi qui montre le résultat avant de payer, alertes et widget à 3,99 $/mois. Twist sur TrackPack : plainte n°1 corrigée + colis venus de Chine.
-- **Les 3 tests** : `china package tracker` Demande ✅ (6 apps à 1 000 avis+), Classable ✅ 6/10, Argent ✅ (Packy #58, Track Parcel #14), BUILD. `fr:suivi colis` BUILD (3/10 prenables). `package tracker widget` BUILD (5/10).
-- **Preuve d'argent** : [TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278) #4 shopping ; [Package Tracker & Track Parcel](https://apps.apple.com/us/app/package-tracker-track-parcel/id6746402409) #14 ; [Parcels Hub](https://apps.apple.com/us/app/package-tracker-parcels-hub/id1559261145) #8. Un rang n'est pas un revenu.
-- **Le trou** : sur les 87 avis de TrackPack, 75 sont à 1-2★, surtout « payer pour suivre » (~60 %, `estimation`) : « Should not have to pay to look up tracking number location. » ParcelTrack sans MAJ depuis 1 974 j. Demande « free package tracker » en hausse (1 000→1 900).
-- **Pièges** : pas de marque de transporteur ni de boutique dans le nom, les mots-clés ou l'icône (UPS, Amazon, Temu). Pas de règle santé ni enfants. Coût API de suivi tiers à chiffrer. CPC « suivi colis » 0,02 $ : argent faible en acquisition payante.
-- **Fiche App Store** : nom `Suivi Colis Gratuit : Tracker` (29) ; sous-titre `Colis Chine et monde, alertes` (29) ; mots-clés `parcel,livraison,commande,international,chine,widget,alerte,expedition,courrier,numero,suivre` (93).
-- **Pourquoi Kyle** : dev full-stack, agrégation d'API et abonnement StoreKit en quelques semaines, marché francophone moins servi.
-- **MVP** : saisie de numéro avec résultat gratuit, alertes push, widget. 3 à 4 semaines.
-- **Argent** : paywall après le premier résultat, au moment d'ajouter un 4e colis ou d'activer les alertes ; 3,99 $/mois ou 24,99 $/an (`estimation`).
-- **Acquisition** : recherches App Store. Accroche : « Voyez où est votre colis avant de payer quoi que ce soit. »
-- **Test en 48 h** : landing + capture d'écran + liste d'attente ; go si 5 % d'inscription sur 300 visites, sinon stop.
+### Pari #1 : Suivi de dettes en couple, paiements extra éditables (déjà vu 1 fois ; nouveau : fiche lue, 33 avis à 1-2★ sur 100, twist « couple » BUILD, Ditch #13)
+- **L'idée** : pour les couples américains qui remboursent des dettes communes, un plan snowball partagé, gratuit pour 3 dettes puis 29,99 $/an. Twist sur Debt Payoff Planner & Tracker : nouveau public (couple) plus plainte n°1 corrigée.
+- **Les 3 tests** : « debt payoff couples » : Demande ✅, Classable ✅ 3/10, Argent ✅ Ditch #13 finance, **BUILD**. Variante « debt snowball » : ✅, 6/10, ✅ #50 finance, BUILD.
+- **Preuve d'argent** : [Debt Payoff Planner & Tracker](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715) #50 finance (78→50) ; [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) #17 finance ; Google « debt payoff planner » 2 400/mois, CPC 14 $.
+- **Le trou** : ~30 % des 1-2★ : « Can no longer add additional payments » (fiche lue, 100 avis, litescrape) ; ~35 % paywall ou Pro non activé ; aucun des leaders ne parle de couple dans son nom.
+- **Pièges** : pas de marque dans le nom. Finance : ne pas donner de conseil personnalisé, mentionner que c'est un outil de calcul ; pas de liaison bancaire au MVP. Abonnement : prix et renouvellement affichés. Aucune licence.
+- **Fiche App Store** : nom « Debt Payoff for Two » (19) ; sous-titre « Snowball plan, shared budget » (28) ; mots-clés « snowball,avalanche,credit,card,loan,planner,couple,budget,partner,extra,payment,interest,free » (93).
+- **Pourquoi Kyle** : un SaaS de calcul avec comptes partagés, c'est son terrain ; pas de voix, pas de matériel.
+- **MVP** : dettes et budget, plan snowball/avalanche avec paiements extra éditables, plan partagé à deux par code. 4 à 6 semaines.
+- **Argent** : paywall après la 3e dette ou à l'invitation du partenaire ; 29,99 $/an, 4,99 $/mois.
+- **Acquisition** : recherche App Store plus SEO ; accroche : « Vous payez deux fois trop d'intérêts parce que vos plans sont séparés ».
+- **Test en 48 h** : landing avec liste d'attente plus post r/personalfinance et r/DaveRamsey ; go si 5 % de conversion e-mail sur 300 visites.
 
-### Pari #2 : Compteur de jours de résidence, saisie libre (nouveau)
-- **L'idée** : pour les télétravailleurs américains multi-états, un compteur qui importe photos et calendrier et se corrige à la main, 29,99 $/an. Twist sur TaxBird : plainte n°1 corrigée (suivi qui rate des jours).
-- **Les 3 tests** : `tax residency tracker` Demande ❌ (30/mois), Classable ✅ 10/10, Argent ✅ (iReside #57, TaxBird #48, Domicile365 #75, Bounded #59), À CREUSER.
-- **Preuve d'argent** : [iReside](https://apps.apple.com/us/app/ireside-tax-residency-tracker/id6752501722) #57 voyage (122 avis) ; [TaxBird](https://apps.apple.com/us/app/taxbird-residency-tracker/id1238166926) #48 utilitaires (248 avis).
-- **Le trou** : 38 des 67 avis sont à 1-2★ ; ~55 % parlent de la localisation manquée : « Almost daily I am alerted to manually add my location. » (source : fiche lue).
-- **Pièges** : pas de conseil fiscal (règle Apple finance, formulations « aide à documenter »). Localisation en arrière-plan : justification de confidentialité exigée. Aucune marque. Demande Google quasi nulle : risque n°1.
-- **Fiche App Store** : nom `Tax Residency Day Counter` (25) ; sous-titre `State days, edit anytime` (24) ; mots-clés `nomad,remote,audit,domicile,visa,location,log,calendar,photos,travel,irs,state,country` (82).
-- **Pourquoi Kyle** : produit à compte simple, facile à vendre en B2B (comptables), pas de voix.
-- **MVP** : import photos et calendrier, édition manuelle, export PDF. 6 à 8 semaines.
-- **Argent** : paywall à l'export PDF, 29,99 $/an.
-- **Acquisition** : SEO et posts Reddit expatriés. Accroche : « Le fisc demande vos jours. Les avez-vous ? »
-- **Test en 48 h** : landing et 2 posts Reddit ; go si 30 inscriptions, sinon stop.
+### Pari #2 : Minuteur de temps dehors en famille, achat unique (nouveau) — preuve faible
+- **L'idée** : pour les parents qui suivent les heures dehors de leurs enfants, un minuteur avec correction gratuite et défis, 14,99 $ en achat unique. Twist sur 1000 Hours Outside : plainte n°1 corrigée.
+- **Les 3 tests** : « outdoor hours tracker » : ✅, 3/10, ✅ 1000 Hours #42 lifestyle, **BUILD**. « kids outdoor challenge » : ✅, 7/10, ✅, BUILD.
+- **Preuve d'argent** : [1000 Hours Outside](https://apps.apple.com/us/app/1000-hours-outside/id1568551599) #42 lifestyle (nouveau), 7 923 avis. **Seule app vérifiée** : aucune seconde app de ce besoin dans le top grossing, donc preuve faible.
+- **Le trou** : ~50 % des 1-2★ : tout payant, même l'édition (fiche lue, 100 avis) ; « I'd pay a one time fee ».
+- **Pièges** : « 1000 Hours Outside » est une marque, ne pas l'employer (nom, sous-titre, mots-clés, icône). Enfants : catégorie Kids interdite de pub tierce et d'analytique ; viser les parents. Concurrent Outlog (0 avis, sortie 2026-10-16). Demande de pointe en janvier, saisonnière.
+- **Fiche App Store** : nom « Outdoor Hours: Family Log » (25) ; sous-titre « Kids outside time tracker » (25) ; mots-clés « kids,challenge,nature,timer,journal,yearly,goal,walk,play,badges,screen,time,tracker » (84).
+- **Pourquoi Kyle** : deux semaines de dev, vendable seul.
+- **MVP** : minuteur en arrière-plan, édition libre, objectif annuel et badges. 2 semaines.
+- **Argent** : achat unique 14,99 $ après 7 jours ; version famille optionnelle.
+- **Acquisition** : groupes Facebook et Instagram de parents ; accroche : « Oublié d'arrêter le minuteur ? Corrigez sans payer ».
+- **Test en 48 h** : post r/homeschool et groupes de parents ; go si 100 inscriptions sur liste d'attente.
 
-### Pari #3 : Suivi GLP-1 en français (nouveau)
-- **L'idée** : pour les personnes sous traitement GLP-1 en France, carnet de doses, poids et protéines en français, 29,99 $/an. Twist sur MeAgain : nouveau marché (FR).
-- **Les 3 tests** : `fr:suivi glp-1` Demande ❌ (0 app à 1 000 avis+), Classable ✅ 10/10, Argent ✅ (Shotsy FR #71, 692 avis), À CREUSER. Demande US « glp-1 tracker » 480/mois, CPC 4,06 $.
-- **Preuve d'argent** : [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) #37 ; [Shotsy](https://apps.apple.com/us/app/shotsy-glp-1-tracker/id6499510249) #71, 100 k abonnés déclarés.
-- **Le trou** : pas de vraie app FR à 1 000 avis. Côté plaintes, 2 avis sur 200 sont à 1-2★ : le trou est l'absence de langue, pas la qualité.
-- **Pièges** : aucun nom de médicament (Ozempic, Mounjaro, Wegovy, Zepbound) dans le nom ni les mots-clés ; pas de conseil de dose (règle Apple santé) ; données de santé RGPD.
-- **Fiche App Store** : nom `Suivi GLP-1 : Doses et Poids` (28) ; sous-titre `Injections, protéines, rappels` (30) ; mots-clés `semaine,stylo,journal,eau,effets,secondaires,hydratation,traitement,perte,minceur` (81).
-- **Pourquoi Kyle** : francophone, suivi de données simple, pas de matériel.
-- **MVP** : carnet de doses et rappels, poids et protéines, courbe partageable. 5 à 6 semaines.
-- **Argent** : paywall après la première courbe de poids, 29,99 $/an.
-- **Acquisition** : Reddit et groupes FR. Accroche : « Votre carnet GLP-1, en français, sans compte. »
-- **Test en 48 h** : landing et post dans un groupe FR ; go si 40 inscriptions, sinon stop.
+### Pari #3 : Compteur tap en achat unique, widget direct (nouveau) — preuve faible
+- **L'idée** : pour qui compte des habitudes ou des gestes, un compteur qui s'incrémente depuis le widget sans ouvrir l'app, 9,99 $ en achat unique. Twist sur Tally : plainte n°1 corrigée.
+- **Les 3 tests** : « tally counter » : ✅ 6 apps, ✅ 5/10, ✅ Tally #71 productivity, **BUILD**. Autres recherches du twist : échec Apple 403.
+- **Preuve d'argent** : [Tally](https://apps.apple.com/us/app/tally-the-anything-tracker/id1090990601) #71 productivity ; Pixa #58 ; HabitKit 28 K$ MRR déc. 2025 (déclaré, non vérifié).
+- **Le trou** : ~30 % des 1-2★ : achat unique devenu abonnement ; widget et Watch cassés (fiche lue, 100 avis) ; CPC faible (0,5 $).
+- **Pièges** : « Tally » est un nom d'app existant, ne pas l'utiliser. Pas de donnée de santé au MVP. Aucune licence.
+- **Fiche App Store** : nom « TapCount: Counter & Widget » (26) ; sous-titre « Tally counter, no subscription » (30) ; mots-clés « click,clicker,habit,tracker,score,lap,people,export,csv,watch,daily,number,one-time » (83).
+- **Pourquoi Kyle** : petit produit natif, sortie rapide, sans voix.
+- **MVP** : compteurs, widget d'incrément direct, export CSV. 3 semaines.
+- **Argent** : paywall à la 4e compteur, 9,99 $ unique.
+- **Acquisition** : App Store ; accroche : « Payé une fois, compté pour toujours ».
+- **Test en 48 h** : page et 3 vidéos TikTok ; go si 200 vues qualifiées et 20 inscriptions.
 
-**Mon pari : #1 — Suivi colis sans piège de paiement**, seul pari BUILD, avec la preuve d'argent la plus claire et un trou compté (75 avis sur 87 à 1-2★). Kyle décide.
+**Mon pari : #1 — Suivi de dettes en couple** : seul pari avec plusieurs apps payantes vérifiées, CPC à 14 $ et 3 tests au vert.
 
 ## 🧮 Scorecard des paris
-| Rang | Pari | Verdict | 📊 Marché 20 % | ⚙️ Complexité 15 % | ⏱️ Délai 15 % | 🏟️ Concurrence 15 % | 💰 Revenu 20 % | 🧑‍💻 Fit Kyle 15 % | **Score** | 3 traits |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | #1 Suivi colis sans piège | BUILD | 6 | 7 | 8 | 3 | 6 | 8 | **6,3** | 1 (émotion) |
-| 2 | #3 Suivi GLP-1 en français | À CREUSER | 6 | 7 | 7 | 5 | 6 | 6 | **6,2** | 1 (émotion) |
-| 3 | #2 Compteur de jours de résidence | À CREUSER | 4 | 6 | 6 | 8 | 4 | 7 | **5,7** | 1 (émotion) |
+| Pari | 📊 Marché (20 %) | ⚙️ Complexité inv. (15 %) | ⏱️ TTM (15 %) | 🏟️ Concurrence inv. (15 %) | 💰 Revenu (20 %) | 🧑‍💻 Fit Kyle (15 %) | Score | 3 traits | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| #1 Dettes en couple | 7 | 7 | 7 | 5 | 7 | 8 | **6,9** | 1/3 | BUILD |
+| #2 Temps dehors en famille | 4 | 9 | 9 | 7 | 4 | 8 | **6,6** | 3/3 | BUILD (preuve faible) |
+| #3 Compteur tap | 5 | 9 | 9 | 5 | 4 | 7 | **6,3** | 1/3 | BUILD (preuve faible) |
 
-Le classement suit le verdict d'abord (BUILD avant À CREUSER), puis le score. Le numéro des paris suit l'ordre d'écriture : #3 devance #2 au score. Concurrence du #1 : 3/10, car 1 à 6 places prenables selon la recherche, mais des leaders à 523 k avis. Marché du #2 : demande Google de 30/mois, l'argent vient de 4 petites apps. Aucun des trois n'a le trait « résultat visible en secondes » ni « distribution intégrée », `estimation`.
+Concurrence #1 : 4/10 places prenables sur « debt payoff », 3/10 sur « couples ». Scores honnêtes : #2 et #3 reposent sur une seule app payante vérifiée.
 
-## 💰 Unit Economics — Pari #1 : Suivi colis sans piège de paiement
-Tout est `estimation` : aucune source directe ne donne les revenus d'un tracker de colis. Comparables : TrackPack, Packy, Track Parcel (rangs top grossing shopping et business), pkge Mobile. Sources à croiser : Appfigures, Sensor Tower, SimilarWeb.
+## 💰 Unit Economics — Pari #1 : Suivi de dettes en couple
+Toutes les valeurs sont des `estimation` à partir des comparables (Debt Payoff Planner, Ditch), sans source directe de revenu.
 
 | Indicateur | Estimation |
 |---|---|
-| Utilisateurs payants (an 1) | 1 500 |
-| ARPU | 20 $/an |
-| ARR | 30 k$ (objectif an 1) |
-| CAC | 2 à 4 $ (ASO, sans pub payée) |
-| LTV | ~30 $ (durée moyenne 18 mois à 1,7 $/mois net) |
-| LTV/CAC | 8 à 15 |
-| Payback | moins de 2 mois |
-| Burn | ~300 $/mois (API de suivi, compte développeur, hébergement) |
-| Runway | illimité si Kyle y consacre du temps libre |
-| Rev/Employee | 30 k$ (1 personne) |
-| Rule of 40 | non applicable (produit sans historique) |
+| Users actifs (an 1) | 15 000 téléchargements, 3 000 actifs |
+| Conversion payante | 4 % → 600 abonnés |
+| ARPU | 22 $/an net Apple (30 $ brut moins commission 15-30 %) |
+| ARR (an 1) | ~13 000 $ |
+| CAC | 6 $ (App Store + contenus) |
+| LTV | 40 $ (rétention ~ 2 ans) |
+| LTV/CAC | ~6,7 |
+| Payback | ~3 mois |
+| Burn | ~300 $/mois (outils, Apple Developer) |
+| Runway | illimité en solo, coût d'opportunité seul |
+| Rev/Employee | ~13 000 $ (1 personne) |
+| Rule of 40 | > 40 si croissance forte, non significatif au départ |
 
-Verdict santé : 🟡. L'économie unitaire tient si le suivi est obtenu à faible coût, mais le churn des apps utilitaires à usage ponctuel est fort (un colis se suit quelques jours). Risque central : la rétention, pas le coût d'acquisition.
+Verdict santé : 🟡 marché solide et CPC de 14 $, mais revenu an 1 modeste. Sources à vérifier : Crunchbase, Tracxn, SimilarWeb, LinkedIn n'ont pas été consultés.
 
 ## 🔭 Radar — 15 apps
+Revenus déclarés au radar : 0 de ce run (X en erreur, Reddit vide) ; HabitKit (28 K$ MRR, déc. 2025, déclaré, non vérifié) sert de repère.
+
 | App | Signal | Âge | Ce qu'elle vend | Piste |
 |---|---|---|---|---|
-| [TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278) | #4 shopping, 2 267 avis, 3,8★ | 197 j | Suivi de colis, essai 3 j puis 29,99 $ (avis) | 72 des 87 avis à 1★ : paywall avant tout suivi |
-| [Package Tracker & Track Parcel](https://apps.apple.com/us/app/package-tracker-track-parcel/id6746402409) | #14 shopping, 1 071 avis | 555 j | Suivi de colis, abonnement | Version FR présente (#14 shopping FR) |
-| [Packy](https://apps.apple.com/us/app/package-tracker-packy/id6737194931) | #58 business, 801 avis, 3,9★ | 794 j | Suivi de colis | Prenable sur « china package tracker » |
-| [My Package Delivery Tracker](https://apps.apple.com/us/app/my-package-delivery-tracker/id6447516226) | #3 shopping, 12 204 avis | 1 248 j | Suivi de colis, 9,99 $/sem (avis) | Avis 1★ sur le prix hebdo |
-| [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) | #37 santé, 44 833 avis, 4,8★ | 629 j | Suivi GLP-1 + compagnon IA, 39,99 $/an (estimation) | Quasi aucune plainte : trou faible |
-| [Shotsy](https://apps.apple.com/us/app/shotsy-glp-1-tracker/id6499510249) | #71 santé, 36 501 avis ; 100 k abonnés déclarés | 946 j | Suivi de doses GLP-1 | Version FR : 692 avis |
-| [TaxBird](https://apps.apple.com/us/app/taxbird-residency-tracker/id1238166926) | #48 utilitaires, 248 avis, 3,9★ | 3 359 j | Décompte de jours par état (4,99 $/mois, 39,99 $/an) | Le suivi GPS rate des jours |
-| [iReside](https://apps.apple.com/us/app/ireside-tax-residency-tracker/id6752501722) | #57 voyage, 122 avis | 361 j | Résidence fiscale multi-pays | — |
-| [Anyday Studios](https://apps.apple.com/us/app/anyday-studios/id6798256955) | #23 santé, 170 avis, 3,8★ | récent | Non identifié | Preuve faible |
-| [Offload AI](https://apps.apple.com/us/app/offload-ai/id6790490668) | #10 shopping, 596 avis | récent | Revente d'objets assistée par IA | Niche revente |
-| [Card Ladder](https://apps.apple.com/us/app/card-ladder/id1541535971) | #6 sports, 13 691 avis, 4,9★ | — | Valeurs de cartes de collection | Attention marques de ligues |
-| GHIN: Handicap Index & GPS | #26 sports, 20 959 avis ; 42→26 en 9 j | — | Handicap de golf | Demande saisonnière en baisse |
-| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | #26 productivité, 22 909 avis | — | Dictée vocale (vocal) | Hors cible |
-| Peptide IQ | 14 k$ MRR déclaré (déc. 2026) | — | Routine de peptides | Risque Apple santé |
-| Personal Best | 5 k$ MRR déclaré (sept. 2026) | — | App iOS solo | Preuve ancienne |
+| [Debt Payoff Planner & Tracker](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715) | #50 finance (78→50) | 11 ans | Plan de remboursement, Pro 24-36 $/an | Paiements extra non éditables, 33 % de 1-2★ |
+| [Ditch](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208) | #17 finance | 3 ans | Remboursement de dettes | Leader sur « debt payoff » |
+| [1000 Hours Outside](https://apps.apple.com/us/app/1000-hours-outside/id1568551599) | #42 lifestyle (nouveau) | 5,6 ans | Minuteur de temps dehors, 4,99 $/mois | Tout est payant, même l'édition |
+| [Tally: The Anything Tracker](https://apps.apple.com/us/app/tally-the-anything-tracker/id1090990601) | #71 productivity (nouveau) | 10,7 ans | Compteur d'habitudes, ~30 $/an | Abonnement imposé aux anciens acheteurs |
+| [Pixa - Year in Pixels](https://www.pixaapp.com/) | #58 productivity (nouveau) | ? | Journal d'humeur en pixels | Recherche « year in pixels » en hausse (590) |
+| [BitePal](https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917) | #12 health (38→12) | 2 ans | Calories par photo | Marché saturé |
+| [NurseMind](https://apps.apple.com/us/app/nursemind-ai-nursing-guide/id6767489231) | #12 medical (34→12) | < 1 an | Guide infirmier IA | Jeune, 58 avis, règles santé |
+| [Settlemate](https://apps.apple.com/us/app/settlemate-claim-savings/id6737785495) | #16 finance | 2 ans | Réclamer des indemnités | Demande « settlement claim » 140→480 |
+| [TaxBird](https://apps.apple.com/us/app/taxbird-residency-tracker/id1238166926) | #25 utilities (48→25), 3,9★ | 9 ans | Jours de résidence fiscale | Déjà proposé en rapport précédent |
+| Curio - Antique Identifier (lien non trouvé) | #41 reference (57→41) | ? | Identifier des antiquités | Marque d'abord, demande 1 900 en baisse |
+| [Heyyyy: Stories that text back](https://apps.apple.com/us/app/heyyyy-stories-that-text-back/id6761748236) | #34 entertainment | < 1 an | Histoires par SMS fictifs | Demande Google nulle, jeu de rôle IA |
+| [Translator AI: Live & Instant](https://apps.apple.com/us/app/translator-ai-live-instant/id6820426162) | #68 reference (nouveau), 26 j | 26 j | Traducteur vocal (vocal) | « live translator » 27 100/mois |
+| [Plaud](https://apps.apple.com/us/app/plaud-ai-work-companion/id6450364080) | #29 productivity (42→29) | 3 ans | Notes d'appels (vocal) | Matériel requis, exclu |
+| [Wispr Flow](https://apps.apple.com/us/app/wispr-flow/id6497229487) | #30 productivity | 2 ans | Dictée vocale (vocal) | Grand acteur |
+| [Silbo](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031) | #36 education (79→36), 3,4★ | 23 j | Widgets de langue | Jeune, 12 avis, note basse |
 
-Catégories : shopping, santé, utilitaires, voyage, sports, productivité. Une seule app vocale.
+Catégories couvertes : finance, lifestyle, productivity, health, medical, utilities, reference, entertainment, education. 3 apps vocales au plus. Lien Curio : page non vérifiée (id inconnu), à rechercher par nom.
 
 ## 💸 Apps qui font du cash
-**Revenus déclarés** (déclaré, non vérifié ; le collecteur X a échoué, donc sources web)
-- Peptide IQ (tracker de routine peptides, solo) : 14 k$ MRR, déc. 2026, liste [Provenstartups](https://provenstartups.com/blog/app-idea-check/do-indie-subscription-apps-make-money).
-- Shotsy (GLP-1) : 100 000 abonnés payants, 1 M téléchargements, 0 pub, selon l'interview du fondateur [Global Talent Co.](https://globaltalent.co/episode/1-million-downloads-zero-ad-spend-aja-beckett-on-building-the-1-glp1-app-from-a-reddit-post/). Les 200-390 k$/mois circulant sont des `estimation` de tiers.
-- Personal Best (app iOS solo) : 5 k$ MRR, article de sept. 2026 (date ancienne) [source](https://www.indiehackers.com/post/tech/building-a-5k-mrr-app-while-freelancing-to-keep-the-lights-on-JhX6p14De0nagI0j1Xg1).
-- MeAgain : 100-530 k$/mois selon des trackers tiers, `estimation` très dispersée, rien de déclaré.
+**Revenus déclarés** (`déclaré, non vérifié`, aucun n'est de décembre 2026 : X en erreur, Reddit vide)
+- HabitKit (tracker d'habitudes iOS) : 28 K$ MRR, 25 100 abonnés payants, déc. 2025 — [Weekly Indie Log #51](https://sebastianroehl.substack.com/p/weekly-indie-log-51)
+- Habit Pixel : 840 $ MRR, déc. 2025 — [Indie Hackers](https://www.indiehackers.com/post/from-0-to-1k-mrr-in-8-months-bootstrapping-habit-pixel-as-a-solo-dev-53d8687d15)
+- Personal Best : environ 5 K$ MRR, 2026 — [Indie Hackers](https://www.indiehackers.com/post/tech/building-a-5k-mrr-app-while-freelancing-to-keep-the-lights-on-JhX6p14De0nagI0j1Xg1)
+- Pika : 1 200 $ MRR, non daté — [Substack](https://thelifeofrishi.substack.com/p/1200-mrr-spider-verse-and-cool-animations)
 
-**App Store US, top grossing, moins de 100k avis (un rang n'est pas un revenu)**
-- #4 shopping [TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278) : 2 267 avis, suivi de colis, abonnement.
-- #8 shopping [Package Tracker: Parcels Hub](https://apps.apple.com/us/app/package-tracker-parcels-hub/id1559261145) : 1 359 avis, 3,5★, suivi de colis.
-- #14 shopping [Package Tracker & Track Parcel](https://apps.apple.com/us/app/package-tracker-track-parcel/id6746402409) : 1 071 avis, suivi de colis.
-- #10 shopping [Offload AI](https://apps.apple.com/us/app/offload-ai/id6790490668) : 596 avis, revente assistée (29→10 en 9 j).
-- #9 shopping [Scavenger: Penny Deal Finder](https://apps.apple.com/us/app/scavenger-penny-deal-finder/id6804930165) : 842 avis, alertes d'articles soldés en magasin.
-- #23 santé [Anyday Studios](https://apps.apple.com/us/app/anyday-studios/id6798256955) : 170 avis, 3,8★, nouveau→23 ; offre non identifiée.
-- #37 santé [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) : 44 833 avis, suivi GLP-1 (72→37 en 7 j).
-- #48 utilitaires [TaxBird](https://apps.apple.com/us/app/taxbird-residency-tracker/id1238166926) : 248 avis, décompte de jours de résidence fiscale (nouveau→48).
+**App Store US, top grossing, moins de 100k avis** (un rang n'est pas un revenu)
+- #13 finance (24 déc.) Ditch: Pay Off Debt Faster, 6 093 avis, dette [lien](https://apps.apple.com/us/app/ditch-pay-off-debt-faster/id6466198208)
+- #50 finance Debt Payoff Planner & Tracker (78→50), 7 487 avis, plan de remboursement [lien](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715)
+- #42 lifestyle 1000 Hours Outside (nouveau), 7 923 avis, minuteur de temps dehors en famille [lien](https://apps.apple.com/us/app/1000-hours-outside/id1568551599)
+- #71 productivity Tally: The Anything Tracker (nouveau), 4 119 avis, compteur d'habitudes [lien](https://apps.apple.com/us/app/tally-the-anything-tracker/id1090990601)
+- #12 medical NurseMind: AI Nursing Guide (34→12), 58 avis, guide infirmier IA [lien](https://apps.apple.com/us/app/nursemind-ai-nursing-guide/id6767489231)
+- #16 finance Settlemate (76 390 avis) et #20 Collect - Settlement Finder (7 311 avis) : réclamation d'indemnités collectives [lien](https://apps.apple.com/us/app/collect-settlement-finder/id6752740187)
+- #10 lifestyle Enjoy - AI Town (nouveau, 91 932 avis), ville IA [lien](https://apps.apple.com/us/app/enjoy-ai-town/id6468901311)
+- #25 utilities TaxBird - Residency Tracker (48→25, 248 avis, 3,9★), compteur de jours de résidence fiscale [lien](https://apps.apple.com/us/app/taxbird-residency-tracker/id1238166926)
 
-**Jeunes apps qui gagnent déjà** (moins de 365 j) : TrackPack (197 j, #4 shopping) ; [YellowTagFinder](https://apps.apple.com/us/app/yellowtagfinder/id6839189979) (36 j, #64, 2 avis) ; ShopYourSeason (86 j, #46, 7 avis) ; Reliqe (230 j, #91) ; NotiFi (192 j, #89) ; Color Match: Shop Your Palette (498 j, #69).
-**Places à prendre** (leaders sans MAJ depuis plus de 180 j, même hors top grossing) : ParcelTrack (MAJ il y a 1 974 j, 12 245 avis) et OneTracker (2 110 j, 1 154 avis) sur « china package tracker ».
+**Jeunes apps qui gagnent déjà** (moins de 365 jours)
+- #12 medical NurseMind (58 avis) : guide infirmier IA, très jeune.
+- #43 medical MSK Sono (206 j, 27 avis) : guide d'échographie musculo-squelettique.
+- #38 medical Eko Vet+ (248 j, 22 avis, MAJ il y a 66 j) : dérivé du stéthoscope Eko.
+- #36 education Silbo (23 j, 12 avis, 3,4★) : widgets de langue.
+- #68 reference Translator AI: Live & Instant (26 j, 0 avis) : traducteur IA.
+- #80 finance Act60Ready (144 j, 0 avis) : conformité fiscale Porto Rico.
+- #98 utilities AI Security (183 j, 46 avis) ; #78 entertainment GemShorts (128 j, 11 avis, 1,7★).
+- Places à prendre (sans MAJ > 180 j) : « Hours - Tracker & Time Clock » (MAJ il y a 2 227 j, 16 306 avis) et « Debt Snowball - Payoff Planner » (1 350 j), d'après les tests de recherche.
 
-## 🔬 App creusée #1 : Package Tracker – TrackPack (shopping)
-1. **Identification** : [TrackPack](https://apps.apple.com/us/app/package-tracker-trackpack/id6762376278), EpicScale Inc, sortie App Store 2026-06-17 (197 j), dernière MAJ 2026-12-14. Shopping, #4 top grossing US, 2 267 avis, 3,77★. Fondateurs non trouvés.
-2. **Proposition de valeur** : un endroit pour suivre tous ses colis, tous transporteurs. Cible : acheteurs en ligne (Etsy, colis venus de Chine). Prix : essai 3 jours puis 29,99 $ facturé (avis) ; d'autres avis du même secteur citent 9,99 $/semaine.
-3. **Les 3 décisions qui font l'argent** : onboarding = entrer son numéro de suivi d'abord ; paywall = au moment où l'utilisateur veut voir où est son colis, forte anxiété (avis : « chaque clic sur Suivre rouvre le paywall ») ; retour = alertes de livraison (estimation).
-4. **Test des 3 traits** : émotion pour une action ✅ (l'angoisse du colis pousse à payer) ; résultat visible en secondes ❌ (le résultat est derrière le paywall) ; distribution intégrée ❌ (aucun partage, liens de suivi des vendeurs qui pointent vers l'app d'après les avis).
-5. **Ce qui manque** : 87 avis US lus (source apple), 75 à 1-2★. Thèmes sur les 30 pires affichés : payer pour suivre (~60 %, `estimation` de comptage), abonnement prélevé ou impossible à annuler (~20 %), colis jamais arrivé ou carte fausse (~20 %). « Should not have to pay to look up tracking number location. » « Not free : paywall, X, paywall again. » MAJ il y a 17 j : pas de péremption.
-6. **Acquisition** : `pubs Meta non trouvées` (page candidate « Package Tracker App - Parcel », 0 pub, non confirmée). Canal probable : liens de suivi des vendeurs (plusieurs avis parlent d'Etsy/Chine) et recherches App Store.
-7. **Stack technique** (`estimation`) : app native iOS, agrégation de transporteurs via une API de suivi tierce (type 17TRACK / AfterShip), abonnement StoreKit.
-8. **Réplication** : complexité 4/10, verticaux adjacents : suivi de courrier, de commandes personnalisées. Niche : 6/10 places prenables sur « china package tracker » (Packy 801 avis, ParcelTrack sans MAJ depuis 1 974 j, OneTracker 2 110 j). Angle Kyle : résultat gratuit d'abord, paiement pour alertes et widgets, version FR. Dev : 3 à 4 semaines.
+## 🔬 App creusée #1 : Debt Payoff Planner & Tracker
+1. **Identification** : [Debt Payoff Planner & Tracker](https://apps.apple.com/us/app/debt-payoff-planner-tracker/id1009323715), OxbowSoft LLC, sortie App Store 2015-11-04, MAJ 2026-12-17, finance, 4,74★ sur 7 487 notes, #50 finance (78→50 en 9 j). Site : debtpayoffplanner.com (iPhone, Android, web).
+2. **Valeur** : le problème est de savoir dans quel ordre rembourser ses dettes. Elle propose snowball ou avalanche à partir d'un budget mensuel. Gratuit avec abonnement : 8,99 $/mois ou 35,99 $/an (fiche australienne), 24 $/an cité dans les avis.
+3. **Les 3 décisions** (estimation, appuyée sur avis et fiche) : onboarding par saisie de ses dettes puis du budget ; paywall dès qu'on ajoute plus de quelques dettes ou édite un prêt (« Can't add a new school loan without paying for pro ») ; retour par le suivi mensuel des paiements, justement mal fait.
+4. **3 traits** : ❌ émotion : rassure, mais pas d'action unique ; ✅ résultat visible : date de fin de dette en quelques secondes ; ❌ distribution : aucun partage ni code.
+5. **Ce qui manque** (100 avis US, source litescrape ; 33 de 1-2★) : ~35 % : paywall et Pro non activé après paiement (« I paid twice... still free member ») ; ~30 % : impossible d'ajouter un paiement extra ou de modifier (« Can no longer add additional payments ») ; ~25 % : bugs, app qui ne s'ouvre plus, données effacées. MAJ il y a 15 j, donc pas abandonnée. Parts estimées sur les 30 avis affichés.
+6. **Acquisition** : pubs Meta non trouvées (aucune page sûre). Canal probable : recherche App Store et SEO (« debt payoff planner » 2 400/mois, CPC 14 $).
+7. **Stack** : estimation : app native iOS + web, moteur d'amortissement, achats intégrés.
+8. **Réplication** : complexité 4/10. Verticaux : dettes étudiantes, dettes en couple. Niche : Ditch domine « debt payoff », mais les tests donnent 4/10 places prenables et 6/10 sur « debt snowball ». Angle Kyle : moteur de calcul plus fiable, paiements extra éditables, plan en couple. Temps : 4 à 6 semaines.
 
-## 🔬 App creusée #2 : TaxBird – Residency Tracker (utilities)
-1. **Identification** : [TaxBird](https://apps.apple.com/us/app/taxbird-residency-tracker/id1238166926), ware2now, sortie 2017-10-20 (3 359 j), MAJ 2026-11-11 (50 j). Utilitaires, #48 top grossing US (nouveau→48), 248 avis, 3,92★. Site [taxbird.com](https://www.taxbird.com/).
-2. **Proposition de valeur** : suivi de position en arrière-plan pour compter les jours par état ou pays et prouver sa résidence fiscale lors d'un audit. Cible : télétravailleurs multi-états, nomades. Prix : 4,99 $/mois ou 39,99 $/an ([Google Play](https://play.google.com/store/apps/details?id=com.ware2now.taxbird&hl=en_US)).
-3. **Les 3 décisions qui font l'argent** : onboarding = essai gratuit puis achat (avis : « j'ai acheté après l'essai, ça n'a plus marché ») ; paywall = après l'essai, quand la peur de l'audit est déjà là ; retour = alertes de seuil et registre de l'année (`estimation`).
-4. **Test des 3 traits** : émotion ✅ (peur du fisc) ; résultat visible en secondes ❌ (le compte se constate en fin d'année) ; distribution intégrée ❌ (aucune).
-5. **Ce qui manque** : 67 avis US lus (source apple), 38 à 1-2★. Thèmes : localisation manquée, alertes « ajoutez votre position » (~55 %), plantages et gels (~25 %), support muet ou abonnement mal pris en compte (~20 %) (`estimation` de comptage). « Almost daily I am alerted to manually add my location. » « App does not let you make manual entries. » Pas de MAJ depuis 50 j : pas de péremption.
-6. **Acquisition** : `pubs Meta non trouvées`. Canaux : guides comparatifs SEO ([iReside](https://www.ireside.ai/post/what-is-the-best-app-for-tracking-residency-for-tax-purposes), [residencesafe](https://residencesafe.com/learn/tax-residency-tracker-apps-compared)).
-7. **Stack** (`estimation`) : iOS natif, localisation en arrière-plan, géocodage, backend léger, export PDF.
-8. **Réplication** : complexité 6/10 (fiabilité de la localisation sous iOS). Niche : 10/10 places prenables sur « tax residency tracker », mais demande Google de 30 recherches/mois et CPC à 0 $. Quatre petites apps sont pourtant au top grossing (iReside #57 voyage, TaxBird #48, Domicile365 #75 finance, Bounded #59 voyage). Angle : import depuis Apple Photos et calendrier, édition manuelle libre. Dev : 6 à 8 semaines.
+## 🔬 App creusée #2 : 1000 Hours Outside
+1. **Identification** : [1000 Hours Outside](https://apps.apple.com/us/app/1000-hours-outside/id1568551599), Team Yurich LLC, sortie 2021-05-31, MAJ 2026-11-27, lifestyle, 4,77★ sur 7 923 notes, #42 lifestyle (nouveau dans le top 100). Mouvement porté par une campagne « 1000 hours » relayée sur Instagram (d'après les avis).
+2. **Valeur** : chronométrer le temps dehors de la famille pour atteindre 1 000 heures dans l'année. Gratuit : minuteur seul. Membre (4,99 $/mois, ~40 $/an selon avis) : journal, photos, profils famille, badges, amis, carte.
+3. **Les 3 décisions** : onboarding par le minuteur (estimation) ; paywall dès qu'on veut corriger un temps oublié (« can't even edit my time ») ; retour par l'objectif annuel de 1 000 heures et les badges.
+4. **3 traits** : ✅ émotion : faire de son enfant un grand dehors ; ✅ résultat visible : compteur d'heures immédiat ; ✅ distribution : mouvement annuel relayé sur Instagram.
+5. **Ce qui manque** (100 avis US, source litescrape ; 36 de 1-2★) : ~50 % : tout est payant, même l'édition (« Everything else, even editing your time, costs $4.99/month ») ; ~20 % : minuteur qui s'arrête, bugs ; ~10 % : popup d'avis permanent (« Stop asking me to rate ») ; ~15 % : réactions à l'orientation politique des fondateurs. Plusieurs réclament un achat unique (« I'd pay a one time fee »). Parts estimées sur les 30 avis affichés.
+6. **Acquisition** : pubs Meta non trouvées (page « 1000 Hours Outside (Cause) » écartée). Canal : mouvement social, campagne de début d'année, demande Google 3 600/mois (pic 14 800 en janvier).
+7. **Stack** : estimation : app iOS, minuteur en arrière-plan, abonnement.
+8. **Réplication** : complexité 2/10. Niche : « outdoor hours tracker » 3/10 prenables, « kids outdoor challenge » 7/10 prenables. Piège : « 1000 Hours Outside » est une marque. Angle Kyle : achat unique, édition gratuite, sans politique. Temps : 2 semaines.
 
-## 🔬 App creusée #3 : MeAgain – GLP-1 Tracker (santé)
-1. **Identification** : [MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534), Dots Future Technologies, sortie 2025-04-11 (629 j), MAJ 2026-12-09 (22 j). Santé, #37 top grossing US (72→37 en 7 j), 44 833 avis, 4,79★. Revenu : 100-530 k$/mois, `estimation` de sites tiers ([Appfigures et autres](https://app.appfigures.com/reports/app-profile/ua_GKpS4s?dates=last-month)), rien de déclaré.
-2. **Proposition de valeur** : suivi de doses GLP-1 (piqûres et pilules), poids, protéines, eau, effets secondaires, avec un compagnon IA (Capy). Cible : personnes sous GLP-1. Prix : 39,99 $/an et 14,99 $/sem selon [Appllama](https://appllama.io/apps/6744178534/meagain-glp-1-tracker-app), sources contradictoires.
-3. **Les 3 décisions** : onboarding = longue série d'écrans avec infos personnelles (avis 1★ : « impossible d'utiliser sans s'abonner après les écrans ») ; paywall = après l'onboarding, avant le premier usage (`estimation`, ce qu'indique le 1★) ; retour = rappels de jour d'injection et suivi protéines/eau.
-4. **3 traits** : émotion ✅ (perte de poids, suivi du traitement) ; résultat en secondes ❌ (courbe de poids sur semaines) ; distribution intégrée ❌ (communauté dans l'app, pas de partage vu).
-5. **Ce qui manque** : 200 avis US lus (source apple), seulement 2 à 1-2★ (1 %) : « Can't use anything without subscribing » (paywall), « Not Vegan Friendly » (icône poulet). Autres demandes en 4★ : rappels plus nombreux, repas répétés plus simples. Trou faible côté plaintes : **preuve de trou faible**.
-6. **Acquisition** : `pubs Meta non trouvées` (pages écartées : Mingo, Nuvo, Holt, concurrents). Canaux : ASO, communauté, Reddit ; Shotsy est parti d'un post Reddit, 0 pub ([interview](https://globaltalent.co/episode/1-million-downloads-zero-ad-spend-aja-beckett-on-building-the-1-glp1-app-from-a-reddit-post/)).
-7. **Stack** (`estimation`) : iOS natif, HealthKit, LLM pour le compagnon, abonnement.
-8. **Réplication** : complexité 5/10. Niche : « suivi glp-1 » en français, 10/10 prenables, Shotsy FR 692 avis (#71). Demande FR à 0 dans les outils, mais Shotsy FR gagne déjà. Pièges : marques (Ozempic, Zepbound, Mounjaro) interdites dans le nom, règles santé Apple. Dev : 5 à 6 semaines.
+## 🔬 App creusée #3 : Tally: The Anything Tracker
+1. **Identification** : [Tally: The Anything Tracker](https://apps.apple.com/us/app/tally-the-anything-tracker/id1090990601), Kodeon, Inc., sortie 2016-04-12, MAJ 2026-12-30, productivity, 4,36★ sur 4 119 notes, #71 productivity (nouveau dans le top 100).
+2. **Valeur** : compter n'importe quoi (habitudes, médicaments, dépenses) d'un tap. Gratuit limité à 3 habitudes ; abonnement ~30 $/an (avis), ancien achat unique 6,99 $ ou 4,99 $ selon sources.
+3. **Les 3 décisions** (estimation) : onboarding sans compte ; paywall dès la 4e habitude ou sans essai (« no way to try before you buy ») ; retour via widgets et Apple Watch.
+4. **3 traits** : ❌ émotion faible ; ✅ résultat visible : un tap, un compte ; ❌ pas de distribution intégrée.
+5. **Ce qui manque** (100 avis US, source litescrape ; 57 de 1-2★) : ~30 % : passage d'un achat unique à un abonnement (« Purchased lifetime upgrade years ago... Now need subscription ») ; ~30 % : bugs, widget et Watch cassés, ajout qui ne marche pas ; ~20 % : pas de support ni de remboursement. Export CSV supprimé. MAJ il y a 2 j. Parts estimées sur les 30 avis affichés.
+6. **Acquisition** : pubs Meta non trouvées : la page trouvée est « Tally Solutions » (TallyPrime, comptabilité indienne), ce n'est pas l'app.
+7. **Stack** : estimation : iOS natif, widgets, Watch, sync.
+8. **Réplication** : complexité 3/10. Niche : « tally counter » 5/10 prenables, leaders sans MAJ depuis 846 à 2 880 j. Angle : achat unique, widget qui incrémente sans ouvrir l'app, export CSV. Temps : 3 semaines. CPC faible (0,5 $), monétisation plus dure.
 
 ## 📈 Tendances Émergentes
-1. **Accroches publicitaires** : aucune pub Meta trouvée sur les 3 apps (`pubs Meta non trouvées`, pages ambiguës écartées). Les accroches de ces marchés se voient plutôt dans les avis : « essai gratuit 3 jours » (TrackPack), « continuer avec la version gratuite » (colis), « accountability » et rappels de jour d'injection (santé).
-2. **Le paywall avant le résultat, source de plaintes** : TrackPack (72 des 87 avis à 1★), My Package Delivery Tracker (9,99 $/sem), MeAgain. Concept : résultat d'abord, paiement ensuite.
-3. **Trackers de traitement et de routines** : MeAgain, Shotsy, PeptidePal, Peptide IQ (14 k$ MRR déclaré) : les apps de suivi de niches de santé encaissent, avec un risque de règles Apple.
-4. **Petites apps utilitaires au top grossing** : quatre trackers de résidence fiscale et cinq trackers de colis classés avec 200-2 300 avis.
-5. **GitHub Trending (hebdo)** : Horizon (radar d'actualités IA), reverse-api-engineer, Agent-Reach, MinerU : outillage d'agents. Aucun signal produit grand public.
-6. **Hacker News** : le fil est dominé par les modèles IA (River-1-Base, Grok 5) ; rien d'exploitable pour un produit grand public.
-7. **Limites de ce run** : X en erreur, Reddit vide, aucune page lue par `read`, revenus déclarés pauvres ; le radar comporte moins de preuves de revenus que souhaité.
+**Accroches publicitaires** : aucune pub Meta exploitable ce run (pages non trouvées ou homonymes). À revoir au prochain run.
+
+**Autres signaux**
+- Le paywall sur une action de base (éditer, ajouter, essayer) est la plainte n°1 des trois apps creusées. L'achat unique est demandé explicitement dans les avis de 1000 Hours et Tally.
+- Janvier : « 1000 hours outside » passe de 1 900 à un pic de 14 800 en janvier dernier, « year in pixels » repart (210→590), les apps de trackers et de dettes montent dans les classements.
+- Indemnités collectives : « settlement claim app » 140→480 en 12 mois, trois apps dans le top finance.
+- Fiction IA et mini-séries : BlinkDrama (+2 421 notes/j), VibeShort, Tickle, Mellow, Heyyyy. Volume Google nul, canal TikTok/App Store.
+- HN/GitHub : agents de code (Decepticon, Agent-Reach, Horizon), River-1-Base 2,66 T paramètres open-weight, OpenAudible arrêté. Rien de directement copiable en app grand public.
+- Product Hunt du jour : Skope (243 votes), Claude Live Translation (193), Metal (149), surtout des outils pour agents ; Spotyum (82 votes) identifie les plats d'une vidéo.
